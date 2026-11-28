@@ -45,14 +45,14 @@ async function main() {
     try {
       const r = await fetch(`${BASE}?showYear=${y}&showMonth=${m}`, { headers: { "User-Agent": UA } });
       if (!r.ok) throw new Error("HTTP " + r.status);
-      const html = await r.text(); let got = parse(html); if (!got.length && !savedDebug) { savedDebug = true; console.log("No films found; page", html.length, "chars, title:", (/<title>([^<]*)/i.exec(html) || [])[1]); await fs.mkdir("data/raw", { recursive: true }); await fs.writeFile("data/raw/fda-debug.html", html) } if (onlyTrailers) got = got.filter((x) => x.yt && !x.event); items.push(...got); ok++; console.log(m, y, got.length, onlyTrailers ? "films with trailers" : "films");
+      const html = await r.text(); let got = parse(html); if (!got.length && !savedDebug) { savedDebug = true; console.log("No films found; page", html.length, "chars, title:", (/<title>([^<]*)/i.exec(html) || [])[1]); await fs.mkdir("data/raw", { recursive: true }); await fs.writeFile("data/raw/fda-debug.html", html) } if (onlyTrailers) got = got.filter((x) => !x.event && !x.oneDay).map((x) => ({ ...x, far: true })); items.push(...got); ok++; console.log(m, y, got.length, onlyTrailers ? "films with trailers" : "films");
     } catch (e) { console.log(m, y, "failed:", e.message) }
     await new Promise((res) => setTimeout(res, 1500));
   }
   if (ok < 3 || items.length < 20) { console.log("Too little came back; keeping the last calendar"); return }
   const seen0 = new Set(), list0 = items.filter((x) => !seen0.has(x.id + x.d) && seen0.add(x.id + x.d));
   await addGenres(list0);
-  const seen = new Set(), list = items.filter((x) => !seen.has(x.id + x.d) && seen.add(x.id + x.d)).sort((a, b) => a.d.localeCompare(b.d) || a.t.localeCompare(b.t));
+  const seen = new Set(), list = items.filter((x) => (!x.far || x.yt) && !seen.has(x.id + x.d) && seen.add(x.id + x.d)).map((x) => { delete x.far; return x }).sort((a, b) => a.d.localeCompare(b.d) || a.t.localeCompare(b.t));
   await fs.writeFile("data/releases.json", JSON.stringify({ updated: new Date().toISOString(), source: "Film Distributors' Association UK release schedule", items: list }));
   console.log("wrote", list.length, "releases");
 }
@@ -69,14 +69,14 @@ const DEBUG = [];
 async function addGenres(list) {
   let cache = {}; try { cache = JSON.parse(await fs.readFile("data/genres.json", "utf8")) } catch (e) {}
   const now = Date.now(), labels = {};
-  const todo = list.filter((x) => !x.event && !/anniversary|re-?issue|restoration|\(concert|\(theatre|nt live|live in /i.test(x.t) && (!cache[x.id] || (!cache[x.id].g.length && now - Date.parse(cache[x.id].at) > 7 * 864e5))).sort((a, b) => Math.abs(Date.parse(a.d) - now) - Math.abs(Date.parse(b.d) - now)).slice(0, 80);
-  const stopAt = Date.now() + 6 * 60 * 1000;   // at most 6 minutes a day: the rest are looked up tomorrow
+  const todo = list.filter((x) => !x.event && !/anniversary|re-?issue|restoration|\(concert|\(theatre|nt live|live in /i.test(x.t) && (!cache[x.id] || !("yt" in cache[x.id]) || ((!cache[x.id].g.length || (!cache[x.id].yt && !x.yt && Date.parse(x.d) > now)) && now - Date.parse(cache[x.id].at) > 7 * 864e5))).sort((a, b) => Math.abs(Date.parse(a.d) - now) - Math.abs(Date.parse(b.d) - now)).slice(0, 150);
+  const stopAt = Date.now() + 8 * 60 * 1000;   // at most 8 minutes a day: the rest are looked up tomorrow
   for (const x of todo) {
     if (Date.now() > stopAt) break;
     try {
       const name = x.t.replace(/\(.*?\)/g, "").replace(/^(disney|pixar|dreamworks)[’']s\s+/i, "").trim(), yr = +x.d.slice(0, 4);
       const s = await wd("action=wbsearchentities&language=en&type=item&limit=7&search=" + encodeURIComponent(name));
-      const ids = (s.search || []).map((h) => h.id); let g = [];
+      const ids = (s.search || []).map((h) => h.id); let g = [], yt = "";
       if (ids.length) {
         const e = await wd("action=wbgetentities&props=claims|labels&languages=en&ids=" + ids.join("|"));
         const pick = ids.map((id) => e.entities[id]).find((en) => { if (!en || !en.claims) return false;
@@ -92,9 +92,11 @@ async function addGenres(list) {
           g = GMAP.filter(([re]) => re.test(L)).map(([, n]) => n);
           if (g.includes("Animation") && !g.includes("Family")) g.push("Family");
           g = [...new Set(g)].slice(0, 4);
+          // the film's trailer on YouTube, when Wikidata records one (property P1651)
+          yt = String((pick.claims.P1651 || []).map((c) => c.mainsnak?.datavalue?.value).find((v) => /^[\w-]{11}$/.test(v || "")) || "");
         }
       }
-      cache[x.id] = { g, at: new Date().toISOString() };
+      cache[x.id] = { g, yt, at: new Date().toISOString() };
       if (DEBUG.length < 40) DEBUG.push(`${x.t} | search: ${ids.join(",")} | genres: ${g.join(",")}`);
     } catch (e) { console.log("genre lookup failed for", x.t, e.message); if (DEBUG.length < 40) DEBUG.push(`${x.t} | ERROR ${e.message}`) }
     await new Promise((r) => setTimeout(r, 250));
@@ -104,8 +106,9 @@ async function addGenres(list) {
     if (x.event) g = [/concert|live in|music/i.test(x.t) ? "Concert" : "Event"];
     else if (/anniversary|re-?issue|restoration/i.test(x.t)) g = ["Re-release", ...g];
     if (g.length) x.g = g;
+    if (!x.yt && cache[x.id] && cache[x.id].yt) { x.yt = cache[x.id].yt; x.ytFrom = "wikidata" }
   }
   await fs.writeFile("data/genres.json", JSON.stringify(cache));
-  console.log("genres:", todo.length, "looked up,", list.filter((x) => x.g).length, "of", list.length, "have one");
+  console.log("genres:", todo.length, "looked up,", list.filter((x) => x.g).length, "of", list.length, "have one;", list.filter((x) => x.ytFrom).length, "trailers found on Wikidata");
 }
 if (import.meta.url === `file://${process.argv[1]}`) main();
