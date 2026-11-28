@@ -40,12 +40,12 @@ async function main() {
   // the next 4 months in full; after that, to the end of next year, only films that already have a trailer
   const far = 12 * (now.getUTCFullYear() + 1 - now.getUTCFullYear()) + (11 - now.getUTCMonth());
   for (let k = -1; k <= Math.max(4, far); k++) { const d = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() + k, 1)); months.push([d.getUTCFullYear(), MONTHS[d.getUTCMonth()], k > 4]) }
-  let ok = 0;
+  let ok = 0, savedDebug = false;
   for (const [y, m, onlyTrailers] of months) {
     try {
       const r = await fetch(`${BASE}?showYear=${y}&showMonth=${m}`, { headers: { "User-Agent": UA } });
       if (!r.ok) throw new Error("HTTP " + r.status);
-      let got = parse(await r.text()); if (onlyTrailers) got = got.filter((x) => x.yt && !x.event); items.push(...got); ok++; console.log(m, y, got.length, onlyTrailers ? "films with trailers" : "films");
+      const html = await r.text(); let got = parse(html); if (!got.length && !savedDebug) { savedDebug = true; console.log("No films found; page", html.length, "chars, title:", (/<title>([^<]*)/i.exec(html) || [])[1]); await fs.mkdir("data/raw", { recursive: true }); await fs.writeFile("data/raw/fda-debug.html", html) } if (onlyTrailers) got = got.filter((x) => x.yt && !x.event); items.push(...got); ok++; console.log(m, y, got.length, onlyTrailers ? "films with trailers" : "films");
     } catch (e) { console.log(m, y, "failed:", e.message) }
     await new Promise((res) => setTimeout(res, 1500));
   }
