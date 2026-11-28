@@ -7,6 +7,7 @@ import fs from "node:fs/promises";
 import * as cheerio from "cheerio";
 
 const BASE = "https://filmdistributorsassociation.com/release-schedule/past-present-and-future-releases/";
+const FUTURE = "https://filmdistributorsassociation.com/release-schedule/all-future-releases/";
 const UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36 (IMC Enniskillen foyer TVs; daily)";
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const slug = (t) => String(t).toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -37,18 +38,25 @@ async function main() {
   const local = process.argv[2];
   if (local) { console.log(JSON.stringify(parse(await fs.readFile(local, "utf8")).slice(0, 5), null, 1)); return }
   const now = new Date(), items = [], months = [];
-  // the next 4 months in full; after that, to the end of next year, only films that already have a trailer
-  const far = 12 * (now.getUTCFullYear() + 1 - now.getUTCFullYear()) + (11 - now.getUTCMonth());
-  for (let k = -1; k <= Math.max(4, far); k++) { const d = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() + k, 1)); months.push([d.getUTCFullYear(), MONTHS[d.getUTCMonth()], k > 4]) }
-  let ok = 0, savedDebug = false;
+  // the next 4 months in full, one page each (as before)
+  for (let k = -1; k <= 4; k++) { const d = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() + k, 1)); months.push([d.getUTCFullYear(), MONTHS[d.getUTCMonth()], false]) }
+  let ok = 0;
   for (const [y, m, onlyTrailers] of months) {
     try {
       const r = await fetch(`${BASE}?showYear=${y}&showMonth=${m}`, { headers: { "User-Agent": UA } });
       if (!r.ok) throw new Error("HTTP " + r.status);
-      const html = await r.text(); let got = parse(html); if (!got.length && !savedDebug) { savedDebug = true; console.log("No films found; page", html.length, "chars, title:", (/<title>([^<]*)/i.exec(html) || [])[1]); await fs.mkdir("data/raw", { recursive: true }); await fs.writeFile("data/raw/fda-debug.html", html) } if (onlyTrailers) got = got.filter((x) => !x.event && !x.oneDay).map((x) => ({ ...x, far: true })); items.push(...got); ok++; console.log(m, y, got.length, onlyTrailers ? "films (kept only if a trailer is found)" : "films");
+      const html = await r.text(); let got = parse(html); if (!got.length && /sgcaptcha/.test(html)) console.log("(blocked by the site's bot check today)"); if (onlyTrailers) got = got.filter((x) => !x.event && !x.oneDay).map((x) => ({ ...x, far: true })); items.push(...got); ok++; console.log(m, y, got.length, onlyTrailers ? "films (kept only if a trailer is found)" : "films");
     } catch (e) { console.log(m, y, "failed:", e.message) }
     await new Promise((res) => setTimeout(res, 1500));
   }
+  // after that, to the end of next year: one request for the "all future releases" page, keeping only films with a trailer
+  // (the site has a bot check, so it is asked as few times as possible)
+  try {
+    const end4 = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() + 5, 1)).toISOString().slice(0, 10), endNext = (now.getUTCFullYear() + 1) + "-12-31";
+    const r = await fetch(FUTURE, { headers: { "User-Agent": UA } }); if (!r.ok) throw new Error("HTTP " + r.status);
+    const html = await r.text(), got = parse(html).filter((x) => x.d >= end4 && x.d <= endNext && !x.event && !x.oneDay).map((x) => ({ ...x, far: true }));
+    items.push(...got); console.log("After", end4, "to the end of next year:", got.length, "films (kept only if a trailer is found)", /sgcaptcha/.test(html) ? "(blocked by the site's bot check today)" : "");
+  } catch (e) { console.log("future releases failed:", e.message) }
   if (ok < 3 || items.length < 20) { console.log("Too little came back; keeping the last calendar"); return }
   const seen0 = new Set(), list0 = items.filter((x) => !seen0.has(x.id + x.d) && seen0.add(x.id + x.d));
   await addGenres(list0);
