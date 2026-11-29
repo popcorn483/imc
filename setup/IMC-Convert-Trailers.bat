@@ -148,14 +148,23 @@ function Put-Away($f, $why) {
         Move-Item -LiteralPath $f.FullName -Destination $t -Force; try { (Get-Item -LiteralPath $t).LastWriteTime = Get-Date } catch {}; return "the old file is in the ""_old trailers (converted)"" folder" } catch { return "" }
 }
 Add-Type -AssemblyName Microsoft.VisualBasic
+# the trailer a file belongs to: "DUNE 3 (foyer) (foyer).mp4" and "DUNE 3.mov" are both "dune 3"
+function Trailer-Base($name) { return (($name -replace '\.part\.mp4$', '') -replace '\.[A-Za-z0-9]{2,4}$', '' -replace '(\s*\(foyer\))+$', '').Trim().ToLower() }
 function All-Files { @(Get-ChildItem -LiteralPath $dir -File -Recurse -Depth 3 -ErrorAction SilentlyContinue | Where-Object { $_.FullName.Substring($dir.Length) -notmatch '\\_' }) }
 # tidy up: half-made files left behind, and repeated copies from an older version of this tool ("X (foyer) (foyer).mp4")
 foreach ($f in (All-Files)) {
   if ($f.Name -match '\.part\.mp4$' -and ((Get-Date) - $f.LastWriteTime).TotalMinutes -gt 60) { Remove-Item -LiteralPath $f.FullName -Force -ErrorAction SilentlyContinue; Say ("Removed a half-made file: " + $f.Name) Cyan; continue }
-  if ($f.Name -match '( \(foyer\)){2,}') { $r = Put-Away $f "repeat"; Say ("Put away a repeated copy: " + $f.Name) Cyan }
+  if ($f.Name -match '( \(foyer\)){2,}') {
+    # only put it away when another copy of the same trailer is still in the folder; if it is the last copy, just fix its name
+    $tb = Trailer-Base $f.Name; $other = @(All-Files | Where-Object { $_.FullName -ne $f.FullName -and $_.Name -notmatch '\.part\.mp4$' -and $_.Length -gt 200000 -and (Trailer-Base $_.Name) -eq $tb })
+    if ($other.Count) { $r = Put-Away $f "repeat"; Say ("Put away a repeated copy: " + $f.Name) Cyan }
+    else { $nn = ($f.Name -replace '( \(foyer\))+\.mp4$', ' (foyer).mp4'); if ($nn -ne $f.Name -and -not (Test-Path -LiteralPath (Join-Path $f.DirectoryName $nn))) { try { Rename-Item -LiteralPath $f.FullName -NewName $nn; Say ("Fixed the name: " + $nn) Cyan } catch {} } }
+  }
 }
 # old files that were put away more than 14 days ago are deleted for good
-if (Test-Path -LiteralPath $OLD) { foreach ($f in @(Get-ChildItem -LiteralPath $OLD -File -ErrorAction SilentlyContinue)) { if (((Get-Date) - $f.LastWriteTime).TotalDays -gt 14) { Remove-Item -LiteralPath $f.FullName -Force -ErrorAction SilentlyContinue; Say ("Deleted an old file (put away over 2 weeks ago): " + $f.Name) Cyan } }
+# (never the last copy of a trailer: if the folder has no other copy, it is kept so the hub can bring it back)
+if (Test-Path -LiteralPath $OLD) { $live = @{}; foreach ($g in (All-Files)) { if ($g.Name -notmatch '\.part\.mp4$' -and $g.Length -gt 200000) { $live[(Trailer-Base $g.Name)] = 1 } }
+  foreach ($f in @(Get-ChildItem -LiteralPath $OLD -File -ErrorAction SilentlyContinue)) { if (((Get-Date) - $f.LastWriteTime).TotalDays -gt 14 -and ($f.Name -match '\.part\.mp4$' -or $live.ContainsKey((Trailer-Base $f.Name)))) { Remove-Item -LiteralPath $f.FullName -Force -ErrorAction SilentlyContinue; Say ("Deleted an old file (put away over 2 weeks ago): " + $f.Name) Cyan } }
   if (-not (Get-ChildItem -LiteralPath $OLD -Force -ErrorAction SilentlyContinue)) { Remove-Item -LiteralPath $OLD -Force -ErrorAction SilentlyContinue } }
 function Done-Mp4($f) {   # an MP4 of this trailer made already?
   $base = [IO.Path]::GetFileNameWithoutExtension($f.Name)
