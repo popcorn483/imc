@@ -2,7 +2,7 @@
   "id": "banbridge",
   "cinema": "IMC Banbridge",
   "source": "https://imc.ie/banbridge",
-  "updated": "2026-11-29T23:09:13.448Z",
+  "updated": "2026-11-30T19:12:04.763Z",
   "today": [
     {
       "certSystem": "bbfc",
@@ -301,12 +301,6 @@
     }
   ],
   "days": [
-    {
-      "label": "Sun 29 Nov",
-      "url": "https://imc.ie/film-times/banbridge/29-11-2026#dateD",
-      "date": "2026-11-29",
-      "films": []
-    },
     {
       "label": "Mon 30 Nov",
       "url": "https://imc.ie/film-times/banbridge/30-11-2026#dateD",
@@ -1032,6 +1026,12 @@
           "certLogo": "data/ratings/bbfc-BBFC.svg"
         }
       ]
+    },
+    {
+      "label": "Mon 07 Dec",
+      "url": "https://imc.ie/film-times/banbridge/07-12-2026#dateD",
+      "date": "2026-12-07",
+      "films": []
     }
   ],
   "comingSoon": [
@@ -1943,7 +1943,6 @@
     "banbridge: no films on the film-times page",
     "home: 1 films parsed",
     "today: 0 films parsed",
-    "day-29-11-2026-dated: 0 films parsed",
     "day-30-11-2026-dated: 0 films parsed",
     "day-01-12-2026-dated: 0 films parsed",
     "day-02-12-2026-dated: 5 films parsed",
@@ -1951,6 +1950,7 @@
     "day-04-12-2026-dated: 1 films parsed",
     "day-05-12-2026-dated: 2 films parsed",
     "day-06-12-2026-dated: 1 films parsed",
+    "day-07-12-2026-dated: 0 films parsed",
     "advance: 6 films parsed",
     "kids: 0 films parsed",
     "luxx: 0 films parsed",
@@ -2108,7 +2108,7 @@
         "file": "data/products/scon.jpg"
       }
     ],
-    "checked": "2026-11-29T23:09:41.960Z",
+    "checked": "2026-11-30T19:12:31.473Z",
     "sampledDays": [
       "Wed",
       "Thu",
@@ -2117,7 +2117,7 @@
       "Sun"
     ]
   },
-  "checked": "2026-11-29T23:09:49.410Z",
+  "checked": "2026-11-30T19:12:38.481Z",
   "blocked": false,
   "ratings": {
     "bbfc": {
