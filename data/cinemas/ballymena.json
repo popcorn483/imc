@@ -2,15 +2,55 @@
   "id": "ballymena",
   "cinema": "IMC Ballymena",
   "source": "https://imc.ie/ballymena",
-  "updated": "2026-12-04T07:57:22.687Z",
+  "updated": "2026-12-05T15:39:30.807Z",
   "today": [
+    {
+      "certSystem": "bbfc",
+      "certFile": "PG",
+      "title": "Andre Rieu's Christmas Concert: Let It Snow",
+      "luxx": false,
+      "sensory": false,
+      "status": "%posterHeader%",
+      "poster": "https://imc.ie/wp-content/uploads/posters/112259.jpg",
+      "cert": "PG",
+      "runtime": 165,
+      "release": "December 5, 2026",
+      "releaseDate": "2026-12-05",
+      "director": null,
+      "synopsis": "André Rieu and his Johann Strauss Orchestra return with a brand-new Christmas concert, bringing a premium festive event to cinemas. Featuring the extraordinary voice of Emma Kok, renowned tenors and special guests, this production is designed to delight audiences and drive seasonal attendance.",
+      "trailer": null,
+      "date": "2026-12-05",
+      "times": [
+        "17:00"
+      ],
+      "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106555",
+      "sessions": [
+        {
+          "day": "Sat 5 December",
+          "date": "2026-12-05",
+          "time": "17:00",
+          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106555",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "evening",
+            "seating-standard"
+          ]
+        }
+      ],
+      "slug": "andre-rieu-s-christmas-concert-let-it-snow",
+      "posterFile": "data/posters/andre-rieu-s-christmas-concert-let-it-snow.jpg",
+      "certIcon": "data/ratings/bbfc-PG.svg",
+      "certLogo": "data/ratings/bbfc-BBFC.svg"
+    },
     {
       "certSystem": "bbfc",
       "certFile": "15",
       "title": "Buddy",
       "luxx": false,
       "sensory": false,
-      "status": "New Release",
+      "status": null,
       "poster": "https://imc.ie/wp-content/uploads/posters/116680.jpg",
       "cert": "15",
       "runtime": 96,
@@ -19,58 +59,17 @@
       "director": "Casper Kelly",
       "synopsis": "A brave girl and her friends must escape a kids' television show.",
       "trailer": "https://www.youtube.com/watch?v=az5AtqmjovCOOmxb",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "times": [
         "20:45"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106804",
+      "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106823",
       "sessions": [
         {
-          "day": "Fri 4 December",
-          "date": "2026-12-04",
+          "day": "Sat 5 December",
+          "date": "2026-12-05",
           "time": "20:45",
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106804",
-          "luxx": false,
-          "screen": "7",
-          "threeD": false,
-          "tags": [
-            "new",
-            "evening",
-            "seating-standard"
-          ]
-        }
-      ],
-      "slug": "buddy",
-      "posterFile": "data/posters/buddy.jpg",
-      "certIcon": "data/ratings/bbfc-15.svg",
-      "certLogo": "data/ratings/bbfc-BBFC.svg"
-    },
-    {
-      "certSystem": "bbfc",
-      "certFile": "12A",
-      "title": "EBENEZER",
-      "luxx": false,
-      "sensory": false,
-      "status": null,
-      "poster": "https://imc.ie/wp-content/uploads/posters/113257.jpg",
-      "cert": "12A",
-      "runtime": 120,
-      "release": "November 13, 2026",
-      "releaseDate": "2026-11-13",
-      "director": "Ti West",
-      "synopsis": "This November, Johnny Depp is Ebenezer Scrooge. The classic Christmas tale. Told like never before. From Ti West, Ebenezer also stars Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy, with Tramell Tillman and Ian McKellen.",
-      "trailer": "https://www.youtube.com/watch?v=A7lyvgnDuDE",
-      "date": "2026-12-04",
-      "times": [
-        "18:15"
-      ],
-      "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106803",
-      "sessions": [
-        {
-          "day": "Fri 4 December",
-          "date": "2026-12-04",
-          "time": "18:15",
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106803",
+          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106823",
           "luxx": false,
           "screen": "7",
           "threeD": false,
@@ -81,9 +80,9 @@
           ]
         }
       ],
-      "slug": "ebenezer",
-      "posterFile": "data/posters/ebenezer.jpg",
-      "certIcon": "data/ratings/bbfc-12A.svg",
+      "slug": "buddy",
+      "posterFile": "data/posters/buddy.jpg",
+      "certIcon": "data/ratings/bbfc-15.svg",
       "certLogo": "data/ratings/bbfc-BBFC.svg"
     },
     {
@@ -101,18 +100,18 @@
       "director": "John Hamburg",
       "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
       "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "times": [
-        "18:15",
-        "20:45"
+        "17:15",
+        "19:45"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106799",
+      "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106816",
       "sessions": [
         {
-          "day": "Fri 4 December",
-          "date": "2026-12-04",
-          "time": "18:15",
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106799",
+          "day": "Sat 5 December",
+          "date": "2026-12-05",
+          "time": "17:15",
+          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106816",
           "luxx": false,
           "screen": "4",
           "threeD": false,
@@ -123,10 +122,10 @@
           ]
         },
         {
-          "day": "Fri 4 December",
-          "date": "2026-12-04",
-          "time": "20:45",
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106800",
+          "day": "Sat 5 December",
+          "date": "2026-12-05",
+          "time": "19:45",
+          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106807",
           "luxx": false,
           "screen": "4",
           "threeD": false,
@@ -148,7 +147,7 @@
       "title": "Focker-In-Law",
       "luxx": true,
       "sensory": false,
-      "status": "New Release",
+      "status": null,
       "poster": "https://imc.ie/wp-content/uploads/posters/116593.jpg",
       "cert": "12A",
       "runtime": 106,
@@ -157,37 +156,22 @@
       "director": "John Hamburg",
       "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
       "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "times": [
-        "17:15",
-        "19:45"
+        "20:45"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106794",
+      "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106813",
       "sessions": [
         {
-          "day": "Fri 4 December",
-          "date": "2026-12-04",
-          "time": "17:15",
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106794",
+          "day": "Sat 5 December",
+          "date": "2026-12-05",
+          "time": "20:45",
+          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106813",
           "luxx": true,
           "screen": "2",
           "threeD": false,
           "tags": [
-            "new",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Fri 4 December",
-          "date": "2026-12-04",
-          "time": "19:45",
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106797",
-          "luxx": true,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "new",
+            "released",
             "evening",
             "seating-lux"
           ]
@@ -204,7 +188,7 @@
       "title": "Hexed",
       "luxx": false,
       "sensory": false,
-      "status": "New Release",
+      "status": null,
       "poster": "https://imc.ie/wp-content/uploads/posters/112291.jpg",
       "cert": "PG",
       "runtime": 109,
@@ -213,37 +197,52 @@
       "director": "Jason Hand, Fawn Veerasunthorn",
       "synopsis": "In Walt Disney Animation Studios' all-new magical coming-of-age saga, Hexed, an impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-lled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
       "trailer": "https://www.youtube.com/watch?v=mtC4sjABZNw",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "times": [
-        "18:10",
+        "15:35",
+        "18:05",
         "20:35"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106801",
+      "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106821",
       "sessions": [
         {
-          "day": "Fri 4 December",
-          "date": "2026-12-04",
-          "time": "18:10",
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106801",
+          "day": "Sat 5 December",
+          "date": "2026-12-05",
+          "time": "15:35",
+          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106821",
           "luxx": false,
           "screen": "6",
           "threeD": false,
           "tags": [
-            "new",
+            "released",
             "evening",
             "seating-standard"
           ]
         },
         {
-          "day": "Fri 4 December",
-          "date": "2026-12-04",
-          "time": "20:35",
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106802",
+          "day": "Sat 5 December",
+          "date": "2026-12-05",
+          "time": "18:05",
+          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106805",
           "luxx": false,
           "screen": "6",
           "threeD": false,
           "tags": [
-            "new",
+            "released",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Sat 5 December",
+          "date": "2026-12-05",
+          "time": "20:35",
+          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106809",
+          "luxx": false,
+          "screen": "6",
+          "threeD": false,
+          "tags": [
+            "released",
             "evening",
             "seating-standard"
           ]
@@ -257,10 +256,91 @@
     {
       "certSystem": "bbfc",
       "certFile": "PG",
-      "title": "The Cat In The Hat - Galactic",
+      "title": "Home Alone",
       "luxx": false,
       "sensory": false,
       "status": "%posterHeader%",
+      "poster": "https://imc.ie/wp-content/uploads/posters/64287.jpg",
+      "cert": "PG",
+      "runtime": 100,
+      "release": "December 5, 2026",
+      "releaseDate": "2026-12-05",
+      "director": "Chris Columbus",
+      "synopsis": "When bratty 8-year-old Kevin McCallister (Macaulay Culkin) acts out the night before a family trip to Paris, his mother (Catherine O'Hara) makes him sleep in the attic. After the McCallisters mistakenly leave for the airport without Kevin, he awakens to an empty house and assumes his wish to have no family has come true. But his excitement sours when he realizes that two con men (Joe Pesci, Daniel Stern) plan to rob the McCallister residence, and that he alone must protect the family home.",
+      "trailer": "https://www.youtube.com/watch?v=dzdpqRGA1qc",
+      "date": "2026-12-05",
+      "times": [
+        "17:00"
+      ],
+      "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=105971",
+      "sessions": [
+        {
+          "day": "Sat 5 December",
+          "date": "2026-12-05",
+          "time": "17:00",
+          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=105971",
+          "luxx": false,
+          "screen": "7",
+          "threeD": false,
+          "tags": [
+            "evening",
+            "seating-standard"
+          ]
+        }
+      ],
+      "slug": "home-alone",
+      "posterFile": "data/posters/home-alone.jpg",
+      "certIcon": "data/ratings/bbfc-PG.svg",
+      "certLogo": "data/ratings/bbfc-BBFC.svg"
+    },
+    {
+      "certSystem": "bbfc",
+      "certFile": "PG",
+      "title": "The Cat In The Hat",
+      "luxx": false,
+      "sensory": false,
+      "status": "New Release",
+      "poster": "https://imc.ie/wp-content/uploads/posters/116901.jpg",
+      "cert": "PG",
+      "runtime": 125,
+      "release": "December 4, 2026",
+      "releaseDate": "2026-12-04",
+      "director": "Erica Rivinoja, Alessandro Carloni",
+      "synopsis": "Meet the Cat In The Hat you don?t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme.",
+      "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
+      "date": "2026-12-05",
+      "times": [
+        "15:35"
+      ],
+      "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106819",
+      "sessions": [
+        {
+          "day": "Sat 5 December",
+          "date": "2026-12-05",
+          "time": "15:35",
+          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106819",
+          "luxx": false,
+          "screen": "5",
+          "threeD": false,
+          "tags": [
+            "new",
+            "evening",
+            "seating-standard"
+          ]
+        }
+      ],
+      "slug": "the-cat-in-the-hat",
+      "posterFile": "data/posters/the-cat-in-the-hat.jpg",
+      "certIcon": "data/ratings/bbfc-PG.svg",
+      "certLogo": "data/ratings/bbfc-BBFC.svg"
+    },
+    {
+      "certSystem": "bbfc",
+      "certFile": "PG",
+      "title": "The Cat In The Hat - Galactic",
+      "luxx": false,
+      "sensory": false,
+      "status": "New Release",
       "poster": "https://imc.ie/wp-content/uploads/posters/116938.jpg",
       "cert": "PG",
       "runtime": 125,
@@ -269,21 +349,37 @@
       "director": "Erica Rivinoja, Alessandro Carloni",
       "synopsis": "Meet the Cat In The Hat you don?t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme.",
       "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "times": [
-        "17:10"
+        "16:55",
+        "19:30"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106795",
+      "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106415",
       "sessions": [
         {
-          "day": "Fri 4 December",
-          "date": "2026-12-04",
-          "time": "17:10",
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106795",
+          "day": "Sat 5 December",
+          "date": "2026-12-05",
+          "time": "16:55",
+          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106415",
           "luxx": false,
           "screen": "1",
           "threeD": false,
           "tags": [
+            "new",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Sat 5 December",
+          "date": "2026-12-05",
+          "time": "19:30",
+          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106416",
+          "luxx": false,
+          "screen": "1",
+          "threeD": false,
+          "tags": [
+            "new",
             "evening",
             "seating-standard"
           ]
@@ -309,17 +405,32 @@
       "director": null,
       "synopsis": "THE HUNGER GAMES: SUNRISE ON THE REAPING revisits the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
       "trailer": "https://www.youtube.com/watch?v=MPjxijuBuSo",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "times": [
+        "15:40",
         "19:00"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106798",
+      "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106815",
       "sessions": [
         {
-          "day": "Fri 4 December",
-          "date": "2026-12-04",
+          "day": "Sat 5 December",
+          "date": "2026-12-05",
+          "time": "15:40",
+          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106815",
+          "luxx": false,
+          "screen": "3",
+          "threeD": false,
+          "tags": [
+            "released",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Sat 5 December",
+          "date": "2026-12-05",
           "time": "19:00",
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106798",
+          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106808",
           "luxx": false,
           "screen": "3",
           "threeD": false,
@@ -337,52 +448,11 @@
     },
     {
       "certSystem": "bbfc",
-      "certFile": "12A",
-      "title": "The Hunger Games: Sunrise On The Reaping - Galactic",
-      "luxx": false,
-      "sensory": false,
-      "status": null,
-      "poster": "https://imc.ie/wp-content/uploads/posters/116796.jpg",
-      "cert": "12A",
-      "runtime": 158,
-      "release": "November 20, 2026",
-      "releaseDate": "2026-11-20",
-      "director": "Francis Lawrence",
-      "synopsis": "THE HUNGER GAMES: SUNRISE ON THE REAPING revisits the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-      "trailer": "https://www.youtube.com/watch?v=MPjxijuBuSo",
-      "date": "2026-12-04",
-      "times": [
-        "19:45"
-      ],
-      "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106796",
-      "sessions": [
-        {
-          "day": "Fri 4 December",
-          "date": "2026-12-04",
-          "time": "19:45",
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106796",
-          "luxx": false,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "released",
-            "evening",
-            "seating-standard"
-          ]
-        }
-      ],
-      "slug": "the-hunger-games-sunrise-on-the-reaping-galactic",
-      "posterFile": "data/posters/the-hunger-games-sunrise-on-the-reaping-galactic.jpg",
-      "certIcon": "data/ratings/bbfc-12A.svg",
-      "certLogo": "data/ratings/bbfc-BBFC.svg"
-    },
-    {
-      "certSystem": "bbfc",
       "certFile": "15",
       "title": "Violent Night 2",
       "luxx": false,
       "sensory": false,
-      "status": "%posterHeader%",
+      "status": "New Release",
       "poster": "https://imc.ie/wp-content/uploads/posters/112570.jpg",
       "cert": "15",
       "runtime": 110,
@@ -390,36 +460,38 @@
       "releaseDate": "2026-12-04",
       "director": "Tommy Wirkola",
       "synopsis": "Violent Night 2 brings back the most unlikely action hero of the festive season as David Harbour returns as a battle-hardened Santa Claus with a surprisingly lethal skill set.",
-      "trailer": "https://www.youtube.com/watch?v=a53e4HHnx_s",
-      "date": "2026-12-04",
+      "trailer": "https://www.youtube.com/watch?v=FmM2giDwLAE",
+      "date": "2026-12-05",
       "times": [
         "18:15",
         "20:45"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106556",
+      "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106558",
       "sessions": [
         {
-          "day": "Fri 4 December",
-          "date": "2026-12-04",
+          "day": "Sat 5 December",
+          "date": "2026-12-05",
           "time": "18:15",
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106556",
+          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106558",
           "luxx": false,
           "screen": "5",
           "threeD": false,
           "tags": [
+            "new",
             "evening",
             "seating-standard"
           ]
         },
         {
-          "day": "Fri 4 December",
-          "date": "2026-12-04",
+          "day": "Sat 5 December",
+          "date": "2026-12-05",
           "time": "20:45",
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106557",
+          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106559",
           "luxx": false,
           "screen": "5",
           "threeD": false,
           "tags": [
+            "new",
             "evening",
             "seating-standard"
           ]
@@ -432,439 +504,6 @@
     }
   ],
   "days": [
-    {
-      "label": "Fri 04 Dec",
-      "url": "https://imc.ie/film-times/ballymena/04-12-2026#dateD",
-      "date": "2026-12-04",
-      "films": [
-        {
-          "certSystem": "bbfc",
-          "certFile": "15",
-          "title": "Buddy",
-          "luxx": false,
-          "sensory": false,
-          "status": "New Release",
-          "poster": "https://imc.ie/wp-content/uploads/posters/116680.jpg",
-          "cert": "15",
-          "runtime": 96,
-          "release": "November 27, 2026",
-          "releaseDate": "2026-11-27",
-          "director": "Casper Kelly",
-          "synopsis": "A brave girl and her friends must escape a kids' television show.",
-          "trailer": "https://www.youtube.com/watch?v=az5AtqmjovCOOmxb",
-          "date": "2026-12-04",
-          "times": [
-            "20:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106804",
-          "sessions": [
-            {
-              "day": "Fri 4 December",
-              "date": "2026-12-04",
-              "time": "20:45",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106804",
-              "luxx": false,
-              "screen": "7",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "buddy",
-          "posterFile": "data/posters/buddy.jpg",
-          "certIcon": "data/ratings/bbfc-15.svg",
-          "certLogo": "data/ratings/bbfc-BBFC.svg"
-        },
-        {
-          "certSystem": "bbfc",
-          "certFile": "12A",
-          "title": "EBENEZER",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://imc.ie/wp-content/uploads/posters/113257.jpg",
-          "cert": "12A",
-          "runtime": 120,
-          "release": "November 13, 2026",
-          "releaseDate": "2026-11-13",
-          "director": "Ti West",
-          "synopsis": "This November, Johnny Depp is Ebenezer Scrooge. The classic Christmas tale. Told like never before. From Ti West, Ebenezer also stars Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy, with Tramell Tillman and Ian McKellen.",
-          "trailer": "https://www.youtube.com/watch?v=A7lyvgnDuDE",
-          "date": "2026-12-04",
-          "times": [
-            "18:15"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106803",
-          "sessions": [
-            {
-              "day": "Fri 4 December",
-              "date": "2026-12-04",
-              "time": "18:15",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106803",
-              "luxx": false,
-              "screen": "7",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "ebenezer",
-          "posterFile": "data/posters/ebenezer.jpg",
-          "certIcon": "data/ratings/bbfc-12A.svg",
-          "certLogo": "data/ratings/bbfc-BBFC.svg"
-        },
-        {
-          "certSystem": "bbfc",
-          "certFile": "12A",
-          "title": "Focker-In-Law",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://imc.ie/wp-content/uploads/posters/112607.jpg",
-          "cert": "12A",
-          "runtime": 106,
-          "release": "November 25, 2026",
-          "releaseDate": "2026-11-25",
-          "director": "John Hamburg",
-          "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
-          "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
-          "date": "2026-12-04",
-          "times": [
-            "18:15",
-            "20:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106799",
-          "sessions": [
-            {
-              "day": "Fri 4 December",
-              "date": "2026-12-04",
-              "time": "18:15",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106799",
-              "luxx": false,
-              "screen": "4",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Fri 4 December",
-              "date": "2026-12-04",
-              "time": "20:45",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106800",
-              "luxx": false,
-              "screen": "4",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "focker-in-law",
-          "posterFile": "data/posters/focker-in-law.jpg",
-          "certIcon": "data/ratings/bbfc-12A.svg",
-          "certLogo": "data/ratings/bbfc-BBFC.svg"
-        },
-        {
-          "certSystem": "bbfc",
-          "certFile": "12A",
-          "title": "Focker-In-Law",
-          "luxx": true,
-          "sensory": false,
-          "status": "New Release",
-          "poster": "https://imc.ie/wp-content/uploads/posters/116593.jpg",
-          "cert": "12A",
-          "runtime": 106,
-          "release": "November 27, 2026",
-          "releaseDate": "2026-11-27",
-          "director": "John Hamburg",
-          "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
-          "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
-          "date": "2026-12-04",
-          "times": [
-            "17:15",
-            "19:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106794",
-          "sessions": [
-            {
-              "day": "Fri 4 December",
-              "date": "2026-12-04",
-              "time": "17:15",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106794",
-              "luxx": true,
-              "screen": "2",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-lux"
-              ]
-            },
-            {
-              "day": "Fri 4 December",
-              "date": "2026-12-04",
-              "time": "19:45",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106797",
-              "luxx": true,
-              "screen": "2",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-lux"
-              ]
-            }
-          ],
-          "slug": "focker-in-law",
-          "posterFile": "data/posters/focker-in-law.jpg",
-          "certIcon": "data/ratings/bbfc-12A.svg",
-          "certLogo": "data/ratings/bbfc-BBFC.svg"
-        },
-        {
-          "certSystem": "bbfc",
-          "certFile": "PG",
-          "title": "Hexed",
-          "luxx": false,
-          "sensory": false,
-          "status": "New Release",
-          "poster": "https://imc.ie/wp-content/uploads/posters/112291.jpg",
-          "cert": "PG",
-          "runtime": 109,
-          "release": "November 27, 2026",
-          "releaseDate": "2026-11-27",
-          "director": "Jason Hand, Fawn Veerasunthorn",
-          "synopsis": "In Walt Disney Animation Studios' all-new magical coming-of-age saga, Hexed, an impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-lled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
-          "trailer": "https://www.youtube.com/watch?v=mtC4sjABZNw",
-          "date": "2026-12-04",
-          "times": [
-            "18:10",
-            "20:35"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106801",
-          "sessions": [
-            {
-              "day": "Fri 4 December",
-              "date": "2026-12-04",
-              "time": "18:10",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106801",
-              "luxx": false,
-              "screen": "6",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Fri 4 December",
-              "date": "2026-12-04",
-              "time": "20:35",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106802",
-              "luxx": false,
-              "screen": "6",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "hexed",
-          "posterFile": "data/posters/hexed.jpg",
-          "certIcon": "data/ratings/bbfc-PG.svg",
-          "certLogo": "data/ratings/bbfc-BBFC.svg"
-        },
-        {
-          "certSystem": "bbfc",
-          "certFile": "PG",
-          "title": "The Cat In The Hat - Galactic",
-          "luxx": false,
-          "sensory": false,
-          "status": "%posterHeader%",
-          "poster": "https://imc.ie/wp-content/uploads/posters/116938.jpg",
-          "cert": "PG",
-          "runtime": 125,
-          "release": "December 4, 2026",
-          "releaseDate": "2026-12-04",
-          "director": "Erica Rivinoja, Alessandro Carloni",
-          "synopsis": "Meet the Cat In The Hat you don?t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme.",
-          "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
-          "date": "2026-12-04",
-          "times": [
-            "17:10"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106795",
-          "sessions": [
-            {
-              "day": "Fri 4 December",
-              "date": "2026-12-04",
-              "time": "17:10",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106795",
-              "luxx": false,
-              "screen": "1",
-              "threeD": false,
-              "tags": [
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "the-cat-in-the-hat-galactic",
-          "posterFile": "data/posters/the-cat-in-the-hat-galactic.jpg",
-          "certIcon": "data/ratings/bbfc-PG.svg",
-          "certLogo": "data/ratings/bbfc-BBFC.svg"
-        },
-        {
-          "certSystem": "bbfc",
-          "certFile": "12A",
-          "title": "The Hunger Games: Sunrise On The Reaping",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://imc.ie/wp-content/uploads/posters/105537.jpg",
-          "cert": "12A",
-          "runtime": 158,
-          "release": "November 18, 2026",
-          "releaseDate": "2026-11-18",
-          "director": null,
-          "synopsis": "THE HUNGER GAMES: SUNRISE ON THE REAPING revisits the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-          "trailer": "https://www.youtube.com/watch?v=MPjxijuBuSo",
-          "date": "2026-12-04",
-          "times": [
-            "19:00"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106798",
-          "sessions": [
-            {
-              "day": "Fri 4 December",
-              "date": "2026-12-04",
-              "time": "19:00",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106798",
-              "luxx": false,
-              "screen": "3",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "the-hunger-games-sunrise-on-the-reaping",
-          "posterFile": "data/posters/the-hunger-games-sunrise-on-the-reaping.jpg",
-          "certIcon": "data/ratings/bbfc-12A.svg",
-          "certLogo": "data/ratings/bbfc-BBFC.svg"
-        },
-        {
-          "certSystem": "bbfc",
-          "certFile": "12A",
-          "title": "The Hunger Games: Sunrise On The Reaping - Galactic",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://imc.ie/wp-content/uploads/posters/116796.jpg",
-          "cert": "12A",
-          "runtime": 158,
-          "release": "November 20, 2026",
-          "releaseDate": "2026-11-20",
-          "director": "Francis Lawrence",
-          "synopsis": "THE HUNGER GAMES: SUNRISE ON THE REAPING revisits the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-          "trailer": "https://www.youtube.com/watch?v=MPjxijuBuSo",
-          "date": "2026-12-04",
-          "times": [
-            "19:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106796",
-          "sessions": [
-            {
-              "day": "Fri 4 December",
-              "date": "2026-12-04",
-              "time": "19:45",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106796",
-              "luxx": false,
-              "screen": "1",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "the-hunger-games-sunrise-on-the-reaping-galactic",
-          "posterFile": "data/posters/the-hunger-games-sunrise-on-the-reaping-galactic.jpg",
-          "certIcon": "data/ratings/bbfc-12A.svg",
-          "certLogo": "data/ratings/bbfc-BBFC.svg"
-        },
-        {
-          "certSystem": "bbfc",
-          "certFile": "15",
-          "title": "Violent Night 2",
-          "luxx": false,
-          "sensory": false,
-          "status": "%posterHeader%",
-          "poster": "https://imc.ie/wp-content/uploads/posters/112570.jpg",
-          "cert": "15",
-          "runtime": 110,
-          "release": "December 4, 2026",
-          "releaseDate": "2026-12-04",
-          "director": "Tommy Wirkola",
-          "synopsis": "Violent Night 2 brings back the most unlikely action hero of the festive season as David Harbour returns as a battle-hardened Santa Claus with a surprisingly lethal skill set.",
-          "trailer": "https://www.youtube.com/watch?v=a53e4HHnx_s",
-          "date": "2026-12-04",
-          "times": [
-            "18:15",
-            "20:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106556",
-          "sessions": [
-            {
-              "day": "Fri 4 December",
-              "date": "2026-12-04",
-              "time": "18:15",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106556",
-              "luxx": false,
-              "screen": "5",
-              "threeD": false,
-              "tags": [
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Fri 4 December",
-              "date": "2026-12-04",
-              "time": "20:45",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106557",
-              "luxx": false,
-              "screen": "5",
-              "threeD": false,
-              "tags": [
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "violent-night-2",
-          "posterFile": "data/posters/violent-night-2.jpg",
-          "certIcon": "data/ratings/bbfc-15.svg",
-          "certLogo": "data/ratings/bbfc-BBFC.svg"
-        }
-      ]
-    },
     {
       "label": "Sat 05 Dec",
       "url": "https://imc.ie/film-times/ballymena/05-12-2026#dateD",
@@ -916,7 +555,7 @@
           "title": "Buddy",
           "luxx": false,
           "sensory": false,
-          "status": "New Release",
+          "status": null,
           "poster": "https://imc.ie/wp-content/uploads/posters/116680.jpg",
           "cert": "15",
           "runtime": 96,
@@ -940,7 +579,7 @@
               "screen": "7",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
@@ -949,47 +588,6 @@
           "slug": "buddy",
           "posterFile": "data/posters/buddy.jpg",
           "certIcon": "data/ratings/bbfc-15.svg",
-          "certLogo": "data/ratings/bbfc-BBFC.svg"
-        },
-        {
-          "certSystem": "bbfc",
-          "certFile": "12A",
-          "title": "EBENEZER",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://imc.ie/wp-content/uploads/posters/113257.jpg",
-          "cert": "12A",
-          "runtime": 120,
-          "release": "November 13, 2026",
-          "releaseDate": "2026-11-13",
-          "director": "Ti West",
-          "synopsis": "This November, Johnny Depp is Ebenezer Scrooge. The classic Christmas tale. Told like never before. From Ti West, Ebenezer also stars Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy, with Tramell Tillman and Ian McKellen.",
-          "trailer": "https://www.youtube.com/watch?v=A7lyvgnDuDE",
-          "date": "2026-12-05",
-          "times": [
-            "13:30"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106822",
-          "sessions": [
-            {
-              "day": "Sat 5 December",
-              "date": "2026-12-05",
-              "time": "13:30",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106822",
-              "luxx": false,
-              "screen": "7",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "ebenezer",
-          "posterFile": "data/posters/ebenezer.jpg",
-          "certIcon": "data/ratings/bbfc-12A.svg",
           "certLogo": "data/ratings/bbfc-BBFC.svg"
         },
         {
@@ -1054,7 +652,7 @@
           "title": "Focker-In-Law",
           "luxx": true,
           "sensory": false,
-          "status": "New Release",
+          "status": null,
           "poster": "https://imc.ie/wp-content/uploads/posters/116593.jpg",
           "cert": "12A",
           "runtime": 106,
@@ -1065,26 +663,11 @@
           "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
           "date": "2026-12-05",
           "times": [
-            "12:10",
             "14:40",
             "20:45"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106811",
+          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106812",
           "sessions": [
-            {
-              "day": "Sat 5 December",
-              "date": "2026-12-05",
-              "time": "12:10",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106811",
-              "luxx": true,
-              "screen": "2",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-lux"
-              ]
-            },
             {
               "day": "Sat 5 December",
               "date": "2026-12-05",
@@ -1094,7 +677,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-lux"
               ]
@@ -1108,7 +691,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-lux"
               ]
@@ -1125,7 +708,7 @@
           "title": "Hexed",
           "luxx": false,
           "sensory": false,
-          "status": "New Release",
+          "status": null,
           "poster": "https://imc.ie/wp-content/uploads/posters/112291.jpg",
           "cert": "PG",
           "runtime": 109,
@@ -1136,27 +719,12 @@
           "trailer": "https://www.youtube.com/watch?v=mtC4sjABZNw",
           "date": "2026-12-05",
           "times": [
-            "13:05",
             "15:35",
             "18:05",
             "20:35"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106820",
+          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106821",
           "sessions": [
-            {
-              "day": "Sat 5 December",
-              "date": "2026-12-05",
-              "time": "13:05",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106820",
-              "luxx": false,
-              "screen": "6",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-standard"
-              ]
-            },
             {
               "day": "Sat 5 December",
               "date": "2026-12-05",
@@ -1166,7 +734,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
@@ -1180,7 +748,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
@@ -1194,7 +762,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
@@ -1251,7 +819,7 @@
           "title": "The Cat In The Hat",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://imc.ie/wp-content/uploads/posters/116901.jpg",
           "cert": "PG",
           "runtime": 125,
@@ -1262,38 +830,10 @@
           "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
           "date": "2026-12-05",
           "times": [
-            "12:30",
-            "13:05",
             "15:35"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106817",
+          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106819",
           "sessions": [
-            {
-              "day": "Sat 5 December",
-              "date": "2026-12-05",
-              "time": "12:30",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106817",
-              "luxx": false,
-              "screen": "4",
-              "threeD": false,
-              "tags": [
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Sat 5 December",
-              "date": "2026-12-05",
-              "time": "13:05",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106818",
-              "luxx": false,
-              "screen": "5",
-              "threeD": false,
-              "tags": [
-                "evening",
-                "seating-standard"
-              ]
-            },
             {
               "day": "Sat 5 December",
               "date": "2026-12-05",
@@ -1303,6 +843,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1319,7 +860,7 @@
           "title": "The Cat In The Hat - Galactic",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://imc.ie/wp-content/uploads/posters/116938.jpg",
           "cert": "PG",
           "runtime": 125,
@@ -1330,26 +871,12 @@
           "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
           "date": "2026-12-05",
           "times": [
-            "11:45",
             "14:20",
             "16:55",
             "19:30"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106810",
+          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106417",
           "sessions": [
-            {
-              "day": "Sat 5 December",
-              "date": "2026-12-05",
-              "time": "11:45",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106810",
-              "luxx": false,
-              "screen": "1",
-              "threeD": false,
-              "tags": [
-                "evening",
-                "seating-standard"
-              ]
-            },
             {
               "day": "Sat 5 December",
               "date": "2026-12-05",
@@ -1359,6 +886,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1372,6 +900,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1385,6 +914,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1412,26 +942,11 @@
           "trailer": "https://www.youtube.com/watch?v=MPjxijuBuSo",
           "date": "2026-12-05",
           "times": [
-            "12:20",
             "15:40",
             "19:00"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106814",
+          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106815",
           "sessions": [
-            {
-              "day": "Sat 5 December",
-              "date": "2026-12-05",
-              "time": "12:20",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106814",
-              "luxx": false,
-              "screen": "3",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            },
             {
               "day": "Sat 5 December",
               "date": "2026-12-05",
@@ -1472,7 +987,7 @@
           "title": "Violent Night 2",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://imc.ie/wp-content/uploads/posters/112570.jpg",
           "cert": "15",
           "runtime": 110,
@@ -1480,7 +995,7 @@
           "releaseDate": "2026-12-04",
           "director": "Tommy Wirkola",
           "synopsis": "Violent Night 2 brings back the most unlikely action hero of the festive season as David Harbour returns as a battle-hardened Santa Claus with a surprisingly lethal skill set.",
-          "trailer": "https://www.youtube.com/watch?v=a53e4HHnx_s",
+          "trailer": "https://www.youtube.com/watch?v=FmM2giDwLAE",
           "date": "2026-12-05",
           "times": [
             "18:15",
@@ -1497,6 +1012,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1510,6 +1026,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1573,7 +1090,7 @@
           "title": "Buddy",
           "luxx": false,
           "sensory": false,
-          "status": "New Release",
+          "status": null,
           "poster": "https://imc.ie/wp-content/uploads/posters/116680.jpg",
           "cert": "15",
           "runtime": 96,
@@ -1597,7 +1114,7 @@
               "screen": "7",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
@@ -1771,7 +1288,7 @@
           "title": "Focker-In-Law",
           "luxx": true,
           "sensory": false,
-          "status": "New Release",
+          "status": null,
           "poster": "https://imc.ie/wp-content/uploads/posters/116593.jpg",
           "cert": "12A",
           "runtime": 106,
@@ -1796,7 +1313,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-lux"
               ]
@@ -1810,7 +1327,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-lux"
               ]
@@ -1827,7 +1344,7 @@
           "title": "Hexed",
           "luxx": false,
           "sensory": false,
-          "status": "New Release",
+          "status": null,
           "poster": "https://imc.ie/wp-content/uploads/posters/112291.jpg",
           "cert": "PG",
           "runtime": 109,
@@ -1854,7 +1371,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
@@ -1868,7 +1385,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
@@ -1882,7 +1399,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
@@ -1896,7 +1413,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
@@ -1913,7 +1430,7 @@
           "title": "The Cat In The Hat",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://imc.ie/wp-content/uploads/posters/116901.jpg",
           "cert": "PG",
           "runtime": 125,
@@ -1938,6 +1455,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1951,6 +1469,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1967,7 +1486,7 @@
           "title": "The Cat In The Hat - Galactic",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://imc.ie/wp-content/uploads/posters/116938.jpg",
           "cert": "PG",
           "runtime": 125,
@@ -1994,6 +1513,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -2007,6 +1527,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -2020,6 +1541,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -2033,6 +1555,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -2120,7 +1643,7 @@
           "title": "Violent Night 2",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://imc.ie/wp-content/uploads/posters/112570.jpg",
           "cert": "15",
           "runtime": 110,
@@ -2128,7 +1651,7 @@
           "releaseDate": "2026-12-04",
           "director": "Tommy Wirkola",
           "synopsis": "Violent Night 2 brings back the most unlikely action hero of the festive season as David Harbour returns as a battle-hardened Santa Claus with a surprisingly lethal skill set.",
-          "trailer": "https://www.youtube.com/watch?v=a53e4HHnx_s",
+          "trailer": "https://www.youtube.com/watch?v=FmM2giDwLAE",
           "date": "2026-12-06",
           "times": [
             "18:15",
@@ -2145,6 +1668,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -2158,398 +1682,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "violent-night-2",
-          "posterFile": "data/posters/violent-night-2.jpg",
-          "certIcon": "data/ratings/bbfc-15.svg",
-          "certLogo": "data/ratings/bbfc-BBFC.svg"
-        }
-      ]
-    },
-    {
-      "label": "Mon 07 Dec",
-      "url": "https://imc.ie/film-times/ballymena/07-12-2026#dateD",
-      "date": "2026-12-07",
-      "films": [
-        {
-          "certSystem": "bbfc",
-          "certFile": "15",
-          "title": "Buddy",
-          "luxx": false,
-          "sensory": false,
-          "status": "New Release",
-          "poster": "https://imc.ie/wp-content/uploads/posters/116680.jpg",
-          "cert": "15",
-          "runtime": 96,
-          "release": "November 27, 2026",
-          "releaseDate": "2026-11-27",
-          "director": "Casper Kelly",
-          "synopsis": "A brave girl and her friends must escape a kids' television show.",
-          "trailer": "https://www.youtube.com/watch?v=az5AtqmjovCOOmxb",
-          "date": "2026-12-07",
-          "times": [
-            "20:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106854",
-          "sessions": [
-            {
-              "day": "Mon 7 December",
-              "date": "2026-12-07",
-              "time": "20:45",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106854",
-              "luxx": false,
-              "screen": "7",
-              "threeD": false,
-              "tags": [
                 "new",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "buddy",
-          "posterFile": "data/posters/buddy.jpg",
-          "certIcon": "data/ratings/bbfc-15.svg",
-          "certLogo": "data/ratings/bbfc-BBFC.svg"
-        },
-        {
-          "certSystem": "bbfc",
-          "certFile": "12A",
-          "title": "EBENEZER",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://imc.ie/wp-content/uploads/posters/113257.jpg",
-          "cert": "12A",
-          "runtime": 120,
-          "release": "November 13, 2026",
-          "releaseDate": "2026-11-13",
-          "director": "Ti West",
-          "synopsis": "This November, Johnny Depp is Ebenezer Scrooge. The classic Christmas tale. Told like never before. From Ti West, Ebenezer also stars Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy, with Tramell Tillman and Ian McKellen.",
-          "trailer": "https://www.youtube.com/watch?v=A7lyvgnDuDE",
-          "date": "2026-12-07",
-          "times": [
-            "18:15"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106853",
-          "sessions": [
-            {
-              "day": "Mon 7 December",
-              "date": "2026-12-07",
-              "time": "18:15",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106853",
-              "luxx": false,
-              "screen": "7",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "ebenezer",
-          "posterFile": "data/posters/ebenezer.jpg",
-          "certIcon": "data/ratings/bbfc-12A.svg",
-          "certLogo": "data/ratings/bbfc-BBFC.svg"
-        },
-        {
-          "certSystem": "bbfc",
-          "certFile": "12A",
-          "title": "Focker-In-Law",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://imc.ie/wp-content/uploads/posters/112607.jpg",
-          "cert": "12A",
-          "runtime": 106,
-          "release": "November 25, 2026",
-          "releaseDate": "2026-11-25",
-          "director": "John Hamburg",
-          "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
-          "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
-          "date": "2026-12-07",
-          "times": [
-            "18:15",
-            "20:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106849",
-          "sessions": [
-            {
-              "day": "Mon 7 December",
-              "date": "2026-12-07",
-              "time": "18:15",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106849",
-              "luxx": false,
-              "screen": "4",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Mon 7 December",
-              "date": "2026-12-07",
-              "time": "20:45",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106850",
-              "luxx": false,
-              "screen": "4",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "focker-in-law",
-          "posterFile": "data/posters/focker-in-law.jpg",
-          "certIcon": "data/ratings/bbfc-12A.svg",
-          "certLogo": "data/ratings/bbfc-BBFC.svg"
-        },
-        {
-          "certSystem": "bbfc",
-          "certFile": "12A",
-          "title": "Focker-In-Law",
-          "luxx": true,
-          "sensory": false,
-          "status": "New Release",
-          "poster": "https://imc.ie/wp-content/uploads/posters/116593.jpg",
-          "cert": "12A",
-          "runtime": 106,
-          "release": "November 27, 2026",
-          "releaseDate": "2026-11-27",
-          "director": "John Hamburg",
-          "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
-          "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
-          "date": "2026-12-07",
-          "times": [
-            "17:15",
-            "19:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106855",
-          "sessions": [
-            {
-              "day": "Mon 7 December",
-              "date": "2026-12-07",
-              "time": "17:15",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106855",
-              "luxx": true,
-              "screen": "2",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-lux"
-              ]
-            },
-            {
-              "day": "Mon 7 December",
-              "date": "2026-12-07",
-              "time": "19:45",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106856",
-              "luxx": true,
-              "screen": "2",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-lux"
-              ]
-            }
-          ],
-          "slug": "focker-in-law",
-          "posterFile": "data/posters/focker-in-law.jpg",
-          "certIcon": "data/ratings/bbfc-12A.svg",
-          "certLogo": "data/ratings/bbfc-BBFC.svg"
-        },
-        {
-          "certSystem": "bbfc",
-          "certFile": "PG",
-          "title": "Hexed",
-          "luxx": false,
-          "sensory": false,
-          "status": "New Release",
-          "poster": "https://imc.ie/wp-content/uploads/posters/112291.jpg",
-          "cert": "PG",
-          "runtime": 109,
-          "release": "November 27, 2026",
-          "releaseDate": "2026-11-27",
-          "director": "Jason Hand, Fawn Veerasunthorn",
-          "synopsis": "In Walt Disney Animation Studios' all-new magical coming-of-age saga, Hexed, an impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-lled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
-          "trailer": "https://www.youtube.com/watch?v=mtC4sjABZNw",
-          "date": "2026-12-07",
-          "times": [
-            "18:10",
-            "20:35"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106851",
-          "sessions": [
-            {
-              "day": "Mon 7 December",
-              "date": "2026-12-07",
-              "time": "18:10",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106851",
-              "luxx": false,
-              "screen": "6",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Mon 7 December",
-              "date": "2026-12-07",
-              "time": "20:35",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106852",
-              "luxx": false,
-              "screen": "6",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "hexed",
-          "posterFile": "data/posters/hexed.jpg",
-          "certIcon": "data/ratings/bbfc-PG.svg",
-          "certLogo": "data/ratings/bbfc-BBFC.svg"
-        },
-        {
-          "certSystem": "bbfc",
-          "certFile": "PG",
-          "title": "The Cat In The Hat - Galactic",
-          "luxx": false,
-          "sensory": false,
-          "status": "%posterHeader%",
-          "poster": "https://imc.ie/wp-content/uploads/posters/116938.jpg",
-          "cert": "PG",
-          "runtime": 125,
-          "release": "December 4, 2026",
-          "releaseDate": "2026-12-04",
-          "director": "Erica Rivinoja, Alessandro Carloni",
-          "synopsis": "Meet the Cat In The Hat you don?t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme.",
-          "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
-          "date": "2026-12-07",
-          "times": [
-            "17:10"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106846",
-          "sessions": [
-            {
-              "day": "Mon 7 December",
-              "date": "2026-12-07",
-              "time": "17:10",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106846",
-              "luxx": false,
-              "screen": "1",
-              "threeD": false,
-              "tags": [
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "the-cat-in-the-hat-galactic",
-          "posterFile": "data/posters/the-cat-in-the-hat-galactic.jpg",
-          "certIcon": "data/ratings/bbfc-PG.svg",
-          "certLogo": "data/ratings/bbfc-BBFC.svg"
-        },
-        {
-          "certSystem": "bbfc",
-          "certFile": "12A",
-          "title": "The Hunger Games: Sunrise On The Reaping - Galactic",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://imc.ie/wp-content/uploads/posters/116796.jpg",
-          "cert": "12A",
-          "runtime": 158,
-          "release": "November 20, 2026",
-          "releaseDate": "2026-11-20",
-          "director": "Francis Lawrence",
-          "synopsis": "THE HUNGER GAMES: SUNRISE ON THE REAPING revisits the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-          "trailer": "https://www.youtube.com/watch?v=MPjxijuBuSo",
-          "date": "2026-12-07",
-          "times": [
-            "19:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106847",
-          "sessions": [
-            {
-              "day": "Mon 7 December",
-              "date": "2026-12-07",
-              "time": "19:45",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106847",
-              "luxx": false,
-              "screen": "1",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "the-hunger-games-sunrise-on-the-reaping-galactic",
-          "posterFile": "data/posters/the-hunger-games-sunrise-on-the-reaping-galactic.jpg",
-          "certIcon": "data/ratings/bbfc-12A.svg",
-          "certLogo": "data/ratings/bbfc-BBFC.svg"
-        },
-        {
-          "certSystem": "bbfc",
-          "certFile": "15",
-          "title": "Violent Night 2",
-          "luxx": false,
-          "sensory": false,
-          "status": "%posterHeader%",
-          "poster": "https://imc.ie/wp-content/uploads/posters/112570.jpg",
-          "cert": "15",
-          "runtime": 110,
-          "release": "December 4, 2026",
-          "releaseDate": "2026-12-04",
-          "director": "Tommy Wirkola",
-          "synopsis": "Violent Night 2 brings back the most unlikely action hero of the festive season as David Harbour returns as a battle-hardened Santa Claus with a surprisingly lethal skill set.",
-          "trailer": "https://www.youtube.com/watch?v=a53e4HHnx_s",
-          "date": "2026-12-07",
-          "times": [
-            "18:15",
-            "20:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106564",
-          "sessions": [
-            {
-              "day": "Mon 7 December",
-              "date": "2026-12-07",
-              "time": "18:15",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106564",
-              "luxx": false,
-              "screen": "5",
-              "threeD": false,
-              "tags": [
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Mon 7 December",
-              "date": "2026-12-07",
-              "time": "20:45",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106563",
-              "luxx": false,
-              "screen": "5",
-              "threeD": false,
-              "tags": [
                 "evening",
                 "seating-standard"
               ]
@@ -2573,7 +1706,7 @@
           "title": "Buddy",
           "luxx": false,
           "sensory": false,
-          "status": "New Release",
+          "status": null,
           "poster": "https://imc.ie/wp-content/uploads/posters/116680.jpg",
           "cert": "15",
           "runtime": 96,
@@ -2597,7 +1730,7 @@
               "screen": "7",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
@@ -2711,7 +1844,7 @@
           "title": "Focker-In-Law",
           "luxx": true,
           "sensory": false,
-          "status": "New Release",
+          "status": null,
           "poster": "https://imc.ie/wp-content/uploads/posters/116593.jpg",
           "cert": "12A",
           "runtime": 106,
@@ -2736,7 +1869,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
@@ -2750,7 +1883,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
@@ -2767,7 +1900,7 @@
           "title": "Hexed",
           "luxx": false,
           "sensory": false,
-          "status": "New Release",
+          "status": null,
           "poster": "https://imc.ie/wp-content/uploads/posters/112291.jpg",
           "cert": "PG",
           "runtime": 109,
@@ -2792,7 +1925,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
@@ -2806,7 +1939,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
@@ -2823,7 +1956,7 @@
           "title": "The Cat In The Hat - Galactic",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://imc.ie/wp-content/uploads/posters/116938.jpg",
           "cert": "PG",
           "runtime": 125,
@@ -2847,6 +1980,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -2945,7 +2079,7 @@
           "title": "Violent Night 2",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://imc.ie/wp-content/uploads/posters/112570.jpg",
           "cert": "15",
           "runtime": 110,
@@ -2953,7 +2087,7 @@
           "releaseDate": "2026-12-04",
           "director": "Tommy Wirkola",
           "synopsis": "Violent Night 2 brings back the most unlikely action hero of the festive season as David Harbour returns as a battle-hardened Santa Claus with a surprisingly lethal skill set.",
-          "trailer": "https://www.youtube.com/watch?v=a53e4HHnx_s",
+          "trailer": "https://www.youtube.com/watch?v=FmM2giDwLAE",
           "date": "2026-12-08",
           "times": [
             "18:15",
@@ -2970,6 +2104,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -2983,6 +2118,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -3006,7 +2142,7 @@
           "title": "Buddy",
           "luxx": false,
           "sensory": false,
-          "status": "New Release",
+          "status": null,
           "poster": "https://imc.ie/wp-content/uploads/posters/116680.jpg",
           "cert": "15",
           "runtime": 96,
@@ -3030,7 +2166,7 @@
               "screen": "7",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
@@ -3144,7 +2280,7 @@
           "title": "Focker-In-Law",
           "luxx": true,
           "sensory": false,
-          "status": "New Release",
+          "status": null,
           "poster": "https://imc.ie/wp-content/uploads/posters/116593.jpg",
           "cert": "12A",
           "runtime": 106,
@@ -3169,7 +2305,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-lux"
               ]
@@ -3183,7 +2319,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-lux"
               ]
@@ -3200,7 +2336,7 @@
           "title": "Hexed",
           "luxx": false,
           "sensory": false,
-          "status": "New Release",
+          "status": null,
           "poster": "https://imc.ie/wp-content/uploads/posters/112291.jpg",
           "cert": "PG",
           "runtime": 109,
@@ -3225,7 +2361,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
@@ -3239,7 +2375,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
@@ -3312,7 +2448,7 @@
           "title": "Violent Night 2",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://imc.ie/wp-content/uploads/posters/112570.jpg",
           "cert": "15",
           "runtime": 110,
@@ -3320,7 +2456,7 @@
           "releaseDate": "2026-12-04",
           "director": "Tommy Wirkola",
           "synopsis": "Violent Night 2 brings back the most unlikely action hero of the festive season as David Harbour returns as a battle-hardened Santa Claus with a surprisingly lethal skill set.",
-          "trailer": "https://www.youtube.com/watch?v=a53e4HHnx_s",
+          "trailer": "https://www.youtube.com/watch?v=FmM2giDwLAE",
           "date": "2026-12-09",
           "times": [
             "18:15",
@@ -3337,6 +2473,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -3350,6 +2487,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -3404,501 +2542,55 @@
       ]
     },
     {
-      "label": "Thu 10 Dec",
-      "url": "https://imc.ie/film-times/ballymena/10-12-2026#dateD",
-      "date": "2026-12-10",
+      "label": "Sat 12 Dec",
+      "url": "https://imc.ie/film-times/ballymena/12-12-2026#dateD",
+      "date": "2026-12-12",
       "films": [
         {
           "certSystem": "bbfc",
-          "certFile": "15",
-          "title": "Buddy",
+          "certFile": "PG",
+          "title": "Home Alone 2: Lost In New York",
           "luxx": false,
           "sensory": false,
-          "status": "New Release",
-          "poster": "https://imc.ie/wp-content/uploads/posters/116680.jpg",
-          "cert": "15",
-          "runtime": 96,
-          "release": "November 27, 2026",
-          "releaseDate": "2026-11-27",
-          "director": "Casper Kelly",
-          "synopsis": "A brave girl and her friends must escape a kids' television show.",
-          "trailer": "https://www.youtube.com/watch?v=az5AtqmjovCOOmxb",
-          "date": "2026-12-10",
-          "times": [
-            "20:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106887",
-          "sessions": [
-            {
-              "day": "Thu 10 December",
-              "date": "2026-12-10",
-              "time": "20:45",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106887",
-              "luxx": false,
-              "screen": "7",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "buddy",
-          "posterFile": "data/posters/buddy.jpg",
-          "certIcon": "data/ratings/bbfc-15.svg",
-          "certLogo": "data/ratings/bbfc-BBFC.svg"
-        },
-        {
-          "certSystem": "bbfc",
-          "certFile": "12A",
-          "title": "EBENEZER",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://imc.ie/wp-content/uploads/posters/113257.jpg",
-          "cert": "12A",
+          "status": "Coming Soon",
+          "poster": "https://imc.ie/wp-content/uploads/posters/585.jpg",
+          "cert": "PG",
           "runtime": 120,
-          "release": "November 13, 2026",
-          "releaseDate": "2026-11-13",
-          "director": "Ti West",
-          "synopsis": "This November, Johnny Depp is Ebenezer Scrooge. The classic Christmas tale. Told like never before. From Ti West, Ebenezer also stars Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy, with Tramell Tillman and Ian McKellen.",
-          "trailer": "https://www.youtube.com/watch?v=A7lyvgnDuDE",
-          "date": "2026-12-10",
+          "release": "December 12, 2026",
+          "releaseDate": "2026-12-12",
+          "director": "Chris Colombus",
+          "synopsis": "The McCallister's go on holiday to Florida while Kevin accidentally gets on a plane to NYC with a bag full of money.",
+          "trailer": null,
+          "date": "2026-12-12",
           "times": [
-            "18:15"
+            "17:00"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106886",
+          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=105972",
           "sessions": [
             {
-              "day": "Thu 10 December",
-              "date": "2026-12-10",
-              "time": "18:15",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106886",
+              "day": "Sat 12 December",
+              "date": "2026-12-12",
+              "time": "17:00",
+              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=105972",
               "luxx": false,
               "screen": "7",
               "threeD": false,
               "tags": [
-                "released",
+                "advance",
                 "evening",
                 "seating-standard"
               ]
             }
           ],
-          "slug": "ebenezer",
-          "posterFile": "data/posters/ebenezer.jpg",
-          "certIcon": "data/ratings/bbfc-12A.svg",
-          "certLogo": "data/ratings/bbfc-BBFC.svg"
-        },
-        {
-          "certSystem": "bbfc",
-          "certFile": "12A",
-          "title": "Focker-In-Law",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://imc.ie/wp-content/uploads/posters/112607.jpg",
-          "cert": "12A",
-          "runtime": 106,
-          "release": "November 25, 2026",
-          "releaseDate": "2026-11-25",
-          "director": "John Hamburg",
-          "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
-          "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
-          "date": "2026-12-10",
-          "times": [
-            "18:15",
-            "20:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106882",
-          "sessions": [
-            {
-              "day": "Thu 10 December",
-              "date": "2026-12-10",
-              "time": "18:15",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106882",
-              "luxx": false,
-              "screen": "4",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Thu 10 December",
-              "date": "2026-12-10",
-              "time": "20:45",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106883",
-              "luxx": false,
-              "screen": "4",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "focker-in-law",
-          "posterFile": "data/posters/focker-in-law.jpg",
-          "certIcon": "data/ratings/bbfc-12A.svg",
-          "certLogo": "data/ratings/bbfc-BBFC.svg"
-        },
-        {
-          "certSystem": "bbfc",
-          "certFile": "12A",
-          "title": "Focker-In-Law",
-          "luxx": true,
-          "sensory": false,
-          "status": "New Release",
-          "poster": "https://imc.ie/wp-content/uploads/posters/116593.jpg",
-          "cert": "12A",
-          "runtime": 106,
-          "release": "November 27, 2026",
-          "releaseDate": "2026-11-27",
-          "director": "John Hamburg",
-          "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
-          "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
-          "date": "2026-12-10",
-          "times": [
-            "17:15",
-            "19:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106888",
-          "sessions": [
-            {
-              "day": "Thu 10 December",
-              "date": "2026-12-10",
-              "time": "17:15",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106888",
-              "luxx": true,
-              "screen": "2",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-lux"
-              ]
-            },
-            {
-              "day": "Thu 10 December",
-              "date": "2026-12-10",
-              "time": "19:45",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106889",
-              "luxx": true,
-              "screen": "2",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-lux"
-              ]
-            }
-          ],
-          "slug": "focker-in-law",
-          "posterFile": "data/posters/focker-in-law.jpg",
-          "certIcon": "data/ratings/bbfc-12A.svg",
-          "certLogo": "data/ratings/bbfc-BBFC.svg"
-        },
-        {
-          "certSystem": "bbfc",
-          "certFile": "PG",
-          "title": "Hexed",
-          "luxx": false,
-          "sensory": false,
-          "status": "New Release",
-          "poster": "https://imc.ie/wp-content/uploads/posters/112291.jpg",
-          "cert": "PG",
-          "runtime": 109,
-          "release": "November 27, 2026",
-          "releaseDate": "2026-11-27",
-          "director": "Jason Hand, Fawn Veerasunthorn",
-          "synopsis": "In Walt Disney Animation Studios' all-new magical coming-of-age saga, Hexed, an impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-lled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
-          "trailer": "https://www.youtube.com/watch?v=mtC4sjABZNw",
-          "date": "2026-12-10",
-          "times": [
-            "18:10",
-            "20:35"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106884",
-          "sessions": [
-            {
-              "day": "Thu 10 December",
-              "date": "2026-12-10",
-              "time": "18:10",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106884",
-              "luxx": false,
-              "screen": "6",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Thu 10 December",
-              "date": "2026-12-10",
-              "time": "20:35",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106885",
-              "luxx": false,
-              "screen": "6",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "hexed",
-          "posterFile": "data/posters/hexed.jpg",
+          "slug": "home-alone-2-lost-in-new-york",
+          "posterFile": "data/posters/home-alone-2-lost-in-new-york.jpg",
           "certIcon": "data/ratings/bbfc-PG.svg",
-          "certLogo": "data/ratings/bbfc-BBFC.svg"
-        },
-        {
-          "certSystem": "bbfc",
-          "certFile": "PG",
-          "title": "The Cat In The Hat - Galactic",
-          "luxx": false,
-          "sensory": false,
-          "status": "%posterHeader%",
-          "poster": "https://imc.ie/wp-content/uploads/posters/116938.jpg",
-          "cert": "PG",
-          "runtime": 125,
-          "release": "December 4, 2026",
-          "releaseDate": "2026-12-04",
-          "director": "Erica Rivinoja, Alessandro Carloni",
-          "synopsis": "Meet the Cat In The Hat you don?t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme.",
-          "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
-          "date": "2026-12-10",
-          "times": [
-            "17:10"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106879",
-          "sessions": [
-            {
-              "day": "Thu 10 December",
-              "date": "2026-12-10",
-              "time": "17:10",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106879",
-              "luxx": false,
-              "screen": "1",
-              "threeD": false,
-              "tags": [
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "the-cat-in-the-hat-galactic",
-          "posterFile": "data/posters/the-cat-in-the-hat-galactic.jpg",
-          "certIcon": "data/ratings/bbfc-PG.svg",
-          "certLogo": "data/ratings/bbfc-BBFC.svg"
-        },
-        {
-          "certSystem": "bbfc",
-          "certFile": "12A",
-          "title": "The Hunger Games: Sunrise On The Reaping",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://imc.ie/wp-content/uploads/posters/105537.jpg",
-          "cert": "12A",
-          "runtime": 158,
-          "release": "November 18, 2026",
-          "releaseDate": "2026-11-18",
-          "director": null,
-          "synopsis": "THE HUNGER GAMES: SUNRISE ON THE REAPING revisits the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-          "trailer": "https://www.youtube.com/watch?v=MPjxijuBuSo",
-          "date": "2026-12-10",
-          "times": [
-            "19:00"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106881",
-          "sessions": [
-            {
-              "day": "Thu 10 December",
-              "date": "2026-12-10",
-              "time": "19:00",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106881",
-              "luxx": false,
-              "screen": "3",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "the-hunger-games-sunrise-on-the-reaping",
-          "posterFile": "data/posters/the-hunger-games-sunrise-on-the-reaping.jpg",
-          "certIcon": "data/ratings/bbfc-12A.svg",
-          "certLogo": "data/ratings/bbfc-BBFC.svg"
-        },
-        {
-          "certSystem": "bbfc",
-          "certFile": "12A",
-          "title": "The Hunger Games: Sunrise On The Reaping - Galactic",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://imc.ie/wp-content/uploads/posters/116796.jpg",
-          "cert": "12A",
-          "runtime": 158,
-          "release": "November 20, 2026",
-          "releaseDate": "2026-11-20",
-          "director": "Francis Lawrence",
-          "synopsis": "THE HUNGER GAMES: SUNRISE ON THE REAPING revisits the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-          "trailer": "https://www.youtube.com/watch?v=MPjxijuBuSo",
-          "date": "2026-12-10",
-          "times": [
-            "19:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106880",
-          "sessions": [
-            {
-              "day": "Thu 10 December",
-              "date": "2026-12-10",
-              "time": "19:45",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106880",
-              "luxx": false,
-              "screen": "1",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "the-hunger-games-sunrise-on-the-reaping-galactic",
-          "posterFile": "data/posters/the-hunger-games-sunrise-on-the-reaping-galactic.jpg",
-          "certIcon": "data/ratings/bbfc-12A.svg",
-          "certLogo": "data/ratings/bbfc-BBFC.svg"
-        },
-        {
-          "certSystem": "bbfc",
-          "certFile": "15",
-          "title": "Violent Night 2",
-          "luxx": false,
-          "sensory": false,
-          "status": "%posterHeader%",
-          "poster": "https://imc.ie/wp-content/uploads/posters/112570.jpg",
-          "cert": "15",
-          "runtime": 110,
-          "release": "December 4, 2026",
-          "releaseDate": "2026-12-04",
-          "director": "Tommy Wirkola",
-          "synopsis": "Violent Night 2 brings back the most unlikely action hero of the festive season as David Harbour returns as a battle-hardened Santa Claus with a surprisingly lethal skill set.",
-          "trailer": "https://www.youtube.com/watch?v=a53e4HHnx_s",
-          "date": "2026-12-10",
-          "times": [
-            "18:15",
-            "20:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106570",
-          "sessions": [
-            {
-              "day": "Thu 10 December",
-              "date": "2026-12-10",
-              "time": "18:15",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106570",
-              "luxx": false,
-              "screen": "5",
-              "threeD": false,
-              "tags": [
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Thu 10 December",
-              "date": "2026-12-10",
-              "time": "20:45",
-              "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106569",
-              "luxx": false,
-              "screen": "5",
-              "threeD": false,
-              "tags": [
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "violent-night-2",
-          "posterFile": "data/posters/violent-night-2.jpg",
-          "certIcon": "data/ratings/bbfc-15.svg",
           "certLogo": "data/ratings/bbfc-BBFC.svg"
         }
       ]
-    },
-    {
-      "label": "Fri 11 Dec",
-      "url": "https://imc.ie/film-times/ballymena/11-12-2026#dateD",
-      "date": "2026-12-11",
-      "films": []
     }
   ],
   "comingSoon": [
-    {
-      "certSystem": "bbfc",
-      "certFile": "PG",
-      "title": "Andre Rieu's Christmas Concert: Let It Snow",
-      "luxx": false,
-      "sensory": false,
-      "status": "Coming Soon",
-      "poster": "https://imc.ie/wp-content/uploads/posters/112259.jpg",
-      "cert": "PG",
-      "runtime": 165,
-      "release": "December 5, 2026",
-      "releaseDate": "2026-12-05",
-      "director": null,
-      "synopsis": "André Rieu and his Johann Strauss Orchestra return with a brand-new Christmas concert, bringing a premium festive event to cinemas. Featuring the extraordinary voice of Emma Kok, renowned tenors and special guests, this production is designed to delight audiences and drive seasonal attendance.",
-      "trailer": null,
-      "date": "2026-12-05",
-      "times": [
-        "17:00"
-      ],
-      "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106555",
-      "sessions": [
-        {
-          "day": "Sat 5 December",
-          "date": "2026-12-05",
-          "time": "17:00",
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106555",
-          "luxx": false,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sun 6 December",
-          "date": "2026-12-06",
-          "time": "14:00",
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=106560",
-          "luxx": false,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        }
-      ],
-      "slug": "andre-rieu-s-christmas-concert-let-it-snow",
-      "posterFile": "data/posters/andre-rieu-s-christmas-concert-let-it-snow.jpg",
-      "certIcon": "data/ratings/bbfc-PG.svg",
-      "certLogo": "data/ratings/bbfc-BBFC.svg"
-    },
     {
       "certSystem": "bbfc",
       "certFile": "TBC",
@@ -4852,47 +3544,6 @@
     {
       "certSystem": "bbfc",
       "certFile": "PG",
-      "title": "Home Alone",
-      "luxx": false,
-      "sensory": false,
-      "status": "Coming Soon",
-      "poster": "https://imc.ie/wp-content/uploads/posters/64287.jpg",
-      "cert": "PG",
-      "runtime": 100,
-      "release": "December 5, 2026",
-      "releaseDate": "2026-12-05",
-      "director": "Chris Columbus",
-      "synopsis": "When bratty 8-year-old Kevin McCallister (Macaulay Culkin) acts out the night before a family trip to Paris, his mother (Catherine O'Hara) makes him sleep in the attic. After the McCallisters mistakenly leave for the airport without Kevin, he awakens to an empty house and assumes his wish to have no family has come true. But his excitement sours when he realizes that two con men (Joe Pesci, Daniel Stern) plan to rob the McCallister residence, and that he alone must protect the family home.",
-      "trailer": "https://www.youtube.com/watch?v=dzdpqRGA1qc",
-      "date": "2026-12-05",
-      "times": [
-        "17:00"
-      ],
-      "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=105971",
-      "sessions": [
-        {
-          "day": "Sat 5 December",
-          "date": "2026-12-05",
-          "time": "17:00",
-          "book": "https://booking.imc.ie/booking/?cinema=ballymena&stage=tickets&perf=105971",
-          "luxx": false,
-          "screen": "7",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        }
-      ],
-      "slug": "home-alone",
-      "posterFile": "data/posters/home-alone.jpg",
-      "certIcon": "data/ratings/bbfc-PG.svg",
-      "certLogo": "data/ratings/bbfc-BBFC.svg"
-    },
-    {
-      "certSystem": "bbfc",
-      "certFile": "PG",
       "title": "Home Alone 2: Lost In New York",
       "luxx": false,
       "sensory": false,
@@ -5822,97 +4473,27 @@
     }
   ],
   "log": [
-    "home: 1 films parsed",
-    "today: 9 films parsed",
-    "day-04-12-2026-dated: 9 films parsed",
-    "day-05-12-2026-dated: 11 films parsed",
+    "page failed: home 520 https://imc.ie/ballymena",
+    "today: 10 films parsed",
+    "day-05-12-2026-dated: 10 films parsed",
     "day-06-12-2026-dated: 10 films parsed",
-    "day-07-12-2026-dated: 8 films parsed",
+    "day failed: https://imc.ie/film-times/ballymena/07-12-2026#dateD 520 https://imc.ie/film-times/ballymena/07-12-2026#dateD",
     "day-08-12-2026-dated: 9 films parsed",
     "day-09-12-2026-dated: 8 films parsed",
-    "day-10-12-2026-dated: 9 films parsed",
-    "day-11-12-2026-dated: 0 films parsed",
-    "page failed: advance 520 https://imc.ie/advance-bookings/ballymena/",
+    "day failed: https://imc.ie/film-times/ballymena/10-12-2026#dateD 520 https://imc.ie/film-times/ballymena/10-12-2026#dateD",
+    "day failed: https://imc.ie/film-times/ballymena/11-12-2026#dateD 520 https://imc.ie/film-times/ballymena/11-12-2026#dateD",
+    "day-12-12-2026-dated: 1 films parsed",
+    "advance: 6 films parsed",
     "page failed: kids 520 https://imc.ie/kids-club/ballymena/",
     "luxx: 2 films parsed",
-    "booking pages read: 9 (Fri, Sat, Sun, Mon, Tue, Wed, Thu)",
+    "booking pages read: 9 (Sat, Sun, Tue, Wed)",
     "prices: 17 ticket types, 6 bundles, 8 products",
-    "kept previous comingSoon",
     "kept previous kidsClub",
+    "kept previous banners",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC,G · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
   "prices": {
     "tickets": [
-      {
-        "name": "Child Galactic",
-        "price": "£8.00",
-        "days": [
-          "Fri",
-          "Mon",
-          "Thu",
-          "Sat"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ]
-      },
-      {
-        "name": "Adult Galactic",
-        "price": "£10.00",
-        "days": [
-          "Fri",
-          "Mon",
-          "Thu",
-          "Sat"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ]
-      },
-      {
-        "name": "Student Galactic",
-        "price": "£9.00",
-        "days": [
-          "Fri",
-          "Mon",
-          "Thu",
-          "Sat"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ]
-      },
-      {
-        "name": "Family GALACTIC",
-        "price": "£34.00",
-        "days": [
-          "Fri",
-          "Mon",
-          "Thu",
-          "Sat"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ]
-      },
-      {
-        "name": "Senior Galactic",
-        "price": "£9.00",
-        "days": [
-          "Fri",
-          "Mon",
-          "Thu",
-          "Sat"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ]
-      },
       {
         "name": "Andre Rieu",
         "price": "£18.00",
@@ -5938,7 +4519,8 @@
         "price": "£9.00",
         "days": [
           "Sun",
-          "Wed"
+          "Wed",
+          "Sat"
         ],
         "seenOn": [
           "evening"
@@ -5949,7 +4531,8 @@
         "price": "£7.00",
         "days": [
           "Sun",
-          "Wed"
+          "Wed",
+          "Sat"
         ],
         "seenOn": [
           "evening"
@@ -5960,7 +4543,8 @@
         "price": "£8.00",
         "days": [
           "Sun",
-          "Wed"
+          "Wed",
+          "Sat"
         ],
         "seenOn": [
           "evening"
@@ -5971,7 +4555,8 @@
         "price": "£28.00",
         "days": [
           "Sun",
-          "Wed"
+          "Wed",
+          "Sat"
         ],
         "seenOn": [
           "evening"
@@ -5982,10 +4567,47 @@
         "price": "£8.00",
         "days": [
           "Sun",
-          "Wed"
+          "Wed",
+          "Sat"
         ],
         "seenOn": [
           "evening"
+        ]
+      },
+      {
+        "name": "LUXX Recliner",
+        "price": "£12.00",
+        "days": [
+          "Mon",
+          "Thu",
+          "Sat"
+        ],
+        "seenOn": [
+          "luxx"
+        ]
+      },
+      {
+        "name": "LUXX Child",
+        "price": "£9.00",
+        "days": [
+          "Mon",
+          "Thu",
+          "Sat"
+        ],
+        "seenOn": [
+          "luxx"
+        ]
+      },
+      {
+        "name": "LUXX Student/OAP",
+        "price": "£11.00",
+        "days": [
+          "Mon",
+          "Thu",
+          "Sat"
+        ],
+        "seenOn": [
+          "luxx"
         ]
       },
       {
@@ -6009,76 +4631,65 @@
         ]
       },
       {
-        "name": "LUXX Recliner",
-        "price": "£12.00",
+        "name": "Child Galactic",
+        "price": "£8.00",
         "days": [
-          "Fri"
+          "Sat"
         ],
         "seenOn": [
-          "luxx"
+          "matinee"
         ]
       },
       {
-        "name": "LUXX Child",
+        "name": "Adult Galactic",
+        "price": "£10.00",
+        "days": [
+          "Sat"
+        ],
+        "seenOn": [
+          "matinee"
+        ]
+      },
+      {
+        "name": "Student Galactic",
         "price": "£9.00",
         "days": [
-          "Fri"
+          "Sat"
         ],
         "seenOn": [
-          "luxx"
+          "matinee"
         ]
       },
       {
-        "name": "LUXX Student/OAP",
-        "price": "£11.00",
+        "name": "Family GALACTIC",
+        "price": "£34.00",
         "days": [
-          "Fri"
+          "Sat"
         ],
         "seenOn": [
-          "luxx"
+          "matinee"
+        ]
+      },
+      {
+        "name": "Senior Galactic",
+        "price": "£9.00",
+        "days": [
+          "Sat"
+        ],
+        "seenOn": [
+          "matinee"
         ]
       }
     ],
     "bundles": [
-      {
-        "name": "Medium Combo Bundle GalacticDetails1 Adult Ticket + a Medium Combo",
-        "price": "£16.00",
-        "image": "https://booking.imc.ie/Booking/Images/tickets/T2MCBG.jpg",
-        "days": [
-          "Fri",
-          "Mon",
-          "Thu",
-          "Sat"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ],
-        "file": "data/products/t2mcbg.jpg"
-      },
-      {
-        "name": "Share Combo Bundle GalacticDetails2 Adult Tickets + a Share Combo",
-        "price": "£27.00",
-        "image": "https://booking.imc.ie/Booking/Images/tickets/T2SCBG.jpg",
-        "days": [
-          "Fri",
-          "Mon",
-          "Thu",
-          "Sat"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ],
-        "file": "data/products/t2scbg.jpg"
-      },
       {
         "name": "Medium Combo",
         "price": "£14.00",
         "details": "1 Adult Ticket + a Medium Combo",
         "image": "https://booking.imc.ie/Booking/Images/tickets/T2MCB.jpg",
         "days": [
-          "Sun"
+          "Sun",
+          "Sat"
         ],
         "seenOn": [
           "evening"
@@ -6092,7 +4703,8 @@
         "image": "https://booking.imc.ie/Booking/Images/tickets/T2SCB.jpg",
         "days": [
           "Sun",
-          "Wed"
+          "Wed",
+          "Sat"
         ],
         "seenOn": [
           "evening"
@@ -6105,7 +4717,9 @@
         "details": "1 Adult Ticket + a Medium Combo",
         "image": "https://booking.imc.ie/Booking/Images/tickets/T2MCBLUXX.jpg",
         "days": [
-          "Fri"
+          "Mon",
+          "Thu",
+          "Sat"
         ],
         "seenOn": [
           "luxx"
@@ -6118,12 +4732,38 @@
         "details": "2 Adult Tickets + a Share Combo",
         "image": "https://booking.imc.ie/Booking/Images/tickets/T2SCBLUXX.jpg",
         "days": [
-          "Fri"
+          "Mon",
+          "Thu",
+          "Sat"
         ],
         "seenOn": [
           "luxx"
         ],
         "file": "data/products/t2scbluxx.jpg"
+      },
+      {
+        "name": "Medium Combo Bundle GalacticDetails1 Adult Ticket + a Medium Combo",
+        "price": "£16.00",
+        "image": "https://booking.imc.ie/Booking/Images/tickets/T2MCBG.jpg",
+        "days": [
+          "Sat"
+        ],
+        "seenOn": [
+          "matinee"
+        ],
+        "file": "data/products/t2mcbg.jpg"
+      },
+      {
+        "name": "Share Combo Bundle GalacticDetails2 Adult Tickets + a Share Combo",
+        "price": "£27.00",
+        "image": "https://booking.imc.ie/Booking/Images/tickets/T2SCBG.jpg",
+        "days": [
+          "Sat"
+        ],
+        "seenOn": [
+          "matinee"
+        ],
+        "file": "data/products/t2scbg.jpg"
       }
     ],
     "products": [
@@ -6132,7 +4772,6 @@
         "price": "£0.80",
         "image": "https://booking.imc.ie/Booking/Images/products/FLEXI.jpg",
         "days": [
-          "Fri",
           "Sat",
           "Sun",
           "Mon",
@@ -6142,8 +4781,8 @@
         ],
         "seenOn": [
           "evening",
-          "matinee",
-          "luxx"
+          "luxx",
+          "matinee"
         ],
         "file": "data/products/flexi.jpg"
       },
@@ -6152,7 +4791,6 @@
         "price": "£4.00",
         "image": "https://booking.imc.ie/Booking/Images/products/MALTESERS.jpg",
         "days": [
-          "Fri",
           "Sat",
           "Sun",
           "Mon",
@@ -6162,8 +4800,8 @@
         ],
         "seenOn": [
           "evening",
-          "matinee",
-          "luxx"
+          "luxx",
+          "matinee"
         ],
         "file": "data/products/maltesers.jpg"
       },
@@ -6172,7 +4810,6 @@
         "price": "£4.00",
         "image": "https://booking.imc.ie/Booking/Images/products/MINSTRELS.jpg",
         "days": [
-          "Fri",
           "Sat",
           "Sun",
           "Mon",
@@ -6182,8 +4819,8 @@
         ],
         "seenOn": [
           "evening",
-          "matinee",
-          "luxx"
+          "luxx",
+          "matinee"
         ],
         "file": "data/products/minstrels.jpg"
       },
@@ -6192,7 +4829,6 @@
         "price": "£3.00",
         "image": "https://booking.imc.ie/Booking/Images/products/TTC.jpg",
         "days": [
-          "Fri",
           "Sat",
           "Sun",
           "Mon",
@@ -6202,8 +4838,8 @@
         ],
         "seenOn": [
           "evening",
-          "matinee",
-          "luxx"
+          "luxx",
+          "matinee"
         ],
         "file": "data/products/ttc.jpg"
       },
@@ -6212,7 +4848,6 @@
         "price": "£8.00",
         "image": "https://booking.imc.ie/Booking/Images/products/COMBOTEST.jpg",
         "days": [
-          "Fri",
           "Sat",
           "Sun",
           "Mon",
@@ -6222,8 +4857,8 @@
         ],
         "seenOn": [
           "evening",
-          "matinee",
-          "luxx"
+          "luxx",
+          "matinee"
         ],
         "file": "data/products/combotest.jpg"
       },
@@ -6232,7 +4867,6 @@
         "price": "£8.00",
         "image": "https://booking.imc.ie/Booking/Images/products/LCCC.jpg",
         "days": [
-          "Fri",
           "Sat",
           "Sun",
           "Mon",
@@ -6242,8 +4876,8 @@
         ],
         "seenOn": [
           "evening",
-          "matinee",
-          "luxx"
+          "luxx",
+          "matinee"
         ],
         "file": "data/products/lccc.jpg"
       },
@@ -6252,7 +4886,6 @@
         "price": "£5.50",
         "image": "https://booking.imc.ie/Booking/Images/products/ONKT.jpg",
         "days": [
-          "Fri",
           "Sat",
           "Sun",
           "Mon",
@@ -6262,8 +4895,8 @@
         ],
         "seenOn": [
           "evening",
-          "matinee",
-          "luxx"
+          "luxx",
+          "matinee"
         ],
         "file": "data/products/onkt.jpg"
       },
@@ -6272,7 +4905,6 @@
         "price": "£11.00",
         "image": "https://booking.imc.ie/Booking/Images/products/SCON.jpg",
         "days": [
-          "Fri",
           "Sat",
           "Sun",
           "Mon",
@@ -6282,24 +4914,21 @@
         ],
         "seenOn": [
           "evening",
-          "matinee",
-          "luxx"
+          "luxx",
+          "matinee"
         ],
         "file": "data/products/scon.jpg"
       }
     ],
-    "checked": "2026-12-04T07:58:34.445Z",
+    "checked": "2026-12-05T15:41:57.507Z",
     "sampledDays": [
-      "Fri",
       "Sat",
       "Sun",
-      "Mon",
       "Tue",
-      "Wed",
-      "Thu"
+      "Wed"
     ]
   },
-  "checked": "2026-12-04T07:58:47.388Z",
+  "checked": "2026-12-05T15:42:10.502Z",
   "blocked": false,
   "ratings": {
     "bbfc": {
