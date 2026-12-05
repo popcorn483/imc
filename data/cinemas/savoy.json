@@ -1,7 +1,7 @@
 {
   "id": "savoy",
   "cinema": "Savoy Cinema",
-  "source": "https://imc.ie/savoy",
+  "source": null,
   "updated": "2026-12-05T16:09:40.041Z",
   "today": [
     {
@@ -6945,22 +6945,16 @@
     }
   ],
   "log": [
-    "home: 1 films parsed",
-    "today: 14 films parsed",
-    "day failed: https://imc.ie/film-times/savoy/05-12-2026#dateD 520 https://imc.ie/film-times/savoy/05-12-2026#dateD",
-    "day failed: https://imc.ie/film-times/savoy/06-12-2026#dateD 520 https://imc.ie/film-times/savoy/06-12-2026#dateD",
-    "day-07-12-2026-dated: 12 films parsed",
-    "day-08-12-2026-dated: 13 films parsed",
-    "day-09-12-2026-dated: 13 films parsed",
-    "day-10-12-2026-dated: 12 films parsed",
-    "day-11-12-2026-dated: 0 films parsed",
-    "day-12-12-2026-dated: 1 films parsed",
-    "advance: 5 films parsed",
-    "kids: 0 films parsed",
-    "luxx: 4 films parsed",
-    "booking pages read: 8 (Sat, Mon, Tue, Wed, Thu)",
-    "prices: 14 ticket types, 4 bundles, 9 products",
+    "savoy: 520 https://imc.ie/film-times/savoy/today/",
+    "savoy-cinema: 520 https://imc.ie/film-times/savoy-cinema/today/",
+    "dublin-savoy: 520 https://imc.ie/film-times/dublin-savoy/today/",
+    "no working imc.ie address for savoy",
+    "kept previous today",
+    "kept previous days",
+    "kept previous comingSoon",
     "kept previous kidsClub",
+    "kept previous luxx",
+    "kept previous banners",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
   "prices": {
@@ -7367,7 +7361,7 @@
       "Thu"
     ]
   },
-  "checked": "2026-12-05T16:11:05.987Z",
+  "checked": "2026-12-05T23:44:35.283Z",
   "blocked": false,
   "ratings": {
     "bbfc": {
