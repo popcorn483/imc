@@ -1,7 +1,7 @@
 {
   "id": "blackpool",
   "cinema": "IMC Blackpool",
-  "source": "https://imc.ie/blackpool",
+  "source": null,
   "updated": "2026-12-08T18:37:40.895Z",
   "today": [],
   "days": [
@@ -108,29 +108,13 @@
     }
   ],
   "log": [
-    "blackpool: no films on the film-times page",
-    "page failed: home 520 https://imc.ie/blackpool",
-    "today: 0 films parsed",
-    "day failed: https://imc.ie/film-times/blackpool/08-12-2026#dateD 520 https://imc.ie/film-times/blackpool/08-12-2026#dateD",
-    "day-09-12-2026-dated: 0 films parsed",
-    "day-10-12-2026-dated: 0 films parsed",
-    "day-11-12-2026-dated: 0 films parsed",
-    "day-12-12-2026-dated: 0 films parsed",
-    "day failed: https://imc.ie/film-times/blackpool/13-12-2026#dateD 520 https://imc.ie/film-times/blackpool/13-12-2026#dateD",
-    "day-14-12-2026-dated: 0 films parsed",
-    "day failed: https://imc.ie/film-times/blackpool/15-12-2026#dateD 520 https://imc.ie/film-times/blackpool/15-12-2026#dateD",
-    "page failed: advance 520 https://imc.ie/advance-bookings/blackpool/",
-    "page failed: kids 520 https://imc.ie/kids-club/blackpool/",
-    "luxx: 0 films parsed",
-    "schedules failed: 520 schedules blackpool",
-    "schedules advance failed: 520 schedules blackpool",
-    "booking pages read: 0 ()",
-    "prices: 0 ticket types, 0 bundles, 0 products",
+    "blackpool: 520 https://imc.ie/film-times/blackpool/today/",
+    "no working imc.ie address for blackpool",
     "kept previous days",
     "kept previous banners",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
-  "checked": "2026-12-08T18:40:33.004Z",
+  "checked": "2026-12-09T21:10:21.570Z",
   "blocked": false,
   "ratings": {
     "bbfc": {
