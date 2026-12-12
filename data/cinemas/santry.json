@@ -1,7 +1,7 @@
 {
   "id": "santry",
   "cinema": "IMC Santry",
-  "source": "https://imc.ie/santry",
+  "source": null,
   "updated": "2026-12-10T23:08:58.095Z",
   "today": [
     {
@@ -7636,23 +7636,12 @@
     }
   ],
   "log": [
-    "santry: no films on the film-times page",
-    "page failed: home 520 https://imc.ie/santry",
-    "today: 0 films parsed",
-    "day failed: https://imc.ie/film-times/santry/10-12-2026#dateD 520 https://imc.ie/film-times/santry/10-12-2026#dateD",
-    "day-11-12-2026-dated: 9 films parsed",
-    "day-12-12-2026-dated: 12 films parsed",
-    "day-13-12-2026-dated: 10 films parsed",
-    "day-14-12-2026-dated: 8 films parsed",
-    "day-15-12-2026-dated: 9 films parsed",
-    "day-16-12-2026-dated: 7 films parsed",
-    "day-17-12-2026-dated: 7 films parsed",
-    "advance: 4 films parsed",
-    "kids: 1 films parsed",
-    "luxx: 0 films parsed",
-    "booking pages read: 9 (Fri, Sat, Sun, Mon, Tue, Wed, Thu)",
-    "prices: 15 ticket types, 2 bundles, 9 products",
+    "santry: 520 https://imc.ie/film-times/santry/today/",
+    "no working imc.ie address for santry",
     "kept previous today",
+    "kept previous days",
+    "kept previous comingSoon",
+    "kept previous kidsClub",
     "kept previous banners",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
@@ -8080,7 +8069,7 @@
       "Thu"
     ]
   },
-  "checked": "2026-12-10T23:10:24.670Z",
+  "checked": "2026-12-12T22:36:20.665Z",
   "blocked": false,
   "ratings": {
     "bbfc": {
