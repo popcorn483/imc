@@ -2,8 +2,132 @@
   "id": "clonmel",
   "cinema": "IMC Clonmel",
   "source": "https://imc.ie/clonmel",
-  "updated": "2026-12-12T22:23:40.029Z",
+  "updated": "2026-12-16T02:34:35.570Z",
   "today": [
+    {
+      "certSystem": "ifco",
+      "certFile": "12A",
+      "title": "Avengers: Doomsday",
+      "luxx": false,
+      "sensory": false,
+      "status": "%posterHeader%",
+      "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
+      "cert": "12A",
+      "runtime": 165,
+      "release": "December 16, 2026",
+      "releaseDate": "2026-12-16",
+      "director": "Joe Russo, Anthony Russo",
+      "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+      "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+      "date": "2026-12-16",
+      "times": [
+        "10:00",
+        "15:05",
+        "15:45",
+        "16:30",
+        "18:35",
+        "19:15",
+        "20:00"
+      ],
+      "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75578",
+      "sessions": [
+        {
+          "day": "Wed 16 December",
+          "date": "2026-12-16",
+          "time": "10:00",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75578",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 16 December",
+          "date": "2026-12-16",
+          "time": "15:05",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75407",
+          "luxx": false,
+          "screen": "5",
+          "threeD": false,
+          "tags": [
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 16 December",
+          "date": "2026-12-16",
+          "time": "15:45",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=74476",
+          "luxx": false,
+          "screen": "3",
+          "threeD": false,
+          "tags": [
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 16 December",
+          "date": "2026-12-16",
+          "time": "16:30",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=74475",
+          "luxx": true,
+          "screen": "1",
+          "threeD": false,
+          "tags": [
+            "matinee",
+            "seating-lux"
+          ]
+        },
+        {
+          "day": "Wed 16 December",
+          "date": "2026-12-16",
+          "time": "18:35",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75408",
+          "luxx": false,
+          "screen": "5",
+          "threeD": false,
+          "tags": [
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 16 December",
+          "date": "2026-12-16",
+          "time": "19:15",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=74477",
+          "luxx": false,
+          "screen": "3",
+          "threeD": false,
+          "tags": [
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 16 December",
+          "date": "2026-12-16",
+          "time": "20:00",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=74478",
+          "luxx": true,
+          "screen": "1",
+          "threeD": false,
+          "tags": [
+            "evening",
+            "seating-lux"
+          ]
+        }
+      ],
+      "slug": "avengers-doomsday",
+      "posterFile": "data/posters/avengers-doomsday.jpg",
+      "certIcon": "data/ratings/ifco-12A.svg",
+      "certLogo": "data/ratings/ifco-IFCO.svg"
+    },
     {
       "certSystem": "ifco",
       "certFile": "12A",
@@ -19,24 +143,39 @@
       "director": "John Hamburg",
       "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
       "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
-      "date": "2026-12-09",
+      "date": "2026-12-16",
       "times": [
+        "18:15",
         "20:45"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75323",
+      "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75403",
       "sessions": [
         {
-          "day": "Wed 9 December",
-          "date": "2026-12-09",
-          "time": "20:45",
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75323",
-          "luxx": true,
-          "screen": "1",
+          "day": "Wed 16 December",
+          "date": "2026-12-16",
+          "time": "18:15",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75403",
+          "luxx": false,
+          "screen": "2",
           "threeD": false,
           "tags": [
             "released",
             "evening",
-            "seating-lux"
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 16 December",
+          "date": "2026-12-16",
+          "time": "20:45",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75404",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "released",
+            "evening",
+            "seating-standard"
           ]
         }
       ],
@@ -47,983 +186,189 @@
     },
     {
       "certSystem": "ifco",
-      "certFile": "16",
-      "title": "Violent Night 2",
+      "certFile": "PG",
+      "title": "Hexed",
       "luxx": false,
       "sensory": false,
-      "status": "New Release",
-      "poster": "https://media.imc.ie/wp-content/uploads/posters/112570.jpg",
-      "cert": "16",
-      "runtime": 110,
-      "release": "December 4, 2026",
-      "releaseDate": "2026-12-04",
-      "director": "Tommy Wirkola",
-      "synopsis": "Violent Night 2 brings back the most unlikely action hero of the festive season as David Harbour returns as a battle-hardened Santa Claus with a surprisingly lethal skill set.",
-      "trailer": "https://www.youtube.com/watch?v=FmM2giDwLAE",
-      "date": "2026-12-09",
+      "status": null,
+      "poster": "https://media.imc.ie/wp-content/uploads/posters/112291.jpg",
+      "cert": "PG",
+      "runtime": 109,
+      "release": "November 27, 2026",
+      "releaseDate": "2026-11-27",
+      "director": "Jason Hand, Fawn Veerasunthorn",
+      "synopsis": "In Walt Disney Animation Studios' all-new magical coming-of-age saga, Hexed, an impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-lled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+      "trailer": "https://www.youtube.com/watch?v=mtC4sjABZNw",
+      "date": "2026-12-16",
       "times": [
-        "20:45"
+        "10:00"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75187",
+      "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75582",
       "sessions": [
         {
-          "day": "Wed 9 December",
-          "date": "2026-12-09",
-          "time": "20:45",
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75187",
+          "day": "Wed 16 December",
+          "date": "2026-12-16",
+          "time": "10:00",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75582",
+          "luxx": true,
+          "screen": "1",
+          "threeD": false,
+          "tags": [
+            "released",
+            "matinee",
+            "seating-lux"
+          ]
+        }
+      ],
+      "slug": "hexed",
+      "posterFile": "data/posters/hexed.jpg",
+      "certIcon": "data/ratings/ifco-PG.svg",
+      "certLogo": "data/ratings/ifco-IFCO.svg"
+    },
+    {
+      "certSystem": "ifco",
+      "certFile": "G",
+      "title": "The Cat In The Hat",
+      "luxx": false,
+      "sensory": false,
+      "status": null,
+      "poster": "https://media.imc.ie/wp-content/uploads/posters/116901.jpg",
+      "cert": "G",
+      "runtime": 125,
+      "release": "December 4, 2026",
+      "releaseDate": "2026-12-04",
+      "director": "Erica Rivinoja, Alessandro Carloni",
+      "synopsis": "Meet the Cat In The Hat you don?t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme.",
+      "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
+      "date": "2026-12-16",
+      "times": [
+        "10:00",
+        "10:00",
+        "10:00",
+        "15:40"
+      ],
+      "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75580",
+      "sessions": [
+        {
+          "day": "Wed 16 December",
+          "date": "2026-12-16",
+          "time": "10:00",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75580",
+          "luxx": false,
+          "screen": "4",
+          "threeD": false,
+          "tags": [
+            "released",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 16 December",
+          "date": "2026-12-16",
+          "time": "10:00",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75581",
           "luxx": false,
           "screen": "5",
           "threeD": false,
           "tags": [
-            "new",
+            "released",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 16 December",
+          "date": "2026-12-16",
+          "time": "10:00",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75579",
+          "luxx": false,
+          "screen": "3",
+          "threeD": false,
+          "tags": [
+            "released",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 16 December",
+          "date": "2026-12-16",
+          "time": "15:40",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75405",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "released",
+            "matinee",
+            "seating-standard"
+          ]
+        }
+      ],
+      "slug": "the-cat-in-the-hat",
+      "posterFile": "data/posters/the-cat-in-the-hat.jpg",
+      "certIcon": "data/ratings/ifco-G.svg",
+      "certLogo": "data/ratings/ifco-IFCO.svg"
+    },
+    {
+      "certSystem": "ifco",
+      "certFile": "12A",
+      "title": "The Hunger Games: Sunrise On The Reaping",
+      "luxx": false,
+      "sensory": false,
+      "status": null,
+      "poster": "https://media.imc.ie/wp-content/uploads/posters/105537.jpg",
+      "cert": "12A",
+      "runtime": 158,
+      "release": "November 18, 2026",
+      "releaseDate": "2026-11-18",
+      "director": null,
+      "synopsis": "THE HUNGER GAMES: SUNRISE ON THE REAPING revisits the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "trailer": "https://www.youtube.com/watch?v=MPjxijuBuSo",
+      "date": "2026-12-16",
+      "times": [
+        "16:40",
+        "20:00"
+      ],
+      "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75409",
+      "sessions": [
+        {
+          "day": "Wed 16 December",
+          "date": "2026-12-16",
+          "time": "16:40",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75409",
+          "luxx": false,
+          "screen": "4",
+          "threeD": false,
+          "tags": [
+            "released",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 16 December",
+          "date": "2026-12-16",
+          "time": "20:00",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75406",
+          "luxx": false,
+          "screen": "4",
+          "threeD": false,
+          "tags": [
+            "released",
             "evening",
             "seating-standard"
           ]
         }
       ],
-      "slug": "violent-night-2",
-      "posterFile": "data/posters/violent-night-2.jpg",
-      "certIcon": "data/ratings/ifco-16.svg",
+      "slug": "the-hunger-games-sunrise-on-the-reaping",
+      "posterFile": "data/posters/the-hunger-games-sunrise-on-the-reaping.jpg",
+      "certIcon": "data/ratings/ifco-12A.svg",
       "certLogo": "data/ratings/ifco-IFCO.svg"
     }
   ],
   "days": [
-    {
-      "label": "Sat 12 Dec",
-      "url": "https://imc.ie/film-times/clonmel/12-12-2026#dateD",
-      "date": "2026-12-12",
-      "films": []
-    },
-    {
-      "label": "Sun 13 Dec",
-      "url": "https://imc.ie/film-times/clonmel/13-12-2026#dateD",
-      "date": "2026-12-13",
-      "films": [
-        {
-          "certSystem": "ifco",
-          "certFile": "12A",
-          "title": "Focker-In-Law",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/112607.jpg",
-          "cert": "12A",
-          "runtime": 106,
-          "release": "November 25, 2026",
-          "releaseDate": "2026-11-25",
-          "director": "John Hamburg",
-          "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
-          "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
-          "date": "2026-12-13",
-          "times": [
-            "13:15",
-            "15:45",
-            "18:15",
-            "20:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75372",
-          "sessions": [
-            {
-              "day": "Sun 13 December",
-              "date": "2026-12-13",
-              "time": "13:15",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75372",
-              "luxx": true,
-              "screen": "1",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-lux"
-              ]
-            },
-            {
-              "day": "Sun 13 December",
-              "date": "2026-12-13",
-              "time": "15:45",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75370",
-              "luxx": true,
-              "screen": "1",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-lux"
-              ]
-            },
-            {
-              "day": "Sun 13 December",
-              "date": "2026-12-13",
-              "time": "18:15",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75371",
-              "luxx": true,
-              "screen": "1",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-lux"
-              ]
-            },
-            {
-              "day": "Sun 13 December",
-              "date": "2026-12-13",
-              "time": "20:45",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75373",
-              "luxx": true,
-              "screen": "1",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-lux"
-              ]
-            }
-          ],
-          "slug": "focker-in-law",
-          "posterFile": "data/posters/focker-in-law.jpg",
-          "certIcon": "data/ratings/ifco-12A.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "PG",
-          "title": "Hexed",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/112291.jpg",
-          "cert": "PG",
-          "runtime": 109,
-          "release": "November 27, 2026",
-          "releaseDate": "2026-11-27",
-          "director": "Jason Hand, Fawn Veerasunthorn",
-          "synopsis": "In Walt Disney Animation Studios' all-new magical coming-of-age saga, Hexed, an impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-lled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
-          "trailer": "https://www.youtube.com/watch?v=mtC4sjABZNw",
-          "date": "2026-12-13",
-          "times": [
-            "12:05",
-            "13:10",
-            "14:35",
-            "15:45",
-            "17:05",
-            "18:15"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75382",
-          "sessions": [
-            {
-              "day": "Sun 13 December",
-              "date": "2026-12-13",
-              "time": "12:05",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75382",
-              "luxx": false,
-              "screen": "4",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Sun 13 December",
-              "date": "2026-12-13",
-              "time": "13:10",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75387",
-              "luxx": false,
-              "screen": "5",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Sun 13 December",
-              "date": "2026-12-13",
-              "time": "14:35",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75384",
-              "luxx": false,
-              "screen": "4",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Sun 13 December",
-              "date": "2026-12-13",
-              "time": "15:45",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75388",
-              "luxx": false,
-              "screen": "5",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Sun 13 December",
-              "date": "2026-12-13",
-              "time": "17:05",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75383",
-              "luxx": false,
-              "screen": "4",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Sun 13 December",
-              "date": "2026-12-13",
-              "time": "18:15",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75389",
-              "luxx": false,
-              "screen": "5",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "hexed",
-          "posterFile": "data/posters/hexed.jpg",
-          "certIcon": "data/ratings/ifco-PG.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "G",
-          "title": "The Cat In The Hat",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/116901.jpg",
-          "cert": "G",
-          "runtime": 125,
-          "release": "December 4, 2026",
-          "releaseDate": "2026-12-04",
-          "director": "Erica Rivinoja, Alessandro Carloni",
-          "synopsis": "Meet the Cat In The Hat you don?t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme.",
-          "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
-          "date": "2026-12-13",
-          "times": [
-            "11:45",
-            "14:15",
-            "16:55"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75375",
-          "sessions": [
-            {
-              "day": "Sun 13 December",
-              "date": "2026-12-13",
-              "time": "11:45",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75375",
-              "luxx": false,
-              "screen": "2",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Sun 13 December",
-              "date": "2026-12-13",
-              "time": "14:15",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75376",
-              "luxx": false,
-              "screen": "2",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Sun 13 December",
-              "date": "2026-12-13",
-              "time": "16:55",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75377",
-              "luxx": false,
-              "screen": "2",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "the-cat-in-the-hat",
-          "posterFile": "data/posters/the-cat-in-the-hat.jpg",
-          "certIcon": "data/ratings/ifco-G.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "12A",
-          "title": "The Hunger Games: Sunrise On The Reaping",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/105537.jpg",
-          "cert": "12A",
-          "runtime": 158,
-          "release": "November 18, 2026",
-          "releaseDate": "2026-11-18",
-          "director": null,
-          "synopsis": "THE HUNGER GAMES: SUNRISE ON THE REAPING revisits the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-          "trailer": "https://www.youtube.com/watch?v=MPjxijuBuSo",
-          "date": "2026-12-13",
-          "times": [
-            "13:30",
-            "16:40",
-            "19:20",
-            "20:00"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75379",
-          "sessions": [
-            {
-              "day": "Sun 13 December",
-              "date": "2026-12-13",
-              "time": "13:30",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75379",
-              "luxx": false,
-              "screen": "3",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Sun 13 December",
-              "date": "2026-12-13",
-              "time": "16:40",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75380",
-              "luxx": false,
-              "screen": "3",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Sun 13 December",
-              "date": "2026-12-13",
-              "time": "19:20",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75381",
-              "luxx": false,
-              "screen": "4",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Sun 13 December",
-              "date": "2026-12-13",
-              "time": "20:00",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75378",
-              "luxx": false,
-              "screen": "3",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "the-hunger-games-sunrise-on-the-reaping",
-          "posterFile": "data/posters/the-hunger-games-sunrise-on-the-reaping.jpg",
-          "certIcon": "data/ratings/ifco-12A.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "16",
-          "title": "Violent Night 2",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/112570.jpg",
-          "cert": "16",
-          "runtime": 110,
-          "release": "December 4, 2026",
-          "releaseDate": "2026-12-04",
-          "director": "Tommy Wirkola",
-          "synopsis": "Violent Night 2 brings back the most unlikely action hero of the festive season as David Harbour returns as a battle-hardened Santa Claus with a surprisingly lethal skill set.",
-          "trailer": "https://www.youtube.com/watch?v=FmM2giDwLAE",
-          "date": "2026-12-13",
-          "times": [
-            "20:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75386",
-          "sessions": [
-            {
-              "day": "Sun 13 December",
-              "date": "2026-12-13",
-              "time": "20:45",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75386",
-              "luxx": false,
-              "screen": "5",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "violent-night-2",
-          "posterFile": "data/posters/violent-night-2.jpg",
-          "certIcon": "data/ratings/ifco-16.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "15A",
-          "title": "You can see everything",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/116405.jpg",
-          "cert": "15A",
-          "runtime": 176,
-          "release": "November 20, 2026",
-          "releaseDate": "2026-11-20",
-          "director": "Nathan Fielder",
-          "synopsis": "Thirty-four days before she?s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-          "trailer": null,
-          "date": "2026-12-13",
-          "times": [
-            "19:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75374",
-          "sessions": [
-            {
-              "day": "Sun 13 December",
-              "date": "2026-12-13",
-              "time": "19:45",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75374",
-              "luxx": false,
-              "screen": "2",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "you-can-see-everything",
-          "posterFile": "data/posters/you-can-see-everything.jpg",
-          "certIcon": "data/ratings/ifco-15A.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        }
-      ]
-    },
-    {
-      "label": "Mon 14 Dec",
-      "url": "https://imc.ie/film-times/clonmel/14-12-2026#dateD",
-      "date": "2026-12-14",
-      "films": [
-        {
-          "certSystem": "ifco",
-          "certFile": "12A",
-          "title": "Focker-In-Law",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/112607.jpg",
-          "cert": "12A",
-          "runtime": 106,
-          "release": "November 25, 2026",
-          "releaseDate": "2026-11-25",
-          "director": "John Hamburg",
-          "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
-          "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
-          "date": "2026-12-14",
-          "times": [
-            "18:15",
-            "20:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75391",
-          "sessions": [
-            {
-              "day": "Mon 14 December",
-              "date": "2026-12-14",
-              "time": "18:15",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75391",
-              "luxx": true,
-              "screen": "1",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-lux"
-              ]
-            },
-            {
-              "day": "Mon 14 December",
-              "date": "2026-12-14",
-              "time": "20:45",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75390",
-              "luxx": true,
-              "screen": "1",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-lux"
-              ]
-            }
-          ],
-          "slug": "focker-in-law",
-          "posterFile": "data/posters/focker-in-law.jpg",
-          "certIcon": "data/ratings/ifco-12A.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "PG",
-          "title": "Hexed",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/112291.jpg",
-          "cert": "PG",
-          "runtime": 109,
-          "release": "November 27, 2026",
-          "releaseDate": "2026-11-27",
-          "director": "Jason Hand, Fawn Veerasunthorn",
-          "synopsis": "In Walt Disney Animation Studios' all-new magical coming-of-age saga, Hexed, an impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-lled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
-          "trailer": "https://www.youtube.com/watch?v=mtC4sjABZNw",
-          "date": "2026-12-14",
-          "times": [
-            "18:15"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75396",
-          "sessions": [
-            {
-              "day": "Mon 14 December",
-              "date": "2026-12-14",
-              "time": "18:15",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75396",
-              "luxx": false,
-              "screen": "5",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "hexed",
-          "posterFile": "data/posters/hexed.jpg",
-          "certIcon": "data/ratings/ifco-PG.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "12A",
-          "title": "The Hunger Games: Sunrise On The Reaping",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/105537.jpg",
-          "cert": "12A",
-          "runtime": 158,
-          "release": "November 18, 2026",
-          "releaseDate": "2026-11-18",
-          "director": null,
-          "synopsis": "THE HUNGER GAMES: SUNRISE ON THE REAPING revisits the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-          "trailer": "https://www.youtube.com/watch?v=MPjxijuBuSo",
-          "date": "2026-12-14",
-          "times": [
-            "19:20",
-            "20:00"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75394",
-          "sessions": [
-            {
-              "day": "Mon 14 December",
-              "date": "2026-12-14",
-              "time": "19:20",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75394",
-              "luxx": false,
-              "screen": "4",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Mon 14 December",
-              "date": "2026-12-14",
-              "time": "20:00",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75393",
-              "luxx": false,
-              "screen": "3",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "the-hunger-games-sunrise-on-the-reaping",
-          "posterFile": "data/posters/the-hunger-games-sunrise-on-the-reaping.jpg",
-          "certIcon": "data/ratings/ifco-12A.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "16",
-          "title": "Violent Night 2",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/112570.jpg",
-          "cert": "16",
-          "runtime": 110,
-          "release": "December 4, 2026",
-          "releaseDate": "2026-12-04",
-          "director": "Tommy Wirkola",
-          "synopsis": "Violent Night 2 brings back the most unlikely action hero of the festive season as David Harbour returns as a battle-hardened Santa Claus with a surprisingly lethal skill set.",
-          "trailer": "https://www.youtube.com/watch?v=FmM2giDwLAE",
-          "date": "2026-12-14",
-          "times": [
-            "20:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75395",
-          "sessions": [
-            {
-              "day": "Mon 14 December",
-              "date": "2026-12-14",
-              "time": "20:45",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75395",
-              "luxx": false,
-              "screen": "5",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "violent-night-2",
-          "posterFile": "data/posters/violent-night-2.jpg",
-          "certIcon": "data/ratings/ifco-16.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "15A",
-          "title": "You can see everything",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/116405.jpg",
-          "cert": "15A",
-          "runtime": 176,
-          "release": "November 20, 2026",
-          "releaseDate": "2026-11-20",
-          "director": "Nathan Fielder",
-          "synopsis": "Thirty-four days before she?s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-          "trailer": null,
-          "date": "2026-12-14",
-          "times": [
-            "19:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75392",
-          "sessions": [
-            {
-              "day": "Mon 14 December",
-              "date": "2026-12-14",
-              "time": "19:45",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75392",
-              "luxx": false,
-              "screen": "2",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "you-can-see-everything",
-          "posterFile": "data/posters/you-can-see-everything.jpg",
-          "certIcon": "data/ratings/ifco-15A.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        }
-      ]
-    },
-    {
-      "label": "Tue 15 Dec",
-      "url": "https://imc.ie/film-times/clonmel/15-12-2026#dateD",
-      "date": "2026-12-15",
-      "films": [
-        {
-          "certSystem": "ifco",
-          "certFile": "12A",
-          "title": "Dune: Part Three",
-          "luxx": false,
-          "sensory": false,
-          "status": "%posterHeader%",
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
-          "cert": "12A",
-          "runtime": 150,
-          "release": "December 15, 2026",
-          "releaseDate": "2026-12-15",
-          "director": "Denis Villeneuve",
-          "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
-          "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
-          "date": "2026-12-15",
-          "times": [
-            "19:10",
-            "20:10"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75397",
-          "sessions": [
-            {
-              "day": "Tue 15 December",
-              "date": "2026-12-15",
-              "time": "19:10",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75397",
-              "luxx": false,
-              "screen": "4",
-              "threeD": false,
-              "tags": [
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Tue 15 December",
-              "date": "2026-12-15",
-              "time": "20:10",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=74701",
-              "luxx": false,
-              "screen": "2",
-              "threeD": false,
-              "tags": [
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "dune-part-three",
-          "posterFile": "data/posters/dune-part-three.jpg",
-          "certIcon": "data/ratings/ifco-12A.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "12A",
-          "title": "Focker-In-Law",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/112607.jpg",
-          "cert": "12A",
-          "runtime": 106,
-          "release": "November 25, 2026",
-          "releaseDate": "2026-11-25",
-          "director": "John Hamburg",
-          "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
-          "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
-          "date": "2026-12-15",
-          "times": [
-            "18:15",
-            "20:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75399",
-          "sessions": [
-            {
-              "day": "Tue 15 December",
-              "date": "2026-12-15",
-              "time": "18:15",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75399",
-              "luxx": true,
-              "screen": "1",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-lux"
-              ]
-            },
-            {
-              "day": "Tue 15 December",
-              "date": "2026-12-15",
-              "time": "20:45",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75398",
-              "luxx": true,
-              "screen": "1",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-lux"
-              ]
-            }
-          ],
-          "slug": "focker-in-law",
-          "posterFile": "data/posters/focker-in-law.jpg",
-          "certIcon": "data/ratings/ifco-12A.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "PG",
-          "title": "Hexed",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/112291.jpg",
-          "cert": "PG",
-          "runtime": 109,
-          "release": "November 27, 2026",
-          "releaseDate": "2026-11-27",
-          "director": "Jason Hand, Fawn Veerasunthorn",
-          "synopsis": "In Walt Disney Animation Studios' all-new magical coming-of-age saga, Hexed, an impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-lled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
-          "trailer": "https://www.youtube.com/watch?v=mtC4sjABZNw",
-          "date": "2026-12-15",
-          "times": [
-            "18:15"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75402",
-          "sessions": [
-            {
-              "day": "Tue 15 December",
-              "date": "2026-12-15",
-              "time": "18:15",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75402",
-              "luxx": false,
-              "screen": "5",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "hexed",
-          "posterFile": "data/posters/hexed.jpg",
-          "certIcon": "data/ratings/ifco-PG.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "12A",
-          "title": "The Hunger Games: Sunrise On The Reaping",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/105537.jpg",
-          "cert": "12A",
-          "runtime": 158,
-          "release": "November 18, 2026",
-          "releaseDate": "2026-11-18",
-          "director": null,
-          "synopsis": "THE HUNGER GAMES: SUNRISE ON THE REAPING revisits the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-          "trailer": "https://www.youtube.com/watch?v=MPjxijuBuSo",
-          "date": "2026-12-15",
-          "times": [
-            "20:00"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75400",
-          "sessions": [
-            {
-              "day": "Tue 15 December",
-              "date": "2026-12-15",
-              "time": "20:00",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75400",
-              "luxx": false,
-              "screen": "3",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "the-hunger-games-sunrise-on-the-reaping",
-          "posterFile": "data/posters/the-hunger-games-sunrise-on-the-reaping.jpg",
-          "certIcon": "data/ratings/ifco-12A.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "16",
-          "title": "Violent Night 2",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/112570.jpg",
-          "cert": "16",
-          "runtime": 110,
-          "release": "December 4, 2026",
-          "releaseDate": "2026-12-04",
-          "director": "Tommy Wirkola",
-          "synopsis": "Violent Night 2 brings back the most unlikely action hero of the festive season as David Harbour returns as a battle-hardened Santa Claus with a surprisingly lethal skill set.",
-          "trailer": "https://www.youtube.com/watch?v=FmM2giDwLAE",
-          "date": "2026-12-15",
-          "times": [
-            "20:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75401",
-          "sessions": [
-            {
-              "day": "Tue 15 December",
-              "date": "2026-12-15",
-              "time": "20:45",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75401",
-              "luxx": false,
-              "screen": "5",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "violent-night-2",
-          "posterFile": "data/posters/violent-night-2.jpg",
-          "certIcon": "data/ratings/ifco-16.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        }
-      ]
-    },
     {
       "label": "Wed 16 Dec",
       "url": "https://imc.ie/film-times/clonmel/16-12-2026#dateD",
@@ -1046,6 +391,7 @@
           "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
           "date": "2026-12-16",
           "times": [
+            "10:00",
             "15:05",
             "15:45",
             "16:30",
@@ -1053,8 +399,21 @@
             "19:15",
             "20:00"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75407",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75578",
           "sessions": [
+            {
+              "day": "Wed 16 December",
+              "date": "2026-12-16",
+              "time": "10:00",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75578",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "matinee",
+                "seating-standard"
+              ]
+            },
             {
               "day": "Wed 16 December",
               "date": "2026-12-16",
@@ -1197,6 +556,47 @@
         },
         {
           "certSystem": "ifco",
+          "certFile": "PG",
+          "title": "Hexed",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112291.jpg",
+          "cert": "PG",
+          "runtime": 109,
+          "release": "November 27, 2026",
+          "releaseDate": "2026-11-27",
+          "director": "Jason Hand, Fawn Veerasunthorn",
+          "synopsis": "In Walt Disney Animation Studios' all-new magical coming-of-age saga, Hexed, an impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-lled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+          "trailer": "https://www.youtube.com/watch?v=mtC4sjABZNw",
+          "date": "2026-12-16",
+          "times": [
+            "10:00"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75582",
+          "sessions": [
+            {
+              "day": "Wed 16 December",
+              "date": "2026-12-16",
+              "time": "10:00",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75582",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-lux"
+              ]
+            }
+          ],
+          "slug": "hexed",
+          "posterFile": "data/posters/hexed.jpg",
+          "certIcon": "data/ratings/ifco-PG.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
           "certFile": "G",
           "title": "The Cat In The Hat",
           "luxx": false,
@@ -1212,10 +612,55 @@
           "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
           "date": "2026-12-16",
           "times": [
+            "10:00",
+            "10:00",
+            "10:00",
             "15:40"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75405",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75580",
           "sessions": [
+            {
+              "day": "Wed 16 December",
+              "date": "2026-12-16",
+              "time": "10:00",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75580",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 16 December",
+              "date": "2026-12-16",
+              "time": "10:00",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75581",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 16 December",
+              "date": "2026-12-16",
+              "time": "10:00",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75579",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
             {
               "day": "Wed 16 December",
               "date": "2026-12-16",
@@ -1586,13 +1031,42 @@
           "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
           "date": "2026-12-18",
           "times": [
+            "13:10",
+            "14:00",
             "15:45",
             "16:30",
+            "17:15",
             "19:15",
             "20:00"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75419",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75461",
           "sessions": [
+            {
+              "day": "Fri 18 December",
+              "date": "2026-12-18",
+              "time": "13:10",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75461",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "matinee",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Fri 18 December",
+              "date": "2026-12-18",
+              "time": "14:00",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75467",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "matinee",
+                "seating-standard"
+              ]
+            },
             {
               "day": "Fri 18 December",
               "date": "2026-12-18",
@@ -1617,6 +1091,19 @@
               "tags": [
                 "matinee",
                 "seating-lux"
+              ]
+            },
+            {
+              "day": "Fri 18 December",
+              "date": "2026-12-18",
+              "time": "17:15",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75468",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "matinee",
+                "seating-standard"
               ]
             },
             {
@@ -1657,7 +1144,7 @@
           "title": "Dune: Part Three",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "Coming Soon",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
           "cert": "12A",
           "runtime": 150,
@@ -1668,11 +1155,27 @@
           "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
           "date": "2026-12-18",
           "times": [
+            "13:40",
             "16:55",
+            "19:30",
             "20:10"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75417",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75462",
           "sessions": [
+            {
+              "day": "Fri 18 December",
+              "date": "2026-12-18",
+              "time": "13:40",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75462",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "matinee",
+                "seating-standard"
+              ]
+            },
             {
               "day": "Fri 18 December",
               "date": "2026-12-18",
@@ -1682,7 +1185,22 @@
               "screen": "2",
               "threeD": false,
               "tags": [
+                "advance",
                 "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Fri 18 December",
+              "date": "2026-12-18",
+              "time": "19:30",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75463",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "evening",
                 "seating-standard"
               ]
             },
@@ -1695,6 +1213,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
+                "advance",
                 "evening",
                 "seating-standard"
               ]
@@ -1704,11 +1223,2031 @@
           "posterFile": "data/posters/dune-part-three.jpg",
           "certIcon": "data/ratings/ifco-12A.svg",
           "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Focker-In-Law",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112607.jpg",
+          "cert": "12A",
+          "runtime": 106,
+          "release": "November 25, 2026",
+          "releaseDate": "2026-11-25",
+          "director": "John Hamburg",
+          "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
+          "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
+          "date": "2026-12-18",
+          "times": [
+            "20:45"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75466",
+          "sessions": [
+            {
+              "day": "Fri 18 December",
+              "date": "2026-12-18",
+              "time": "20:45",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75466",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "focker-in-law",
+          "posterFile": "data/posters/focker-in-law.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "G",
+          "title": "The Cat In The Hat",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/116901.jpg",
+          "cert": "G",
+          "runtime": 125,
+          "release": "December 4, 2026",
+          "releaseDate": "2026-12-04",
+          "director": "Erica Rivinoja, Alessandro Carloni",
+          "synopsis": "Meet the Cat In The Hat you don?t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme.",
+          "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
+          "date": "2026-12-18",
+          "times": [
+            "14:30",
+            "17:00"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75465",
+          "sessions": [
+            {
+              "day": "Fri 18 December",
+              "date": "2026-12-18",
+              "time": "14:30",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75465",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Fri 18 December",
+              "date": "2026-12-18",
+              "time": "17:00",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75464",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "the-cat-in-the-hat",
+          "posterFile": "data/posters/the-cat-in-the-hat.jpg",
+          "certIcon": "data/ratings/ifco-G.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        }
+      ]
+    },
+    {
+      "label": "Sun 20 Dec",
+      "url": "https://imc.ie/film-times/clonmel/20-12-2026#dateD",
+      "date": "2026-12-20",
+      "films": [
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Avengers: Doomsday",
+          "luxx": false,
+          "sensory": false,
+          "status": "%posterHeader%",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
+          "cert": "12A",
+          "runtime": 165,
+          "release": "December 16, 2026",
+          "releaseDate": "2026-12-16",
+          "director": "Joe Russo, Anthony Russo",
+          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+          "date": "2026-12-20",
+          "times": [
+            "12:15",
+            "13:00",
+            "14:00",
+            "15:45",
+            "16:30",
+            "17:15",
+            "19:15",
+            "20:00"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75430",
+          "sessions": [
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "12:15",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75430",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "13:00",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=74489",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "evening",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "14:00",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75476",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "15:45",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75431",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "16:30",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=74490",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "evening",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "17:15",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75477",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "19:15",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75432",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "20:00",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=74488",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "evening",
+                "seating-lux"
+              ]
+            }
+          ],
+          "slug": "avengers-doomsday",
+          "posterFile": "data/posters/avengers-doomsday.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Dune: Part Three",
+          "luxx": false,
+          "sensory": false,
+          "status": "Coming Soon",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
+          "cert": "12A",
+          "runtime": 150,
+          "release": "December 15, 2026",
+          "releaseDate": "2026-12-15",
+          "director": "Denis Villeneuve",
+          "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+          "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+          "date": "2026-12-20",
+          "times": [
+            "13:40",
+            "16:55",
+            "19:30",
+            "20:10"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75427",
+          "sessions": [
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "13:40",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75427",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "16:55",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75428",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "19:30",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75478",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "20:10",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75429",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "dune-part-three",
+          "posterFile": "data/posters/dune-part-three.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Focker-In-Law",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112607.jpg",
+          "cert": "12A",
+          "runtime": 106,
+          "release": "November 25, 2026",
+          "releaseDate": "2026-11-25",
+          "director": "John Hamburg",
+          "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
+          "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
+          "date": "2026-12-20",
+          "times": [
+            "20:45"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75482",
+          "sessions": [
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "20:45",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75482",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "focker-in-law",
+          "posterFile": "data/posters/focker-in-law.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "G",
+          "title": "The Cat In The Hat",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/116901.jpg",
+          "cert": "G",
+          "runtime": 125,
+          "release": "December 4, 2026",
+          "releaseDate": "2026-12-04",
+          "director": "Erica Rivinoja, Alessandro Carloni",
+          "synopsis": "Meet the Cat In The Hat you don?t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme.",
+          "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
+          "date": "2026-12-20",
+          "times": [
+            "12:00",
+            "14:30",
+            "17:00"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75480",
+          "sessions": [
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "12:00",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75480",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "14:30",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75481",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "17:00",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75479",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "the-cat-in-the-hat",
+          "posterFile": "data/posters/the-cat-in-the-hat.jpg",
+          "certIcon": "data/ratings/ifco-G.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        }
+      ]
+    },
+    {
+      "label": "Mon 21 Dec",
+      "url": "https://imc.ie/film-times/clonmel/21-12-2026#dateD",
+      "date": "2026-12-21",
+      "films": [
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Avengers: Doomsday",
+          "luxx": false,
+          "sensory": false,
+          "status": "%posterHeader%",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
+          "cert": "12A",
+          "runtime": 165,
+          "release": "December 16, 2026",
+          "releaseDate": "2026-12-16",
+          "director": "Joe Russo, Anthony Russo",
+          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+          "date": "2026-12-21",
+          "times": [
+            "13:10",
+            "14:00",
+            "15:45",
+            "16:30",
+            "17:15",
+            "19:15",
+            "20:00"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75434",
+          "sessions": [
+            {
+              "day": "Mon 21 December",
+              "date": "2026-12-21",
+              "time": "13:10",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75434",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "matinee",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Mon 21 December",
+              "date": "2026-12-21",
+              "time": "14:00",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75486",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Mon 21 December",
+              "date": "2026-12-21",
+              "time": "15:45",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75439",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Mon 21 December",
+              "date": "2026-12-21",
+              "time": "16:30",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=74491",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "matinee",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Mon 21 December",
+              "date": "2026-12-21",
+              "time": "17:15",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75487",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Mon 21 December",
+              "date": "2026-12-21",
+              "time": "19:15",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75440",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Mon 21 December",
+              "date": "2026-12-21",
+              "time": "20:00",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=74492",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "evening",
+                "seating-lux"
+              ]
+            }
+          ],
+          "slug": "avengers-doomsday",
+          "posterFile": "data/posters/avengers-doomsday.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Dune: Part Three",
+          "luxx": false,
+          "sensory": false,
+          "status": "Coming Soon",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
+          "cert": "12A",
+          "runtime": 150,
+          "release": "December 15, 2026",
+          "releaseDate": "2026-12-15",
+          "director": "Denis Villeneuve",
+          "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+          "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+          "date": "2026-12-21",
+          "times": [
+            "13:40",
+            "16:55",
+            "19:30",
+            "20:10"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75436",
+          "sessions": [
+            {
+              "day": "Mon 21 December",
+              "date": "2026-12-21",
+              "time": "13:40",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75436",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Mon 21 December",
+              "date": "2026-12-21",
+              "time": "16:55",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75437",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Mon 21 December",
+              "date": "2026-12-21",
+              "time": "19:30",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75483",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Mon 21 December",
+              "date": "2026-12-21",
+              "time": "20:10",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75435",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "dune-part-three",
+          "posterFile": "data/posters/dune-part-three.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Focker-In-Law",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112607.jpg",
+          "cert": "12A",
+          "runtime": 106,
+          "release": "November 25, 2026",
+          "releaseDate": "2026-11-25",
+          "director": "John Hamburg",
+          "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
+          "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
+          "date": "2026-12-21",
+          "times": [
+            "20:45"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75488",
+          "sessions": [
+            {
+              "day": "Mon 21 December",
+              "date": "2026-12-21",
+              "time": "20:45",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75488",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "focker-in-law",
+          "posterFile": "data/posters/focker-in-law.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "G",
+          "title": "THE ANGRY BIRDS MOVIE 3",
+          "luxx": false,
+          "sensory": false,
+          "status": "Coming Soon",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112582.jpg",
+          "cert": "G",
+          "runtime": 98,
+          "release": "December 21, 2026",
+          "releaseDate": "2026-12-21",
+          "director": "John Rice",
+          "synopsis": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series.",
+          "trailer": "https://www.youtube.com/watch?v=a9DB_aUMzME",
+          "date": "2026-12-21",
+          "times": [
+            "13:05",
+            "15:15",
+            "17:25"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75489",
+          "sessions": [
+            {
+              "day": "Mon 21 December",
+              "date": "2026-12-21",
+              "time": "13:05",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75489",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Mon 21 December",
+              "date": "2026-12-21",
+              "time": "15:15",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75490",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Mon 21 December",
+              "date": "2026-12-21",
+              "time": "17:25",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75491",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "matinee",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "the-angry-birds-movie-3",
+          "posterFile": "data/posters/the-angry-birds-movie-3.jpg",
+          "certIcon": "data/ratings/ifco-G.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        }
+      ]
+    },
+    {
+      "label": "Tue 22 Dec",
+      "url": "https://imc.ie/film-times/clonmel/22-12-2026#dateD",
+      "date": "2026-12-22",
+      "films": [
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Avengers: Doomsday",
+          "luxx": false,
+          "sensory": false,
+          "status": "%posterHeader%",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
+          "cert": "12A",
+          "runtime": 165,
+          "release": "December 16, 2026",
+          "releaseDate": "2026-12-16",
+          "director": "Joe Russo, Anthony Russo",
+          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+          "date": "2026-12-22",
+          "times": [
+            "13:10",
+            "14:00",
+            "15:45",
+            "16:30",
+            "17:15",
+            "19:15",
+            "20:00"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75441",
+          "sessions": [
+            {
+              "day": "Tue 22 December",
+              "date": "2026-12-22",
+              "time": "13:10",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75441",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "matinee",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Tue 22 December",
+              "date": "2026-12-22",
+              "time": "14:00",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75496",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Tue 22 December",
+              "date": "2026-12-22",
+              "time": "15:45",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75447",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Tue 22 December",
+              "date": "2026-12-22",
+              "time": "16:30",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=74493",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "matinee",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Tue 22 December",
+              "date": "2026-12-22",
+              "time": "17:15",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75497",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Tue 22 December",
+              "date": "2026-12-22",
+              "time": "19:15",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75446",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Tue 22 December",
+              "date": "2026-12-22",
+              "time": "20:00",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=74494",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "evening",
+                "seating-lux"
+              ]
+            }
+          ],
+          "slug": "avengers-doomsday",
+          "posterFile": "data/posters/avengers-doomsday.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Dune: Part Three",
+          "luxx": false,
+          "sensory": false,
+          "status": "Coming Soon",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
+          "cert": "12A",
+          "runtime": 150,
+          "release": "December 15, 2026",
+          "releaseDate": "2026-12-15",
+          "director": "Denis Villeneuve",
+          "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+          "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+          "date": "2026-12-22",
+          "times": [
+            "13:40",
+            "16:55",
+            "19:30",
+            "20:10"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75443",
+          "sessions": [
+            {
+              "day": "Tue 22 December",
+              "date": "2026-12-22",
+              "time": "13:40",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75443",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Tue 22 December",
+              "date": "2026-12-22",
+              "time": "16:55",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75444",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Tue 22 December",
+              "date": "2026-12-22",
+              "time": "19:30",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75493",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Tue 22 December",
+              "date": "2026-12-22",
+              "time": "20:10",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75442",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "dune-part-three",
+          "posterFile": "data/posters/dune-part-three.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Focker-In-Law",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112607.jpg",
+          "cert": "12A",
+          "runtime": 106,
+          "release": "November 25, 2026",
+          "releaseDate": "2026-11-25",
+          "director": "John Hamburg",
+          "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
+          "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
+          "date": "2026-12-22",
+          "times": [
+            "20:45"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75498",
+          "sessions": [
+            {
+              "day": "Tue 22 December",
+              "date": "2026-12-22",
+              "time": "20:45",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75498",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "focker-in-law",
+          "posterFile": "data/posters/focker-in-law.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "G",
+          "title": "THE ANGRY BIRDS MOVIE 3",
+          "luxx": false,
+          "sensory": false,
+          "status": "Coming Soon",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112582.jpg",
+          "cert": "G",
+          "runtime": 98,
+          "release": "December 21, 2026",
+          "releaseDate": "2026-12-21",
+          "director": "John Rice",
+          "synopsis": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series.",
+          "trailer": "https://www.youtube.com/watch?v=a9DB_aUMzME",
+          "date": "2026-12-22",
+          "times": [
+            "13:05",
+            "15:15",
+            "17:25"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75492",
+          "sessions": [
+            {
+              "day": "Tue 22 December",
+              "date": "2026-12-22",
+              "time": "13:05",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75492",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Tue 22 December",
+              "date": "2026-12-22",
+              "time": "15:15",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75494",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Tue 22 December",
+              "date": "2026-12-22",
+              "time": "17:25",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75495",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "matinee",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "the-angry-birds-movie-3",
+          "posterFile": "data/posters/the-angry-birds-movie-3.jpg",
+          "certIcon": "data/ratings/ifco-G.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        }
+      ]
+    },
+    {
+      "label": "Wed 23 Dec",
+      "url": "https://imc.ie/film-times/clonmel/23-12-2026#dateD",
+      "date": "2026-12-23",
+      "films": [
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Avengers: Doomsday",
+          "luxx": false,
+          "sensory": false,
+          "status": "%posterHeader%",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
+          "cert": "12A",
+          "runtime": 165,
+          "release": "December 16, 2026",
+          "releaseDate": "2026-12-16",
+          "director": "Joe Russo, Anthony Russo",
+          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+          "date": "2026-12-23",
+          "times": [
+            "12:15",
+            "13:10",
+            "15:45",
+            "16:30",
+            "19:15",
+            "20:00"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75452",
+          "sessions": [
+            {
+              "day": "Wed 23 December",
+              "date": "2026-12-23",
+              "time": "12:15",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75452",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 23 December",
+              "date": "2026-12-23",
+              "time": "13:10",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75448",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "matinee",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Wed 23 December",
+              "date": "2026-12-23",
+              "time": "15:45",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75454",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 23 December",
+              "date": "2026-12-23",
+              "time": "16:30",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=74495",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "matinee",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Wed 23 December",
+              "date": "2026-12-23",
+              "time": "19:15",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75453",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 23 December",
+              "date": "2026-12-23",
+              "time": "20:00",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=74496",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "evening",
+                "seating-lux"
+              ]
+            }
+          ],
+          "slug": "avengers-doomsday",
+          "posterFile": "data/posters/avengers-doomsday.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Dune: Part Three",
+          "luxx": false,
+          "sensory": false,
+          "status": "Coming Soon",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
+          "cert": "12A",
+          "runtime": 150,
+          "release": "December 15, 2026",
+          "releaseDate": "2026-12-15",
+          "director": "Denis Villeneuve",
+          "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+          "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+          "date": "2026-12-23",
+          "times": [
+            "13:40",
+            "16:55",
+            "19:30",
+            "20:10"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75450",
+          "sessions": [
+            {
+              "day": "Wed 23 December",
+              "date": "2026-12-23",
+              "time": "13:40",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75450",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 23 December",
+              "date": "2026-12-23",
+              "time": "16:55",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75451",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 23 December",
+              "date": "2026-12-23",
+              "time": "19:30",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75501",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 23 December",
+              "date": "2026-12-23",
+              "time": "20:10",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75449",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "dune-part-three",
+          "posterFile": "data/posters/dune-part-three.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Jumanji: Open World",
+          "luxx": false,
+          "sensory": false,
+          "status": "Coming Soon",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112571.jpg",
+          "cert": "12A",
+          "runtime": 130,
+          "release": "December 23, 2026",
+          "releaseDate": "2026-12-23",
+          "director": "Jake Kasdan",
+          "synopsis": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
+          "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
+          "date": "2026-12-23",
+          "times": [
+            "12:15",
+            "14:55",
+            "17:35",
+            "20:15"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75455",
+          "sessions": [
+            {
+              "day": "Wed 23 December",
+              "date": "2026-12-23",
+              "time": "12:15",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75455",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 23 December",
+              "date": "2026-12-23",
+              "time": "14:55",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75456",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 23 December",
+              "date": "2026-12-23",
+              "time": "17:35",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75457",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 23 December",
+              "date": "2026-12-23",
+              "time": "20:15",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75458",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "jumanji-open-world",
+          "posterFile": "data/posters/jumanji-open-world.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "G",
+          "title": "THE ANGRY BIRDS MOVIE 3",
+          "luxx": false,
+          "sensory": false,
+          "status": "Coming Soon",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112582.jpg",
+          "cert": "G",
+          "runtime": 98,
+          "release": "December 21, 2026",
+          "releaseDate": "2026-12-21",
+          "director": "John Rice",
+          "synopsis": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series.",
+          "trailer": "https://www.youtube.com/watch?v=a9DB_aUMzME",
+          "date": "2026-12-23",
+          "times": [
+            "13:05",
+            "15:15",
+            "17:25"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75500",
+          "sessions": [
+            {
+              "day": "Wed 23 December",
+              "date": "2026-12-23",
+              "time": "13:05",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75500",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 23 December",
+              "date": "2026-12-23",
+              "time": "15:15",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75499",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 23 December",
+              "date": "2026-12-23",
+              "time": "17:25",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75502",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "matinee",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "the-angry-birds-movie-3",
+          "posterFile": "data/posters/the-angry-birds-movie-3.jpg",
+          "certIcon": "data/ratings/ifco-G.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
         }
       ]
     }
   ],
   "comingSoon": [
+    {
+      "certSystem": "ifco",
+      "certFile": "12A",
+      "title": "Dune: Part Three",
+      "luxx": false,
+      "sensory": false,
+      "status": "Coming Soon",
+      "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
+      "cert": "12A",
+      "runtime": 150,
+      "release": "December 15, 2026",
+      "releaseDate": "2026-12-15",
+      "director": "Denis Villeneuve",
+      "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+      "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+      "date": "2026-12-18",
+      "times": [
+        "13:40",
+        "16:55",
+        "19:30",
+        "20:10"
+      ],
+      "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75462",
+      "sessions": [
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "13:40",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75462",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "16:55",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75417",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "19:30",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75463",
+          "luxx": false,
+          "screen": "4",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "20:10",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75418",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Sat 19 December",
+          "date": "2026-12-19",
+          "time": "13:40",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75421",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Sat 19 December",
+          "date": "2026-12-19",
+          "time": "16:55",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75423",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Sat 19 December",
+          "date": "2026-12-19",
+          "time": "19:30",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75470",
+          "luxx": false,
+          "screen": "4",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Sat 19 December",
+          "date": "2026-12-19",
+          "time": "20:10",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75424",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Sun 20 December",
+          "date": "2026-12-20",
+          "time": "13:40",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75427",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Sun 20 December",
+          "date": "2026-12-20",
+          "time": "16:55",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75428",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Sun 20 December",
+          "date": "2026-12-20",
+          "time": "19:30",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75478",
+          "luxx": false,
+          "screen": "4",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Sun 20 December",
+          "date": "2026-12-20",
+          "time": "20:10",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75429",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Mon 21 December",
+          "date": "2026-12-21",
+          "time": "13:40",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75436",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Mon 21 December",
+          "date": "2026-12-21",
+          "time": "16:55",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75437",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Mon 21 December",
+          "date": "2026-12-21",
+          "time": "19:30",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75483",
+          "luxx": false,
+          "screen": "4",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Mon 21 December",
+          "date": "2026-12-21",
+          "time": "20:10",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75435",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Tue 22 December",
+          "date": "2026-12-22",
+          "time": "13:40",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75443",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Tue 22 December",
+          "date": "2026-12-22",
+          "time": "16:55",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75444",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Tue 22 December",
+          "date": "2026-12-22",
+          "time": "19:30",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75493",
+          "luxx": false,
+          "screen": "4",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Tue 22 December",
+          "date": "2026-12-22",
+          "time": "20:10",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75442",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "13:40",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75450",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "16:55",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75451",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "19:30",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75501",
+          "luxx": false,
+          "screen": "4",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "20:10",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75449",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Sun 27 December",
+          "date": "2026-12-27",
+          "time": "13:40",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75507",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Sun 27 December",
+          "date": "2026-12-27",
+          "time": "16:55",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75508",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Sun 27 December",
+          "date": "2026-12-27",
+          "time": "20:10",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75506",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Mon 28 December",
+          "date": "2026-12-28",
+          "time": "13:40",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75532",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Mon 28 December",
+          "date": "2026-12-28",
+          "time": "16:55",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75533",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Mon 28 December",
+          "date": "2026-12-28",
+          "time": "20:10",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75531",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Tue 29 December",
+          "date": "2026-12-29",
+          "time": "13:40",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75547",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Tue 29 December",
+          "date": "2026-12-29",
+          "time": "16:55",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75548",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Tue 29 December",
+          "date": "2026-12-29",
+          "time": "20:10",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75537",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 30 December",
+          "date": "2026-12-30",
+          "time": "13:40",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75560",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 30 December",
+          "date": "2026-12-30",
+          "time": "16:55",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75561",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 30 December",
+          "date": "2026-12-30",
+          "time": "20:10",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75550",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Thu 31 December",
+          "date": "2026-12-31",
+          "time": "13:40",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75573",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Thu 31 December",
+          "date": "2026-12-31",
+          "time": "16:55",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75574",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
+        }
+      ],
+      "slug": "dune-part-three",
+      "posterFile": "data/posters/dune-part-three.jpg",
+      "certIcon": "data/ratings/ifco-12A.svg",
+      "certLogo": "data/ratings/ifco-IFCO.svg"
+    },
     {
       "certSystem": "ifco",
       "certFile": "12A",
@@ -1788,11 +3327,390 @@
             "evening",
             "seating-standard"
           ]
+        },
+        {
+          "day": "Sun 27 December",
+          "date": "2026-12-27",
+          "time": "12:15",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75519",
+          "luxx": false,
+          "screen": "5",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Sun 27 December",
+          "date": "2026-12-27",
+          "time": "14:55",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75520",
+          "luxx": false,
+          "screen": "5",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Sun 27 December",
+          "date": "2026-12-27",
+          "time": "17:35",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75521",
+          "luxx": false,
+          "screen": "5",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Sun 27 December",
+          "date": "2026-12-27",
+          "time": "20:15",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75522",
+          "luxx": false,
+          "screen": "5",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Mon 28 December",
+          "date": "2026-12-28",
+          "time": "14:55",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75525",
+          "luxx": false,
+          "screen": "5",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Mon 28 December",
+          "date": "2026-12-28",
+          "time": "17:35",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75527",
+          "luxx": false,
+          "screen": "5",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Mon 28 December",
+          "date": "2026-12-28",
+          "time": "20:15",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75528",
+          "luxx": false,
+          "screen": "5",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Tue 29 December",
+          "date": "2026-12-29",
+          "time": "14:55",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75541",
+          "luxx": false,
+          "screen": "5",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Tue 29 December",
+          "date": "2026-12-29",
+          "time": "17:35",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75542",
+          "luxx": false,
+          "screen": "5",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Tue 29 December",
+          "date": "2026-12-29",
+          "time": "20:15",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75543",
+          "luxx": false,
+          "screen": "5",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 30 December",
+          "date": "2026-12-30",
+          "time": "14:55",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75555",
+          "luxx": false,
+          "screen": "5",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 30 December",
+          "date": "2026-12-30",
+          "time": "17:35",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75556",
+          "luxx": false,
+          "screen": "5",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 30 December",
+          "date": "2026-12-30",
+          "time": "20:15",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75552",
+          "luxx": false,
+          "screen": "5",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Thu 31 December",
+          "date": "2026-12-31",
+          "time": "12:15",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75570",
+          "luxx": false,
+          "screen": "5",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Thu 31 December",
+          "date": "2026-12-31",
+          "time": "14:55",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75568",
+          "luxx": false,
+          "screen": "5",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Thu 31 December",
+          "date": "2026-12-31",
+          "time": "17:35",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75569",
+          "luxx": false,
+          "screen": "5",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
         }
       ],
       "slug": "jumanji-open-world",
       "posterFile": "data/posters/jumanji-open-world.jpg",
       "certIcon": "data/ratings/ifco-12A.svg",
+      "certLogo": "data/ratings/ifco-IFCO.svg"
+    },
+    {
+      "certSystem": "ifco",
+      "certFile": "G",
+      "title": "THE ANGRY BIRDS MOVIE 3",
+      "luxx": false,
+      "sensory": false,
+      "status": "Coming Soon",
+      "poster": "https://media.imc.ie/wp-content/uploads/posters/112582.jpg",
+      "cert": "G",
+      "runtime": 98,
+      "release": "December 21, 2026",
+      "releaseDate": "2026-12-21",
+      "director": "John Rice",
+      "synopsis": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series.",
+      "trailer": "https://www.youtube.com/watch?v=a9DB_aUMzME",
+      "date": "2026-12-21",
+      "times": [
+        "13:05",
+        "15:15",
+        "17:25"
+      ],
+      "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75489",
+      "sessions": [
+        {
+          "day": "Mon 21 December",
+          "date": "2026-12-21",
+          "time": "13:05",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75489",
+          "luxx": false,
+          "screen": "4",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Mon 21 December",
+          "date": "2026-12-21",
+          "time": "15:15",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75490",
+          "luxx": false,
+          "screen": "4",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Mon 21 December",
+          "date": "2026-12-21",
+          "time": "17:25",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75491",
+          "luxx": false,
+          "screen": "4",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Tue 22 December",
+          "date": "2026-12-22",
+          "time": "13:05",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75492",
+          "luxx": false,
+          "screen": "4",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Tue 22 December",
+          "date": "2026-12-22",
+          "time": "15:15",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75494",
+          "luxx": false,
+          "screen": "4",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Tue 22 December",
+          "date": "2026-12-22",
+          "time": "17:25",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75495",
+          "luxx": false,
+          "screen": "4",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "13:05",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75500",
+          "luxx": false,
+          "screen": "4",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "15:15",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75499",
+          "luxx": false,
+          "screen": "4",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "17:25",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75502",
+          "luxx": false,
+          "screen": "4",
+          "threeD": false,
+          "tags": [
+            "advance",
+            "matinee",
+            "seating-standard"
+          ]
+        }
+      ],
+      "slug": "the-angry-birds-movie-3",
+      "posterFile": "data/posters/the-angry-birds-movie-3.jpg",
+      "certIcon": "data/ratings/ifco-G.svg",
       "certLogo": "data/ratings/ifco-IFCO.svg"
     }
   ],
@@ -1867,13 +3785,13 @@
   "luxx": [
     {
       "certSystem": "ifco",
-      "certFile": "TBC",
+      "certFile": "12A",
       "title": "Avengers: Doomsday",
       "luxx": false,
       "sensory": false,
-      "status": "Coming Soon",
+      "status": "%posterHeader%",
       "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
-      "cert": "TBC",
+      "cert": "12A",
       "runtime": 165,
       "release": "December 16, 2026",
       "releaseDate": "2026-12-16",
@@ -1896,7 +3814,6 @@
           "screen": "1",
           "threeD": false,
           "tags": [
-            "advance",
             "matinee",
             "seating-lux"
           ]
@@ -1910,7 +3827,6 @@
           "screen": "1",
           "threeD": false,
           "tags": [
-            "advance",
             "evening",
             "seating-lux"
           ]
@@ -1924,7 +3840,6 @@
           "screen": "1",
           "threeD": false,
           "tags": [
-            "advance",
             "matinee",
             "seating-lux"
           ]
@@ -1938,8 +3853,20 @@
           "screen": "1",
           "threeD": false,
           "tags": [
-            "advance",
             "evening",
+            "seating-lux"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "13:10",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75461",
+          "luxx": true,
+          "screen": "1",
+          "threeD": false,
+          "tags": [
+            "matinee",
             "seating-lux"
           ]
         },
@@ -1952,7 +3879,6 @@
           "screen": "1",
           "threeD": false,
           "tags": [
-            "advance",
             "matinee",
             "seating-lux"
           ]
@@ -1966,7 +3892,6 @@
           "screen": "1",
           "threeD": false,
           "tags": [
-            "advance",
             "evening",
             "seating-lux"
           ]
@@ -1980,7 +3905,6 @@
           "screen": "1",
           "threeD": false,
           "tags": [
-            "advance",
             "evening",
             "seating-lux"
           ]
@@ -1994,7 +3918,6 @@
           "screen": "1",
           "threeD": false,
           "tags": [
-            "advance",
             "evening",
             "seating-lux"
           ]
@@ -2008,7 +3931,6 @@
           "screen": "1",
           "threeD": false,
           "tags": [
-            "advance",
             "evening",
             "seating-lux"
           ]
@@ -2022,7 +3944,6 @@
           "screen": "1",
           "threeD": false,
           "tags": [
-            "advance",
             "evening",
             "seating-lux"
           ]
@@ -2036,7 +3957,6 @@
           "screen": "1",
           "threeD": false,
           "tags": [
-            "advance",
             "evening",
             "seating-lux"
           ]
@@ -2050,7 +3970,6 @@
           "screen": "1",
           "threeD": false,
           "tags": [
-            "advance",
             "evening",
             "seating-lux"
           ]
@@ -2058,13 +3977,12 @@
         {
           "day": "Mon 21 December",
           "date": "2026-12-21",
-          "time": "13:00",
+          "time": "13:10",
           "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75434",
           "luxx": true,
           "screen": "1",
           "threeD": false,
           "tags": [
-            "advance",
             "matinee",
             "seating-lux"
           ]
@@ -2078,7 +3996,6 @@
           "screen": "1",
           "threeD": false,
           "tags": [
-            "advance",
             "matinee",
             "seating-lux"
           ]
@@ -2092,7 +4009,6 @@
           "screen": "1",
           "threeD": false,
           "tags": [
-            "advance",
             "evening",
             "seating-lux"
           ]
@@ -2100,13 +4016,12 @@
         {
           "day": "Tue 22 December",
           "date": "2026-12-22",
-          "time": "13:00",
+          "time": "13:10",
           "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75441",
           "luxx": true,
           "screen": "1",
           "threeD": false,
           "tags": [
-            "advance",
             "matinee",
             "seating-lux"
           ]
@@ -2120,7 +4035,6 @@
           "screen": "1",
           "threeD": false,
           "tags": [
-            "advance",
             "matinee",
             "seating-lux"
           ]
@@ -2134,7 +4048,6 @@
           "screen": "1",
           "threeD": false,
           "tags": [
-            "advance",
             "evening",
             "seating-lux"
           ]
@@ -2142,13 +4055,12 @@
         {
           "day": "Wed 23 December",
           "date": "2026-12-23",
-          "time": "13:00",
+          "time": "13:10",
           "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75448",
           "luxx": true,
           "screen": "1",
           "threeD": false,
           "tags": [
-            "advance",
             "matinee",
             "seating-lux"
           ]
@@ -2162,7 +4074,6 @@
           "screen": "1",
           "threeD": false,
           "tags": [
-            "advance",
             "matinee",
             "seating-lux"
           ]
@@ -2176,15 +4087,196 @@
           "screen": "1",
           "threeD": false,
           "tags": [
-            "advance",
             "evening",
+            "seating-lux"
+          ]
+        },
+        {
+          "day": "Sun 27 December",
+          "date": "2026-12-27",
+          "time": "13:10",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75505",
+          "luxx": true,
+          "screen": "1",
+          "threeD": false,
+          "tags": [
+            "evening",
+            "seating-lux"
+          ]
+        },
+        {
+          "day": "Sun 27 December",
+          "date": "2026-12-27",
+          "time": "16:30",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75503",
+          "luxx": true,
+          "screen": "1",
+          "threeD": false,
+          "tags": [
+            "evening",
+            "seating-lux"
+          ]
+        },
+        {
+          "day": "Sun 27 December",
+          "date": "2026-12-27",
+          "time": "20:00",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75504",
+          "luxx": true,
+          "screen": "1",
+          "threeD": false,
+          "tags": [
+            "evening",
+            "seating-lux"
+          ]
+        },
+        {
+          "day": "Mon 28 December",
+          "date": "2026-12-28",
+          "time": "13:10",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75530",
+          "luxx": true,
+          "screen": "1",
+          "threeD": false,
+          "tags": [
+            "matinee",
+            "seating-lux"
+          ]
+        },
+        {
+          "day": "Mon 28 December",
+          "date": "2026-12-28",
+          "time": "16:30",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75529",
+          "luxx": true,
+          "screen": "1",
+          "threeD": false,
+          "tags": [
+            "matinee",
+            "seating-lux"
+          ]
+        },
+        {
+          "day": "Mon 28 December",
+          "date": "2026-12-28",
+          "time": "20:00",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75523",
+          "luxx": true,
+          "screen": "1",
+          "threeD": false,
+          "tags": [
+            "evening",
+            "seating-lux"
+          ]
+        },
+        {
+          "day": "Tue 29 December",
+          "date": "2026-12-29",
+          "time": "13:10",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75546",
+          "luxx": true,
+          "screen": "1",
+          "threeD": false,
+          "tags": [
+            "matinee",
+            "seating-lux"
+          ]
+        },
+        {
+          "day": "Tue 29 December",
+          "date": "2026-12-29",
+          "time": "16:30",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75545",
+          "luxx": true,
+          "screen": "1",
+          "threeD": false,
+          "tags": [
+            "matinee",
+            "seating-lux"
+          ]
+        },
+        {
+          "day": "Tue 29 December",
+          "date": "2026-12-29",
+          "time": "20:00",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75540",
+          "luxx": true,
+          "screen": "1",
+          "threeD": false,
+          "tags": [
+            "evening",
+            "seating-lux"
+          ]
+        },
+        {
+          "day": "Wed 30 December",
+          "date": "2026-12-30",
+          "time": "13:10",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75559",
+          "luxx": true,
+          "screen": "1",
+          "threeD": false,
+          "tags": [
+            "matinee",
+            "seating-lux"
+          ]
+        },
+        {
+          "day": "Wed 30 December",
+          "date": "2026-12-30",
+          "time": "16:30",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75558",
+          "luxx": true,
+          "screen": "1",
+          "threeD": false,
+          "tags": [
+            "matinee",
+            "seating-lux"
+          ]
+        },
+        {
+          "day": "Wed 30 December",
+          "date": "2026-12-30",
+          "time": "20:00",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75554",
+          "luxx": true,
+          "screen": "1",
+          "threeD": false,
+          "tags": [
+            "evening",
+            "seating-lux"
+          ]
+        },
+        {
+          "day": "Thu 31 December",
+          "date": "2026-12-31",
+          "time": "13:10",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75572",
+          "luxx": true,
+          "screen": "1",
+          "threeD": false,
+          "tags": [
+            "matinee",
+            "seating-lux"
+          ]
+        },
+        {
+          "day": "Thu 31 December",
+          "date": "2026-12-31",
+          "time": "16:30",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75571",
+          "luxx": true,
+          "screen": "1",
+          "threeD": false,
+          "tags": [
+            "matinee",
             "seating-lux"
           ]
         }
       ],
       "slug": "avengers-doomsday",
       "posterFile": "data/posters/avengers-doomsday.jpg",
-      "certIcon": "data/ratings/ifco-TBC.svg",
+      "certIcon": "data/ratings/ifco-12A.svg",
       "certLogo": "data/ratings/ifco-IFCO.svg"
     },
     {
@@ -2202,251 +4294,12 @@
       "director": "John Hamburg",
       "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
       "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
-      "date": "2026-12-08",
+      "date": "2026-12-14",
       "times": [
-        "18:15",
         "20:45"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75314",
+      "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75390",
       "sessions": [
-        {
-          "day": "Tue 8 December",
-          "date": "2026-12-08",
-          "time": "18:15",
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75314",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "released",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Tue 8 December",
-          "date": "2026-12-08",
-          "time": "20:45",
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75315",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "released",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Wed 9 December",
-          "date": "2026-12-09",
-          "time": "18:15",
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75322",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "released",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Wed 9 December",
-          "date": "2026-12-09",
-          "time": "20:45",
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75323",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "released",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Thu 10 December",
-          "date": "2026-12-10",
-          "time": "18:15",
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75331",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "released",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Thu 10 December",
-          "date": "2026-12-10",
-          "time": "20:45",
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75330",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "released",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Fri 11 December",
-          "date": "2026-12-11",
-          "time": "18:15",
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75341",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "released",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Fri 11 December",
-          "date": "2026-12-11",
-          "time": "20:45",
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75342",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "released",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Sat 12 December",
-          "date": "2026-12-12",
-          "time": "13:15",
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75352",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "released",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Sat 12 December",
-          "date": "2026-12-12",
-          "time": "15:45",
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75353",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "released",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Sat 12 December",
-          "date": "2026-12-12",
-          "time": "18:15",
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75355",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "released",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Sat 12 December",
-          "date": "2026-12-12",
-          "time": "20:45",
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75354",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "released",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Sun 13 December",
-          "date": "2026-12-13",
-          "time": "13:15",
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75372",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "released",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Sun 13 December",
-          "date": "2026-12-13",
-          "time": "15:45",
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75370",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "released",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Sun 13 December",
-          "date": "2026-12-13",
-          "time": "18:15",
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75371",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "released",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Sun 13 December",
-          "date": "2026-12-13",
-          "time": "20:45",
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75373",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "released",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Mon 14 December",
-          "date": "2026-12-14",
-          "time": "18:15",
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75391",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "released",
-            "evening",
-            "seating-lux"
-          ]
-        },
         {
           "day": "Mon 14 December",
           "date": "2026-12-14",
@@ -2531,23 +4384,21 @@
     }
   ],
   "log": [
-    "clonmel: no films on the film-times page",
     "page failed: home 520 https://imc.ie/clonmel",
-    "today: 0 films parsed",
-    "day-12-12-2026-dated: 0 films parsed",
-    "day-13-12-2026-dated: 6 films parsed",
-    "day-14-12-2026-dated: 5 films parsed",
-    "day-15-12-2026-dated: 5 films parsed",
-    "day-16-12-2026-dated: 4 films parsed",
+    "today: 5 films parsed",
+    "day-16-12-2026-dated: 5 films parsed",
     "day-17-12-2026-dated: 4 films parsed",
-    "day-18-12-2026-dated: 2 films parsed",
+    "day-18-12-2026-dated: 4 films parsed",
     "day failed: https://imc.ie/film-times/clonmel/19-12-2026#dateD 520 https://imc.ie/film-times/clonmel/19-12-2026#dateD",
-    "advance: 1 films parsed",
-    "page failed: kids 520 https://imc.ie/kids-club/clonmel/",
+    "day-20-12-2026-dated: 4 films parsed",
+    "day-21-12-2026-dated: 4 films parsed",
+    "day-22-12-2026-dated: 4 films parsed",
+    "day-23-12-2026-dated: 4 films parsed",
+    "advance: 3 films parsed",
+    "kids: 0 films parsed",
     "luxx: 2 films parsed",
-    "booking pages read: 9 (Sun, Mon, Tue, Wed, Thu, Fri)",
-    "prices: 12 ticket types, 4 bundles, 9 products",
-    "kept previous today",
+    "booking pages read: 9 (Wed, Thu, Fri, Sun, Mon, Tue)",
+    "prices: 15 ticket types, 4 bundles, 9 products",
     "kept previous kidsClub",
     "kept previous banners",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
@@ -2555,14 +4406,10 @@
   "prices": {
     "tickets": [
       {
-        "name": "Adult Peak",
+        "name": "Wednesday Meal Deal",
         "price": "€12.50",
         "days": [
-          "Sun",
-          "Mon",
-          "Tue",
-          "Wed",
-          "Fri"
+          "Wed"
         ],
         "seenOn": [
           "evening",
@@ -2570,14 +4417,25 @@
         ]
       },
       {
+        "name": "Adult Peak",
+        "price": "€12.50",
+        "days": [
+          "Wed",
+          "Sun"
+        ],
+        "seenOn": [
+          "evening"
+        ]
+      },
+      {
         "name": "Teen",
         "price": "€10.50",
         "days": [
+          "Wed",
+          "Fri",
           "Sun",
           "Mon",
-          "Tue",
-          "Wed",
-          "Fri"
+          "Tue"
         ],
         "seenOn": [
           "evening",
@@ -2588,48 +4446,44 @@
         "name": "Child Peak",
         "price": "€10.50",
         "days": [
-          "Sun",
-          "Mon",
-          "Tue",
           "Wed",
-          "Fri"
+          "Sun"
         ],
         "seenOn": [
-          "evening",
-          "matinee"
+          "evening"
         ]
       },
       {
         "name": "Student",
         "price": "€11.00",
         "days": [
+          "Wed",
+          "Fri",
           "Sun",
           "Mon",
-          "Tue",
-          "Wed",
-          "Fri"
+          "Tue"
         ],
         "seenOn": [
           "evening",
           "matinee"
         ],
         "prices": {
+          "Wed": "€10.50",
+          "Fri": "€10.50",
           "Sun": "€10.50",
           "Mon": "€10.50",
-          "Tue": "€10.50",
-          "Wed": "€10.50",
-          "Fri": "€10.50"
+          "Tue": "€10.50"
         }
       },
       {
         "name": "Family",
         "price": "€36.50",
         "days": [
+          "Wed",
+          "Fri",
           "Sun",
           "Mon",
-          "Tue",
-          "Wed",
-          "Fri"
+          "Tue"
         ],
         "seenOn": [
           "evening",
@@ -2640,11 +4494,11 @@
         "name": "OAP",
         "price": "€10.50",
         "days": [
+          "Wed",
+          "Fri",
           "Sun",
           "Mon",
-          "Tue",
-          "Wed",
-          "Fri"
+          "Tue"
         ],
         "seenOn": [
           "evening",
@@ -2655,33 +4509,14 @@
         "name": "3 Plus 2 For 1Requires Voucher",
         "price": "€10.00",
         "days": [
-          "Mon",
-          "Tue",
           "Wed",
-          "Thu"
-        ],
-        "seenOn": [
-          "evening"
-        ]
-      },
-      {
-        "name": "Student Meal Deal",
-        "price": "€12.50",
-        "days": [
+          "Thu",
+          "Mon",
           "Tue"
         ],
         "seenOn": [
-          "evening"
-        ]
-      },
-      {
-        "name": "Wednesday Meal Deal",
-        "price": "€12.50",
-        "days": [
-          "Wed"
-        ],
-        "seenOn": [
-          "evening"
+          "evening",
+          "matinee"
         ]
       },
       {
@@ -2695,11 +4530,39 @@
         ]
       },
       {
+        "name": "Adult Matinee",
+        "price": "€10.50",
+        "days": [
+          "Fri",
+          "Mon",
+          "Tue",
+          "Wed"
+        ],
+        "seenOn": [
+          "evening",
+          "matinee"
+        ]
+      },
+      {
+        "name": "Child Matinee",
+        "price": "€9.50",
+        "days": [
+          "Fri",
+          "Mon",
+          "Tue",
+          "Wed"
+        ],
+        "seenOn": [
+          "evening",
+          "matinee"
+        ]
+      },
+      {
         "name": "LUXX Recliner",
         "price": "€15.50",
         "days": [
           "Sat",
-          "Sun"
+          "Wed"
         ],
         "seenOn": [
           "luxx"
@@ -2710,7 +4573,27 @@
         "price": "€12.50",
         "days": [
           "Sat",
-          "Sun"
+          "Wed"
+        ],
+        "seenOn": [
+          "luxx"
+        ]
+      },
+      {
+        "name": "Student Meal Deal",
+        "price": "€12.50",
+        "days": [
+          "Tue"
+        ],
+        "seenOn": [
+          "evening"
+        ]
+      },
+      {
+        "name": "Luxx Wednesday MDeal",
+        "price": "€17.50",
+        "days": [
+          "Wed"
         ],
         "seenOn": [
           "luxx"
@@ -2719,35 +4602,17 @@
     ],
     "bundles": [
       {
-        "name": "Medium Combo",
-        "price": "€18.00",
-        "details": "1 Adult Ticket + a Medium Combo",
-        "image": "https://booking.imc.ie/Booking/Images/tickets/T1MCB.jpg",
-        "days": [
-          "Sun",
-          "Mon",
-          "Tue",
-          "Thu",
-          "Fri"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ],
-        "file": "data/products/t1mcb.jpg"
-      },
-      {
         "name": "Share Combo",
         "price": "€29.00",
         "details": "2 Adult Tickets + a Share Combo",
         "image": "https://booking.imc.ie/Booking/Images/tickets/T1SCB.jpg",
         "days": [
-          "Sun",
-          "Mon",
-          "Tue",
           "Wed",
           "Thu",
-          "Fri"
+          "Fri",
+          "Sun",
+          "Mon",
+          "Tue"
         ],
         "seenOn": [
           "evening",
@@ -2756,13 +4621,29 @@
         "file": "data/products/t1scb.jpg"
       },
       {
+        "name": "Medium Combo",
+        "price": "€18.00",
+        "details": "1 Adult Ticket + a Medium Combo",
+        "image": "https://booking.imc.ie/Booking/Images/tickets/T1MCB.jpg",
+        "days": [
+          "Thu",
+          "Fri",
+          "Sun",
+          "Mon",
+          "Tue"
+        ],
+        "seenOn": [
+          "evening"
+        ],
+        "file": "data/products/t1mcb.jpg"
+      },
+      {
         "name": "Medium Combo LUXX",
         "price": "€22.00",
         "details": "1 Adult Ticket + a Medium Combo",
         "image": "https://booking.imc.ie/Booking/Images/tickets/T1MCBLUXX.jpg",
         "days": [
-          "Sat",
-          "Sun"
+          "Sat"
         ],
         "seenOn": [
           "luxx"
@@ -2776,7 +4657,7 @@
         "image": "https://booking.imc.ie/Booking/Images/tickets/T1SCBLUXX.jpg",
         "days": [
           "Sat",
-          "Sun"
+          "Wed"
         ],
         "seenOn": [
           "luxx"
@@ -2790,13 +4671,13 @@
         "price": "€1.00",
         "image": "https://booking.imc.ie/Booking/Images/products/FLEXI.jpg",
         "days": [
-          "Sun",
-          "Mon",
-          "Tue",
           "Wed",
           "Thu",
           "Fri",
-          "Sat"
+          "Sat",
+          "Sun",
+          "Mon",
+          "Tue"
         ],
         "seenOn": [
           "evening",
@@ -2810,13 +4691,13 @@
         "price": "€4.50",
         "image": "https://booking.imc.ie/Booking/Images/products/MALTESERS.jpg",
         "days": [
-          "Sun",
-          "Mon",
-          "Tue",
           "Wed",
           "Thu",
           "Fri",
-          "Sat"
+          "Sat",
+          "Sun",
+          "Mon",
+          "Tue"
         ],
         "seenOn": [
           "evening",
@@ -2830,13 +4711,13 @@
         "price": "€4.50",
         "image": "https://booking.imc.ie/Booking/Images/products/MINSTRELS.jpg",
         "days": [
-          "Sun",
-          "Mon",
-          "Tue",
           "Wed",
           "Thu",
           "Fri",
-          "Sat"
+          "Sat",
+          "Sun",
+          "Mon",
+          "Tue"
         ],
         "seenOn": [
           "evening",
@@ -2850,13 +4731,13 @@
         "price": "€3.00",
         "image": "https://booking.imc.ie/Booking/Images/products/TTC.jpg",
         "days": [
-          "Sun",
-          "Mon",
-          "Tue",
           "Wed",
           "Thu",
           "Fri",
-          "Sat"
+          "Sat",
+          "Sun",
+          "Mon",
+          "Tue"
         ],
         "seenOn": [
           "evening",
@@ -2870,13 +4751,13 @@
         "price": "€9.50",
         "image": "https://booking.imc.ie/Booking/Images/products/COMBOTEST.jpg",
         "days": [
-          "Sun",
-          "Mon",
-          "Tue",
           "Wed",
           "Thu",
           "Fri",
-          "Sat"
+          "Sat",
+          "Sun",
+          "Mon",
+          "Tue"
         ],
         "seenOn": [
           "evening",
@@ -2890,13 +4771,13 @@
         "price": "€11.50",
         "image": "https://booking.imc.ie/Booking/Images/products/LCCC.jpg",
         "days": [
-          "Sun",
-          "Mon",
-          "Tue",
           "Wed",
           "Thu",
           "Fri",
-          "Sat"
+          "Sat",
+          "Sun",
+          "Mon",
+          "Tue"
         ],
         "seenOn": [
           "evening",
@@ -2910,13 +4791,13 @@
         "price": "€6.00",
         "image": "https://booking.imc.ie/Booking/Images/products/ONKT.jpg",
         "days": [
-          "Sun",
-          "Mon",
-          "Tue",
           "Wed",
           "Thu",
           "Fri",
-          "Sat"
+          "Sat",
+          "Sun",
+          "Mon",
+          "Tue"
         ],
         "seenOn": [
           "evening",
@@ -2930,13 +4811,13 @@
         "price": "€14.00",
         "image": "https://booking.imc.ie/Booking/Images/products/SCON.jpg",
         "days": [
-          "Sun",
-          "Mon",
-          "Tue",
           "Wed",
           "Thu",
           "Fri",
-          "Sat"
+          "Sat",
+          "Sun",
+          "Mon",
+          "Tue"
         ],
         "seenOn": [
           "evening",
@@ -2950,13 +4831,13 @@
         "price": "€8.50",
         "image": "https://booking.imc.ie/Booking/Images/products/NACHOLARGCHESE.jpg",
         "days": [
-          "Sun",
-          "Mon",
-          "Tue",
           "Wed",
           "Thu",
           "Fri",
-          "Sat"
+          "Sat",
+          "Sun",
+          "Mon",
+          "Tue"
         ],
         "seenOn": [
           "evening",
@@ -2966,17 +4847,17 @@
         "file": "data/products/nacholargchese.jpg"
       }
     ],
-    "checked": "2026-12-12T22:25:14.734Z",
+    "checked": "2026-12-16T02:35:46.947Z",
     "sampledDays": [
-      "Sun",
-      "Mon",
-      "Tue",
       "Wed",
       "Thu",
-      "Fri"
+      "Fri",
+      "Sun",
+      "Mon",
+      "Tue"
     ]
   },
-  "checked": "2026-12-12T22:25:27.131Z",
+  "checked": "2026-12-16T02:35:59.746Z",
   "blocked": false,
   "ratings": {
     "bbfc": {
