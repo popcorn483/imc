@@ -6213,22 +6213,13 @@
     }
   ],
   "log": [
-    "page failed: home 520 https://imc.ie/enniskillen",
-    "today: 6 films parsed",
-    "day-16-12-2026-dated: 6 films parsed",
-    "day-17-12-2026-dated: 7 films parsed",
-    "day-18-12-2026-dated: 6 films parsed",
-    "day-19-12-2026-dated: 9 films parsed",
-    "day-20-12-2026-dated: 6 films parsed",
-    "day-21-12-2026-dated: 7 films parsed",
-    "day failed: https://imc.ie/film-times/enniskillen/22-12-2026#dateD 520 https://imc.ie/film-times/enniskillen/22-12-2026#dateD",
-    "day-23-12-2026-dated: 8 films parsed",
-    "advance: 5 films parsed",
-    "kids: 0 films parsed",
-    "luxx: 5 films parsed",
-    "booking pages read: 9 (Wed, Thu, Fri, Sat, Sun, Mon)",
-    "prices: 10 ticket types, 4 bundles, 8 products",
+    "enniskillen: no films on the film-times page",
+    "imc.ie showed a browser check on home; stopping this run and keeping the previous listings",
+    "kept previous today",
+    "kept previous days",
+    "kept previous comingSoon",
     "kept previous kidsClub",
+    "kept previous luxx",
     "kept previous banners",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC,G · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
@@ -6609,8 +6600,8 @@
       "Mon"
     ]
   },
-  "checked": "2026-12-16T17:14:54.675Z",
-  "blocked": false,
+  "checked": "2026-12-16T23:26:20.606Z",
+  "blocked": true,
   "ratings": {
     "bbfc": {
       "12": "data/ratings/bbfc-12.svg",
