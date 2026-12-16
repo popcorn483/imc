@@ -2,7 +2,7 @@
   "id": "thurles",
   "cinema": "IMC Thurles",
   "source": "https://imc.ie/thurles",
-  "updated": "2026-12-16T02:48:22.834Z",
+  "updated": "2026-12-16T17:40:05.434Z",
   "today": [
     {
       "certSystem": "ifco",
@@ -10,7 +10,7 @@
       "title": "Avengers: Doomsday",
       "luxx": false,
       "sensory": false,
-      "status": "%posterHeader%",
+      "status": "New Release",
       "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
       "cert": "12A",
       "runtime": 165,
@@ -21,44 +21,15 @@
       "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
       "date": "2026-12-16",
       "times": [
-        "13:10",
-        "15:00",
         "15:45",
         "16:30",
         "18:30",
         "19:15",
+        "19:45",
         "20:00"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=79275",
+      "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=79278",
       "sessions": [
-        {
-          "day": "Wed 16 December",
-          "date": "2026-12-16",
-          "time": "13:10",
-          "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=79275",
-          "luxx": false,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "matinee",
-            "unallocated",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Wed 16 December",
-          "date": "2026-12-16",
-          "time": "15:00",
-          "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80355",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "matinee",
-            "unallocated",
-            "seating-standard"
-          ]
-        },
         {
           "day": "Wed 16 December",
           "date": "2026-12-16",
@@ -68,6 +39,7 @@
           "screen": "3",
           "threeD": false,
           "tags": [
+            "new",
             "matinee",
             "unallocated",
             "seating-standard"
@@ -82,6 +54,7 @@
           "screen": "1",
           "threeD": false,
           "tags": [
+            "new",
             "matinee",
             "unallocated",
             "seating-standard"
@@ -96,6 +69,7 @@
           "screen": "5",
           "threeD": false,
           "tags": [
+            "new",
             "evening",
             "unallocated",
             "seating-standard"
@@ -110,6 +84,22 @@
           "screen": "3",
           "threeD": false,
           "tags": [
+            "new",
+            "evening",
+            "unallocated",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 16 December",
+          "date": "2026-12-16",
+          "time": "19:45",
+          "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80470",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "new",
             "evening",
             "unallocated",
             "seating-standard"
@@ -124,6 +114,7 @@
           "screen": "1",
           "threeD": false,
           "tags": [
+            "new",
             "evening",
             "unallocated",
             "seating-standard"
@@ -196,48 +187,6 @@
     {
       "certSystem": "ifco",
       "certFile": "12A",
-      "title": "Focker-In-Law",
-      "luxx": false,
-      "sensory": false,
-      "status": null,
-      "poster": "https://media.imc.ie/wp-content/uploads/posters/112607.jpg",
-      "cert": "12A",
-      "runtime": 106,
-      "release": "November 25, 2026",
-      "releaseDate": "2026-11-25",
-      "director": "John Hamburg",
-      "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
-      "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
-      "date": "2026-12-16",
-      "times": [
-        "20:45"
-      ],
-      "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80357",
-      "sessions": [
-        {
-          "day": "Wed 16 December",
-          "date": "2026-12-16",
-          "time": "20:45",
-          "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80357",
-          "luxx": false,
-          "screen": "6",
-          "threeD": false,
-          "tags": [
-            "released",
-            "evening",
-            "unallocated",
-            "seating-standard"
-          ]
-        }
-      ],
-      "slug": "focker-in-law",
-      "posterFile": "data/posters/focker-in-law.jpg",
-      "certIcon": "data/ratings/ifco-12A.svg",
-      "certLogo": "data/ratings/ifco-IFCO.svg"
-    },
-    {
-      "certSystem": "ifco",
-      "certFile": "12A",
       "title": "Focker-In-Law - Galactic",
       "luxx": false,
       "sensory": false,
@@ -262,7 +211,7 @@
           "time": "19:45",
           "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80371",
           "luxx": false,
-          "screen": "2",
+          "screen": "4",
           "threeD": false,
           "tags": [
             "released",
@@ -294,26 +243,10 @@
       "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
       "date": "2026-12-16",
       "times": [
-        "14:35",
         "17:10"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80351",
+      "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80352",
       "sessions": [
-        {
-          "day": "Wed 16 December",
-          "date": "2026-12-16",
-          "time": "14:35",
-          "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80351",
-          "luxx": false,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "released",
-            "matinee",
-            "unallocated",
-            "seating-standard"
-          ]
-        },
         {
           "day": "Wed 16 December",
           "date": "2026-12-16",
@@ -353,7 +286,7 @@
       "date": "2026-12-16",
       "times": [
         "15:55",
-        "19:30"
+        "20:30"
       ],
       "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80353",
       "sessions": [
@@ -375,10 +308,10 @@
         {
           "day": "Wed 16 December",
           "date": "2026-12-16",
-          "time": "19:30",
+          "time": "20:30",
           "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80354",
           "luxx": false,
-          "screen": "4",
+          "screen": "6",
           "threeD": false,
           "tags": [
             "released",
@@ -396,6 +329,335 @@
   ],
   "days": [
     {
+      "label": "Wed 16 Dec",
+      "url": "https://imc.ie/film-times/thurles/16-12-2026#dateD",
+      "date": "2026-12-16",
+      "films": [
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Avengers: Doomsday",
+          "luxx": false,
+          "sensory": false,
+          "status": "New Release",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
+          "cert": "12A",
+          "runtime": 165,
+          "release": "December 16, 2026",
+          "releaseDate": "2026-12-16",
+          "director": "Joe Russo, Anthony Russo",
+          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+          "date": "2026-12-16",
+          "times": [
+            "15:45",
+            "16:30",
+            "18:30",
+            "19:15",
+            "19:45",
+            "20:00"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=79278",
+          "sessions": [
+            {
+              "day": "Wed 16 December",
+              "date": "2026-12-16",
+              "time": "15:45",
+              "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=79278",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "unallocated",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 16 December",
+              "date": "2026-12-16",
+              "time": "16:30",
+              "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=79276",
+              "luxx": false,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "unallocated",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 16 December",
+              "date": "2026-12-16",
+              "time": "18:30",
+              "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80356",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "unallocated",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 16 December",
+              "date": "2026-12-16",
+              "time": "19:15",
+              "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=79279",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "unallocated",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 16 December",
+              "date": "2026-12-16",
+              "time": "19:45",
+              "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80470",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "unallocated",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 16 December",
+              "date": "2026-12-16",
+              "time": "20:00",
+              "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=79277",
+              "luxx": false,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "unallocated",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "avengers-doomsday",
+          "posterFile": "data/posters/avengers-doomsday.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "EBENEZER",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/113257.jpg",
+          "cert": "12A",
+          "runtime": 120,
+          "release": "November 14, 2026",
+          "releaseDate": "2026-11-14",
+          "director": "Ti West",
+          "synopsis": "This November, Johnny Depp is Ebenezer Scrooge. The classic Christmas tale. Told like never before. From Ti West, Ebenezer also stars Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy, with Tramell Tillman and Ian McKellen.",
+          "trailer": "https://www.youtube.com/watch?v=A7lyvgnDuDE",
+          "date": "2026-12-16",
+          "times": [
+            "15:35",
+            "18:10"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80359",
+          "sessions": [
+            {
+              "day": "Wed 16 December",
+              "date": "2026-12-16",
+              "time": "15:35",
+              "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80359",
+              "luxx": false,
+              "screen": "6",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "unallocated",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 16 December",
+              "date": "2026-12-16",
+              "time": "18:10",
+              "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80358",
+              "luxx": false,
+              "screen": "6",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "unallocated",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "ebenezer",
+          "posterFile": "data/posters/ebenezer.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Focker-In-Law - Galactic",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/116626.jpg",
+          "cert": "12A",
+          "runtime": 106,
+          "release": "December 5, 2026",
+          "releaseDate": "2026-12-05",
+          "director": "John Hamburg",
+          "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
+          "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
+          "date": "2026-12-16",
+          "times": [
+            "19:45"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80371",
+          "sessions": [
+            {
+              "day": "Wed 16 December",
+              "date": "2026-12-16",
+              "time": "19:45",
+              "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80371",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "unallocated",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "focker-in-law-galactic",
+          "posterFile": "data/posters/focker-in-law-galactic.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "G",
+          "title": "The Cat In The Hat - Galactic",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/116938.jpg",
+          "cert": "G",
+          "runtime": 125,
+          "release": "December 4, 2026",
+          "releaseDate": "2026-12-04",
+          "director": "Erica Rivinoja, Alessandro Carloni",
+          "synopsis": "Meet the Cat In The Hat you don?t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme.",
+          "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
+          "date": "2026-12-16",
+          "times": [
+            "17:10"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80352",
+          "sessions": [
+            {
+              "day": "Wed 16 December",
+              "date": "2026-12-16",
+              "time": "17:10",
+              "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80352",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "unallocated",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "the-cat-in-the-hat-galactic",
+          "posterFile": "data/posters/the-cat-in-the-hat-galactic.jpg",
+          "certIcon": "data/ratings/ifco-G.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "The Hunger Games: Sunrise On The Reaping",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105537.jpg",
+          "cert": "12A",
+          "runtime": 158,
+          "release": "November 18, 2026",
+          "releaseDate": "2026-11-18",
+          "director": null,
+          "synopsis": "THE HUNGER GAMES: SUNRISE ON THE REAPING revisits the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+          "trailer": "https://www.youtube.com/watch?v=MPjxijuBuSo",
+          "date": "2026-12-16",
+          "times": [
+            "15:55",
+            "20:30"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80353",
+          "sessions": [
+            {
+              "day": "Wed 16 December",
+              "date": "2026-12-16",
+              "time": "15:55",
+              "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80353",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "unallocated",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 16 December",
+              "date": "2026-12-16",
+              "time": "20:30",
+              "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80354",
+              "luxx": false,
+              "screen": "6",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "unallocated",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "the-hunger-games-sunrise-on-the-reaping",
+          "posterFile": "data/posters/the-hunger-games-sunrise-on-the-reaping.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        }
+      ]
+    },
+    {
       "label": "Thu 17 Dec",
       "url": "https://imc.ie/film-times/thurles/17-12-2026#dateD",
       "date": "2026-12-17",
@@ -406,7 +668,7 @@
           "title": "Avengers: Doomsday",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -436,6 +698,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -450,6 +713,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -464,6 +728,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -478,6 +743,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -492,6 +758,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -506,6 +773,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -520,6 +788,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -802,7 +1071,7 @@
           "title": "Avengers: Doomsday",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -833,6 +1102,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -847,6 +1117,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -861,6 +1132,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -875,6 +1147,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -889,6 +1162,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -903,6 +1177,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -917,6 +1192,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -931,6 +1207,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -1161,7 +1438,7 @@
           "title": "Avengers: Doomsday",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -1193,6 +1470,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -1207,6 +1485,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -1221,6 +1500,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -1235,6 +1515,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -1249,6 +1530,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -1263,6 +1545,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -1277,6 +1560,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -1291,6 +1575,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -1305,6 +1590,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -1635,6 +1921,406 @@
       ]
     },
     {
+      "label": "Sun 20 Dec",
+      "url": "https://imc.ie/film-times/thurles/20-12-2026#dateD",
+      "date": "2026-12-20",
+      "films": [
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Avengers: Doomsday",
+          "luxx": false,
+          "sensory": false,
+          "status": "New Release",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
+          "cert": "12A",
+          "runtime": 165,
+          "release": "December 16, 2026",
+          "releaseDate": "2026-12-16",
+          "director": "Joe Russo, Anthony Russo",
+          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+          "date": "2026-12-20",
+          "times": [
+            "12:15",
+            "13:00",
+            "14:00",
+            "15:45",
+            "16:30",
+            "17:15",
+            "18:30",
+            "19:15",
+            "20:00"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80063",
+          "sessions": [
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "12:15",
+              "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80063",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "unallocated",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "13:00",
+              "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80066",
+              "luxx": false,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "unallocated",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "14:00",
+              "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80437",
+              "luxx": false,
+              "screen": "6",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "unallocated",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "15:45",
+              "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80064",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "unallocated",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "16:30",
+              "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80070",
+              "luxx": false,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "unallocated",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "17:15",
+              "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80441",
+              "luxx": false,
+              "screen": "6",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "unallocated",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "18:30",
+              "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80411",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "unallocated",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "19:15",
+              "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80065",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "unallocated",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "20:00",
+              "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80067",
+              "luxx": false,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "unallocated",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "avengers-doomsday",
+          "posterFile": "data/posters/avengers-doomsday.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Dune: Part Three",
+          "luxx": false,
+          "sensory": false,
+          "status": "Coming Soon",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
+          "cert": "12A",
+          "runtime": 150,
+          "release": "December 15, 2026",
+          "releaseDate": "2026-12-15",
+          "director": "Denis Villeneuve",
+          "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+          "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+          "date": "2026-12-20",
+          "times": [
+            "13:40",
+            "15:00",
+            "17:00",
+            "19:10",
+            "20:10"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80069",
+          "sessions": [
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "13:40",
+              "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80069",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "evening",
+                "unallocated",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "15:00",
+              "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80438",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "evening",
+                "unallocated",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "17:00",
+              "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80062",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "evening",
+                "unallocated",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "19:10",
+              "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80439",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "evening",
+                "unallocated",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "20:10",
+              "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80068",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "evening",
+                "unallocated",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "dune-part-three",
+          "posterFile": "data/posters/dune-part-three.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Focker-In-Law",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112607.jpg",
+          "cert": "12A",
+          "runtime": 106,
+          "release": "November 25, 2026",
+          "releaseDate": "2026-11-25",
+          "director": "John Hamburg",
+          "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
+          "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
+          "date": "2026-12-20",
+          "times": [
+            "20:30"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80440",
+          "sessions": [
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "20:30",
+              "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80440",
+              "luxx": false,
+              "screen": "6",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "unallocated",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "focker-in-law",
+          "posterFile": "data/posters/focker-in-law.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "G",
+          "title": "The Cat In The Hat",
+          "luxx": false,
+          "sensory": false,
+          "status": "New Release",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/116901.jpg",
+          "cert": "G",
+          "runtime": 125,
+          "release": "December 12, 2026",
+          "releaseDate": "2026-12-12",
+          "director": "Erica Rivinoja, Alessandro Carloni",
+          "synopsis": "Meet the Cat In The Hat you don?t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme.",
+          "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
+          "date": "2026-12-20",
+          "times": [
+            "12:25",
+            "13:25",
+            "15:55"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80444",
+          "sessions": [
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "12:25",
+              "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80444",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "unallocated",
+                "kidsclub",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "13:25",
+              "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80442",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "unallocated",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "15:55",
+              "book": "https://booking.imc.ie/booking/?cinema=thurles&stage=tickets&perf=80443",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "unallocated",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "the-cat-in-the-hat",
+          "posterFile": "data/posters/the-cat-in-the-hat.jpg",
+          "certIcon": "data/ratings/ifco-G.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        }
+      ]
+    },
+    {
       "label": "Mon 21 Dec",
       "url": "https://imc.ie/film-times/thurles/21-12-2026#dateD",
       "date": "2026-12-21",
@@ -1645,7 +2331,7 @@
           "title": "Avengers: Doomsday",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -1676,6 +2362,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -1690,6 +2377,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -1704,6 +2392,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -1718,6 +2407,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -1732,6 +2422,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -1746,6 +2437,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -1760,6 +2452,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -1774,6 +2467,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -2046,7 +2740,7 @@
           "title": "Avengers: Doomsday",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -2077,6 +2771,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -2091,6 +2786,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -2105,6 +2801,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -2119,6 +2816,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -2133,6 +2831,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -2147,6 +2846,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -2161,6 +2861,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -2175,6 +2876,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -2447,7 +3149,7 @@
           "title": "Avengers: Doomsday",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -2478,6 +3180,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -2492,6 +3195,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -2506,6 +3210,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -2520,6 +3225,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -2534,6 +3240,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -2548,6 +3255,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -2562,6 +3270,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -2576,6 +3285,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -3618,20 +4328,21 @@
   ],
   "log": [
     "home: 1 films parsed",
-    "today: 6 films parsed",
-    "day failed: https://imc.ie/film-times/thurles/16-12-2026#dateD 520 https://imc.ie/film-times/thurles/16-12-2026#dateD",
+    "today: 5 films parsed",
+    "day-16-12-2026-dated: 5 films parsed",
     "day-17-12-2026-dated: 6 films parsed",
     "day-18-12-2026-dated: 4 films parsed",
     "day-19-12-2026-dated: 7 films parsed",
-    "day failed: https://imc.ie/film-times/thurles/20-12-2026#dateD 520 https://imc.ie/film-times/thurles/20-12-2026#dateD",
+    "day-20-12-2026-dated: 4 films parsed",
     "day-21-12-2026-dated: 5 films parsed",
     "day-22-12-2026-dated: 5 films parsed",
     "day-23-12-2026-dated: 5 films parsed",
     "advance: 3 films parsed",
-    "kids: 1 films parsed",
+    "page failed: kids 520 https://imc.ie/kids-club/thurles/",
     "luxx: 0 films parsed",
-    "booking pages read: 8 (Wed, Thu, Fri, Sat, Mon, Tue)",
+    "booking pages read: 9 (Wed, Thu, Fri, Sat, Sun, Mon, Tue)",
     "prices: 15 ticket types, 2 bundles, 9 products",
+    "kept previous kidsClub",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
   "prices": {
@@ -3643,22 +4354,19 @@
           "Wed"
         ],
         "seenOn": [
-          "evening",
-          "matinee"
+          "evening"
         ]
       },
       {
-        "name": "Adult Matinee",
-        "price": "€10.50",
+        "name": "Adult Peak",
+        "price": "€12.50",
         "days": [
           "Wed",
-          "Fri",
-          "Mon",
-          "Tue"
+          "Sat",
+          "Sun"
         ],
         "seenOn": [
-          "evening",
-          "matinee"
+          "evening"
         ]
       },
       {
@@ -3668,26 +4376,24 @@
           "Wed",
           "Fri",
           "Sat",
+          "Sun",
           "Mon",
           "Tue"
         ],
         "seenOn": [
-          "evening",
-          "matinee"
+          "evening"
         ]
       },
       {
-        "name": "Child Matinee",
-        "price": "€9.50",
+        "name": "Child Peak",
+        "price": "€10.50",
         "days": [
           "Wed",
-          "Fri",
-          "Mon",
-          "Tue"
+          "Sat",
+          "Sun"
         ],
         "seenOn": [
-          "evening",
-          "matinee"
+          "evening"
         ]
       },
       {
@@ -3697,12 +4403,12 @@
           "Wed",
           "Fri",
           "Sat",
+          "Sun",
           "Mon",
           "Tue"
         ],
         "seenOn": [
-          "evening",
-          "matinee"
+          "evening"
         ]
       },
       {
@@ -3712,12 +4418,12 @@
           "Wed",
           "Fri",
           "Sat",
+          "Sun",
           "Mon",
           "Tue"
         ],
         "seenOn": [
-          "evening",
-          "matinee"
+          "evening"
         ]
       },
       {
@@ -3727,12 +4433,12 @@
           "Wed",
           "Fri",
           "Sat",
+          "Sun",
           "Mon",
           "Tue"
         ],
         "seenOn": [
-          "evening",
-          "matinee"
+          "evening"
         ]
       },
       {
@@ -3756,24 +4462,39 @@
           "Thu"
         ],
         "seenOn": [
-          "evening"
+          "evening",
+          "matinee"
         ]
       },
       {
-        "name": "Adult Peak",
-        "price": "€12.50",
+        "name": "Adult Matinee",
+        "price": "€10.50",
         "days": [
-          "Sat"
+          "Fri",
+          "Mon",
+          "Tue"
         ],
         "seenOn": [
           "evening"
         ]
       },
       {
-        "name": "Child Peak",
-        "price": "€10.50",
+        "name": "Child Matinee",
+        "price": "€9.50",
         "days": [
-          "Sat"
+          "Fri",
+          "Mon",
+          "Tue"
+        ],
+        "seenOn": [
+          "evening"
+        ]
+      },
+      {
+        "name": "Student Meal Deal",
+        "price": "€12.50",
+        "days": [
+          "Tue"
         ],
         "seenOn": [
           "evening"
@@ -3808,16 +4529,6 @@
         "seenOn": [
           "kids"
         ]
-      },
-      {
-        "name": "Student Meal Deal",
-        "price": "€12.50",
-        "days": [
-          "Tue"
-        ],
-        "seenOn": [
-          "evening"
-        ]
       }
     ],
     "bundles": [
@@ -3831,6 +4542,7 @@
           "Thu",
           "Fri",
           "Sat",
+          "Sun",
           "Mon",
           "Tue"
         ],
@@ -3849,11 +4561,13 @@
           "Thu",
           "Fri",
           "Sat",
+          "Sun",
           "Mon",
           "Tue"
         ],
         "seenOn": [
-          "evening"
+          "evening",
+          "matinee"
         ],
         "file": "data/products/t1mcb.jpg"
       }
@@ -3874,8 +4588,8 @@
         ],
         "seenOn": [
           "evening",
-          "kids",
-          "matinee"
+          "matinee",
+          "kids"
         ],
         "file": "data/products/flexi.jpg"
       },
@@ -3894,8 +4608,8 @@
         ],
         "seenOn": [
           "evening",
-          "kids",
-          "matinee"
+          "matinee",
+          "kids"
         ],
         "file": "data/products/maltesers.jpg"
       },
@@ -3914,8 +4628,8 @@
         ],
         "seenOn": [
           "evening",
-          "kids",
-          "matinee"
+          "matinee",
+          "kids"
         ],
         "file": "data/products/minstrels.jpg"
       },
@@ -3934,8 +4648,8 @@
         ],
         "seenOn": [
           "evening",
-          "kids",
-          "matinee"
+          "matinee",
+          "kids"
         ],
         "file": "data/products/ttc.jpg"
       },
@@ -3954,8 +4668,8 @@
         ],
         "seenOn": [
           "evening",
-          "kids",
-          "matinee"
+          "matinee",
+          "kids"
         ],
         "file": "data/products/combotest.jpg"
       },
@@ -3974,8 +4688,8 @@
         ],
         "seenOn": [
           "evening",
-          "kids",
-          "matinee"
+          "matinee",
+          "kids"
         ],
         "file": "data/products/lccc.jpg"
       },
@@ -3994,8 +4708,8 @@
         ],
         "seenOn": [
           "evening",
-          "kids",
-          "matinee"
+          "matinee",
+          "kids"
         ],
         "file": "data/products/onkt.jpg"
       },
@@ -4014,8 +4728,8 @@
         ],
         "seenOn": [
           "evening",
-          "kids",
-          "matinee"
+          "matinee",
+          "kids"
         ],
         "file": "data/products/scon.jpg"
       },
@@ -4034,23 +4748,24 @@
         ],
         "seenOn": [
           "evening",
-          "kids",
-          "matinee"
+          "matinee",
+          "kids"
         ],
         "file": "data/products/nacholargchese.jpg"
       }
     ],
-    "checked": "2026-12-16T02:49:36.212Z",
+    "checked": "2026-12-16T17:40:56.697Z",
     "sampledDays": [
       "Wed",
       "Thu",
       "Fri",
       "Sat",
+      "Sun",
       "Mon",
       "Tue"
     ]
   },
-  "checked": "2026-12-16T02:49:47.361Z",
+  "checked": "2026-12-16T17:41:09.179Z",
   "blocked": false,
   "ratings": {
     "bbfc": {
