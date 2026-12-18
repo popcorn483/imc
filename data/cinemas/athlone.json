@@ -2,7 +2,7 @@
   "id": "athlone",
   "cinema": "IMC Athlone",
   "source": "https://imc.ie/athlone",
-  "updated": "2026-12-17T21:19:22.436Z",
+  "updated": "2026-12-18T12:53:34.177Z",
   "today": [
     {
       "certSystem": "ifco",
@@ -10,7 +10,7 @@
       "title": "Avengers: Doomsday",
       "luxx": false,
       "sensory": false,
-      "status": "Coming Soon",
+      "status": "New Release",
       "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
       "cert": "12A",
       "runtime": 165,
@@ -19,22 +19,82 @@
       "director": "Joe Russo, Anthony Russo",
       "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
       "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "times": [
+        "14:10",
+        "15:45",
+        "16:15",
+        "17:40",
         "19:15"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=98974",
+      "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=100401",
       "sessions": [
         {
-          "day": "Thu 17 December",
-          "date": "2026-12-17",
-          "time": "19:15",
-          "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=98974",
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "14:10",
+          "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=100401",
+          "luxx": false,
+          "screen": "4",
+          "threeD": false,
+          "tags": [
+            "new",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "15:45",
+          "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=98976",
           "luxx": false,
           "screen": "3",
           "threeD": false,
           "tags": [
-            "advance",
+            "new",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "16:15",
+          "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=100427",
+          "luxx": false,
+          "screen": "6",
+          "threeD": false,
+          "tags": [
+            "new",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "17:40",
+          "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=100402",
+          "luxx": false,
+          "screen": "4",
+          "threeD": false,
+          "tags": [
+            "new",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "19:15",
+          "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=98977",
+          "luxx": false,
+          "screen": "3",
+          "threeD": false,
+          "tags": [
+            "new",
             "evening",
             "seating-standard"
           ]
@@ -60,17 +120,47 @@
       "director": "Joe Russo, Anthony Russo",
       "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
       "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "times": [
+        "13:10",
+        "16:30",
         "20:00"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=98962",
+      "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=98975",
       "sessions": [
         {
-          "day": "Thu 17 December",
-          "date": "2026-12-17",
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "13:10",
+          "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=98975",
+          "luxx": true,
+          "screen": "1",
+          "threeD": false,
+          "tags": [
+            "new",
+            "matinee",
+            "seating-lux"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "16:30",
+          "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=98965",
+          "luxx": true,
+          "screen": "1",
+          "threeD": false,
+          "tags": [
+            "new",
+            "matinee",
+            "seating-lux"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
           "time": "20:00",
-          "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=98962",
+          "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=98964",
           "luxx": true,
           "screen": "1",
           "threeD": false,
@@ -89,41 +179,101 @@
     {
       "certSystem": "ifco",
       "certFile": "12A",
-      "title": "Focker-In-Law",
+      "title": "Dune: Part Three",
       "luxx": false,
       "sensory": false,
-      "status": null,
-      "poster": "https://media.imc.ie/wp-content/uploads/posters/112607.jpg",
+      "status": "New Release",
+      "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
       "cert": "12A",
-      "runtime": 106,
-      "release": "November 27, 2026",
-      "releaseDate": "2026-11-27",
-      "director": "John Hamburg",
-      "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
-      "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
-      "date": "2026-12-17",
+      "runtime": 150,
+      "release": "December 15, 2026",
+      "releaseDate": "2026-12-15",
+      "director": "Denis Villeneuve",
+      "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+      "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+      "date": "2026-12-18",
       "times": [
-        "20:20"
+        "13:40",
+        "15:30",
+        "16:55",
+        "18:50",
+        "20:10"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=100337",
+      "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=99976",
       "sessions": [
         {
-          "day": "Thu 17 December",
-          "date": "2026-12-17",
-          "time": "20:20",
-          "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=100337",
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "13:40",
+          "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=99976",
           "luxx": false,
           "screen": "2",
           "threeD": false,
           "tags": [
-            "released",
+            "new",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "15:30",
+          "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=100403",
+          "luxx": false,
+          "screen": "5",
+          "threeD": false,
+          "tags": [
+            "new",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "16:55",
+          "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=99977",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "new",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "18:50",
+          "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=100404",
+          "luxx": false,
+          "screen": "5",
+          "threeD": false,
+          "tags": [
+            "new",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "20:10",
+          "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=99978",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "new",
             "evening",
             "seating-standard"
           ]
         }
       ],
-      "slug": "focker-in-law",
-      "posterFile": "data/posters/focker-in-law.jpg",
+      "slug": "dune-part-three",
+      "posterFile": "data/posters/dune-part-three.jpg",
       "certIcon": "data/ratings/ifco-12A.svg",
       "certLogo": "data/ratings/ifco-IFCO.svg"
     },
@@ -142,19 +292,19 @@
       "director": null,
       "synopsis": "THE HUNGER GAMES: SUNRISE ON THE REAPING revisits the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
       "trailer": "https://www.youtube.com/watch?v=MPjxijuBuSo",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "times": [
-        "19:15"
+        "20:00"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=100335",
+      "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=100407",
       "sessions": [
         {
-          "day": "Thu 17 December",
-          "date": "2026-12-17",
-          "time": "19:15",
-          "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=100335",
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "20:00",
+          "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=100407",
           "luxx": false,
-          "screen": "4",
+          "screen": "6",
           "threeD": false,
           "tags": [
             "released",
@@ -171,12 +321,6 @@
   ],
   "days": [
     {
-      "label": "Thu 17 Dec",
-      "url": "https://imc.ie/film-times/athlone/17-12-2026#dateD",
-      "date": "2026-12-17",
-      "films": []
-    },
-    {
       "label": "Fri 18 Dec",
       "url": "https://imc.ie/film-times/athlone/18-12-2026#dateD",
       "date": "2026-12-18",
@@ -187,7 +331,7 @@
           "title": "Avengers: Doomsday",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -215,7 +359,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -229,7 +373,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -243,7 +387,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -257,7 +401,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -271,7 +415,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -359,7 +503,7 @@
           "title": "Dune: Part Three",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
           "cert": "12A",
           "runtime": 150,
@@ -387,7 +531,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -401,7 +545,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -415,7 +559,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -429,7 +573,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -443,7 +587,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -508,7 +652,7 @@
           "title": "Avengers: Doomsday",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -535,7 +679,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -549,7 +693,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -563,7 +707,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -577,7 +721,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -665,7 +809,7 @@
           "title": "Dune: Part Three",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
           "cert": "12A",
           "runtime": 150,
@@ -694,7 +838,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -708,7 +852,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -722,7 +866,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -736,7 +880,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -750,7 +894,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -764,7 +908,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -984,6 +1128,399 @@
       ]
     },
     {
+      "label": "Sun 20 Dec",
+      "url": "https://imc.ie/film-times/athlone/20-12-2026#dateD",
+      "date": "2026-12-20",
+      "films": [
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Avengers: Doomsday",
+          "luxx": false,
+          "sensory": false,
+          "status": "New Release",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
+          "cert": "12A",
+          "runtime": 165,
+          "release": "December 16, 2026",
+          "releaseDate": "2026-12-16",
+          "director": "Joe Russo, Anthony Russo",
+          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+          "date": "2026-12-20",
+          "times": [
+            "12:15",
+            "14:10",
+            "15:45",
+            "16:15",
+            "17:40",
+            "19:15"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=98989",
+          "sessions": [
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "12:15",
+              "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=98989",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "14:10",
+              "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=100422",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "15:45",
+              "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=98987",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "16:15",
+              "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=100424",
+              "luxx": false,
+              "screen": "6",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "17:40",
+              "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=100423",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "19:15",
+              "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=98988",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "avengers-doomsday",
+          "posterFile": "data/posters/avengers-doomsday.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Avengers: Doomsday",
+          "luxx": true,
+          "sensory": false,
+          "status": "New Release",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/115392.jpg",
+          "cert": "12A",
+          "runtime": 165,
+          "release": "December 16, 2026",
+          "releaseDate": "2026-12-16",
+          "director": "Joe Russo, Anthony Russo",
+          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+          "date": "2026-12-20",
+          "times": [
+            "13:00",
+            "16:30",
+            "20:00"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=98986",
+          "sessions": [
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "13:00",
+              "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=98986",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "16:30",
+              "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=98985",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "20:00",
+              "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=98984",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-lux"
+              ]
+            }
+          ],
+          "slug": "avengers-doomsday",
+          "posterFile": "data/posters/avengers-doomsday.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Dune: Part Three",
+          "luxx": false,
+          "sensory": false,
+          "status": "New Release",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
+          "cert": "12A",
+          "runtime": 150,
+          "release": "December 15, 2026",
+          "releaseDate": "2026-12-15",
+          "director": "Denis Villeneuve",
+          "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+          "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+          "date": "2026-12-20",
+          "times": [
+            "12:20",
+            "13:40",
+            "15:30",
+            "16:55",
+            "18:50",
+            "20:10"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=100415",
+          "sessions": [
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "12:20",
+              "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=100415",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "13:40",
+              "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=100124",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "15:30",
+              "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=100416",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "16:55",
+              "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=100123",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "18:50",
+              "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=100417",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "20:10",
+              "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=100125",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "dune-part-three",
+          "posterFile": "data/posters/dune-part-three.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "G",
+          "title": "The Cat In The Hat",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/116901.jpg",
+          "cert": "G",
+          "runtime": 125,
+          "release": "December 4, 2026",
+          "releaseDate": "2026-12-04",
+          "director": "Erica Rivinoja, Alessandro Carloni",
+          "synopsis": "Meet the Cat In The Hat you don?t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme.",
+          "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
+          "date": "2026-12-20",
+          "times": [
+            "12:45"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=100418",
+          "sessions": [
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "12:45",
+              "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=100418",
+              "luxx": false,
+              "screen": "6",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "kidsclub",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "the-cat-in-the-hat",
+          "posterFile": "data/posters/the-cat-in-the-hat.jpg",
+          "certIcon": "data/ratings/ifco-G.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "The Hunger Games: Sunrise On The Reaping",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105537.jpg",
+          "cert": "12A",
+          "runtime": 158,
+          "release": "November 18, 2026",
+          "releaseDate": "2026-11-18",
+          "director": null,
+          "synopsis": "THE HUNGER GAMES: SUNRISE ON THE REAPING revisits the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+          "trailer": "https://www.youtube.com/watch?v=MPjxijuBuSo",
+          "date": "2026-12-20",
+          "times": [
+            "20:00"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=100421",
+          "sessions": [
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "20:00",
+              "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=100421",
+              "luxx": false,
+              "screen": "6",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "the-hunger-games-sunrise-on-the-reaping",
+          "posterFile": "data/posters/the-hunger-games-sunrise-on-the-reaping.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        }
+      ]
+    },
+    {
       "label": "Mon 21 Dec",
       "url": "https://imc.ie/film-times/athlone/21-12-2026#dateD",
       "date": "2026-12-21",
@@ -994,7 +1531,7 @@
           "title": "Avengers: Doomsday",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -1022,7 +1559,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1036,7 +1573,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1050,7 +1587,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1064,7 +1601,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1078,7 +1615,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1166,7 +1703,7 @@
           "title": "Dune: Part Three",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
           "cert": "12A",
           "runtime": 150,
@@ -1194,7 +1731,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1208,7 +1745,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1222,7 +1759,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1236,7 +1773,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1250,7 +1787,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1267,7 +1804,7 @@
           "title": "THE ANGRY BIRDS MOVIE 3",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "%posterHeader%",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/112582.jpg",
           "cert": "G",
           "runtime": 98,
@@ -1291,7 +1828,6 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "advance",
                 "matinee",
                 "seating-standard"
               ]
@@ -1356,7 +1892,7 @@
           "title": "Avengers: Doomsday",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -1384,7 +1920,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1398,7 +1934,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1412,7 +1948,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1426,7 +1962,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1440,7 +1976,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1457,7 +1993,7 @@
           "title": "Avengers: Doomsday",
           "luxx": true,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/115392.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -1483,7 +2019,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-lux"
               ]
@@ -1497,7 +2033,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-lux"
               ]
@@ -1511,7 +2047,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-lux"
               ]
@@ -1528,7 +2064,7 @@
           "title": "Dune: Part Three",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
           "cert": "12A",
           "runtime": 150,
@@ -1556,7 +2092,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1570,7 +2106,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1584,7 +2120,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1598,7 +2134,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1612,7 +2148,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1629,7 +2165,7 @@
           "title": "THE ANGRY BIRDS MOVIE 3",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "%posterHeader%",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/112582.jpg",
           "cert": "G",
           "runtime": 98,
@@ -1653,7 +2189,6 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "advance",
                 "matinee",
                 "seating-standard"
               ]
@@ -1718,7 +2253,7 @@
           "title": "Avengers: Doomsday",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -1746,7 +2281,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1760,7 +2295,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1774,7 +2309,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1788,7 +2323,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1802,7 +2337,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1819,7 +2354,7 @@
           "title": "Avengers: Doomsday",
           "luxx": true,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/115392.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -1845,7 +2380,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-lux"
               ]
@@ -1859,7 +2394,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-lux"
               ]
@@ -1873,7 +2408,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-lux"
               ]
@@ -1890,7 +2425,7 @@
           "title": "Dune: Part Three",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
           "cert": "12A",
           "runtime": 150,
@@ -1919,7 +2454,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1933,7 +2468,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1947,7 +2482,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1961,7 +2496,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1975,7 +2510,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1989,7 +2524,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -2006,7 +2541,7 @@
           "title": "Jumanji: Open World",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "%posterHeader%",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/112571.jpg",
           "cert": "12A",
           "runtime": 130,
@@ -2033,7 +2568,6 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "advance",
                 "matinee",
                 "seating-standard"
               ]
@@ -2047,7 +2581,6 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "advance",
                 "matinee",
                 "seating-standard"
               ]
@@ -2061,7 +2594,6 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "advance",
                 "matinee",
                 "seating-standard"
               ]
@@ -2075,7 +2607,6 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "advance",
                 "evening",
                 "seating-standard"
               ]
@@ -2092,6 +2623,12 @@
       "label": "Thu 24 Dec",
       "url": "https://imc.ie/film-times/athlone/24-12-2026#dateD",
       "date": "2026-12-24",
+      "films": []
+    },
+    {
+      "label": "Fri 25 Dec",
+      "url": "https://imc.ie/film-times/athlone/25-12-2026#dateD",
+      "date": "2026-12-25",
       "films": []
     }
   ],
@@ -4831,19 +5368,20 @@
   "log": [
     "page failed: home 520 https://imc.ie/athlone",
     "today: 4 films parsed",
-    "day-17-12-2026-dated: 0 films parsed",
     "day-18-12-2026-dated: 4 films parsed",
     "day-19-12-2026-dated: 8 films parsed",
-    "day failed: https://imc.ie/film-times/athlone/20-12-2026#dateD 520 https://imc.ie/film-times/athlone/20-12-2026#dateD",
+    "day-20-12-2026-dated: 5 films parsed",
     "day-21-12-2026-dated: 5 films parsed",
     "day-22-12-2026-dated: 5 films parsed",
     "day-23-12-2026-dated: 4 films parsed",
     "day-24-12-2026-dated: 0 films parsed",
-    "advance: 5 films parsed",
+    "day-25-12-2026-dated: 0 films parsed",
+    "advance: 0 films parsed",
     "kids: 1 films parsed",
     "luxx: 3 films parsed",
-    "booking pages read: 10 (Fri, Sat, Mon, Tue, Wed)",
+    "booking pages read: 10 (Fri, Sat, Sun, Mon, Tue, Wed)",
     "prices: 16 ticket types, 4 bundles, 9 products",
+    "kept previous comingSoon",
     "kept previous banners",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
@@ -4869,6 +5407,7 @@
         "days": [
           "Fri",
           "Sat",
+          "Sun",
           "Mon",
           "Tue",
           "Wed"
@@ -4898,6 +5437,7 @@
         "days": [
           "Fri",
           "Sat",
+          "Sun",
           "Mon",
           "Tue",
           "Wed"
@@ -4913,6 +5453,7 @@
         "days": [
           "Fri",
           "Sat",
+          "Sun",
           "Mon",
           "Tue",
           "Wed"
@@ -4928,6 +5469,7 @@
         "days": [
           "Fri",
           "Sat",
+          "Sun",
           "Mon",
           "Tue",
           "Wed"
@@ -4941,7 +5483,8 @@
         "name": "Adult Peak",
         "price": "€12.50",
         "days": [
-          "Sat"
+          "Sat",
+          "Sun"
         ],
         "seenOn": [
           "evening"
@@ -4951,43 +5494,11 @@
         "name": "Child Peak",
         "price": "€10.50",
         "days": [
-          "Sat"
+          "Sat",
+          "Sun"
         ],
         "seenOn": [
           "evening"
-        ]
-      },
-      {
-        "name": "Kids Club",
-        "price": "€5.00",
-        "days": [
-          "Sun",
-          "Sat"
-        ],
-        "seenOn": [
-          "kids"
-        ]
-      },
-      {
-        "name": "Kids Club Adult",
-        "price": "€5.00",
-        "days": [
-          "Sun",
-          "Sat"
-        ],
-        "seenOn": [
-          "kids"
-        ]
-      },
-      {
-        "name": "Kids Club Meal Deal",
-        "price": "€9.50",
-        "days": [
-          "Sun",
-          "Sat"
-        ],
-        "seenOn": [
-          "kids"
         ]
       },
       {
@@ -5043,6 +5554,36 @@
         "seenOn": [
           "luxx"
         ]
+      },
+      {
+        "name": "Kids Club",
+        "price": "€5.00",
+        "days": [
+          "Sat"
+        ],
+        "seenOn": [
+          "kids"
+        ]
+      },
+      {
+        "name": "Kids Club Adult",
+        "price": "€5.00",
+        "days": [
+          "Sat"
+        ],
+        "seenOn": [
+          "kids"
+        ]
+      },
+      {
+        "name": "Kids Club Meal Deal",
+        "price": "€9.50",
+        "days": [
+          "Sat"
+        ],
+        "seenOn": [
+          "kids"
+        ]
       }
     ],
     "bundles": [
@@ -5054,6 +5595,7 @@
         "days": [
           "Fri",
           "Sat",
+          "Sun",
           "Mon",
           "Tue"
         ],
@@ -5071,6 +5613,7 @@
         "days": [
           "Fri",
           "Sat",
+          "Sun",
           "Mon",
           "Tue",
           "Wed"
@@ -5125,9 +5668,9 @@
         ],
         "seenOn": [
           "evening",
-          "kids",
           "luxx",
-          "matinee"
+          "matinee",
+          "kids"
         ],
         "file": "data/products/flexi.jpg"
       },
@@ -5145,9 +5688,9 @@
         ],
         "seenOn": [
           "evening",
-          "kids",
           "luxx",
-          "matinee"
+          "matinee",
+          "kids"
         ],
         "file": "data/products/maltesers.jpg"
       },
@@ -5165,9 +5708,9 @@
         ],
         "seenOn": [
           "evening",
-          "kids",
           "luxx",
-          "matinee"
+          "matinee",
+          "kids"
         ],
         "file": "data/products/minstrels.jpg"
       },
@@ -5185,9 +5728,9 @@
         ],
         "seenOn": [
           "evening",
-          "kids",
           "luxx",
-          "matinee"
+          "matinee",
+          "kids"
         ],
         "file": "data/products/ttc.jpg"
       },
@@ -5205,9 +5748,9 @@
         ],
         "seenOn": [
           "evening",
-          "kids",
           "luxx",
-          "matinee"
+          "matinee",
+          "kids"
         ],
         "file": "data/products/combotest.jpg"
       },
@@ -5225,9 +5768,9 @@
         ],
         "seenOn": [
           "evening",
-          "kids",
           "luxx",
-          "matinee"
+          "matinee",
+          "kids"
         ],
         "file": "data/products/lccc.jpg"
       },
@@ -5245,9 +5788,9 @@
         ],
         "seenOn": [
           "evening",
-          "kids",
           "luxx",
-          "matinee"
+          "matinee",
+          "kids"
         ],
         "file": "data/products/onkt.jpg"
       },
@@ -5265,9 +5808,9 @@
         ],
         "seenOn": [
           "evening",
-          "kids",
           "luxx",
-          "matinee"
+          "matinee",
+          "kids"
         ],
         "file": "data/products/scon.jpg"
       },
@@ -5285,23 +5828,24 @@
         ],
         "seenOn": [
           "evening",
-          "kids",
           "luxx",
-          "matinee"
+          "matinee",
+          "kids"
         ],
         "file": "data/products/nacholargchese.jpg"
       }
     ],
-    "checked": "2026-12-17T21:20:33.739Z",
+    "checked": "2026-12-18T12:54:20.847Z",
     "sampledDays": [
       "Fri",
       "Sat",
+      "Sun",
       "Mon",
       "Tue",
       "Wed"
     ]
   },
-  "checked": "2026-12-17T21:20:47.455Z",
+  "checked": "2026-12-18T12:54:34.816Z",
   "blocked": false,
   "ratings": {
     "bbfc": {

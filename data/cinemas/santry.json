@@ -2,7 +2,7 @@
   "id": "santry",
   "cinema": "IMC Santry",
   "source": "https://imc.ie/santry",
-  "updated": "2026-12-17T21:37:12.303Z",
+  "updated": "2026-12-18T13:14:35.177Z",
   "today": [
     {
       "certSystem": "ifco",
@@ -19,29 +19,280 @@
       "director": "Joe Russo, Anthony Russo",
       "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
       "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "times": [
+        "13:00",
+        "14:30",
+        "15:45",
+        "16:30",
+        "17:30",
+        "18:30",
+        "19:15",
         "20:00"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=207465",
+      "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=207467",
       "sessions": [
         {
-          "day": "Thu 17 December",
-          "date": "2026-12-17",
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "13:00",
+          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=207467",
+          "luxx": false,
+          "screen": "1",
+          "threeD": false,
+          "tags": [
+            "new",
+            "matinee",
+            "seating-standard",
+            "screen-galactic"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "14:30",
+          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211044",
+          "luxx": false,
+          "screen": "5",
+          "threeD": false,
+          "tags": [
+            "new",
+            "matinee",
+            "unallocated",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "15:45",
+          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=207908",
+          "luxx": false,
+          "screen": "3",
+          "threeD": false,
+          "tags": [
+            "new",
+            "matinee",
+            "unallocated",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "16:30",
+          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=207466",
+          "luxx": false,
+          "screen": "1",
+          "threeD": false,
+          "tags": [
+            "new",
+            "matinee",
+            "seating-standard",
+            "screen-galactic"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "17:30",
+          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211049",
+          "luxx": false,
+          "screen": "10",
+          "threeD": false,
+          "tags": [
+            "new",
+            "matinee",
+            "unallocated",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "18:30",
+          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211043",
+          "luxx": false,
+          "screen": "5",
+          "threeD": false,
+          "tags": [
+            "new",
+            "evening",
+            "unallocated",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "19:15",
+          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=207907",
+          "luxx": false,
+          "screen": "3",
+          "threeD": false,
+          "tags": [
+            "new",
+            "evening",
+            "unallocated",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
           "time": "20:00",
-          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=207465",
+          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=207468",
           "luxx": false,
           "screen": "1",
           "threeD": false,
           "tags": [
             "new",
             "evening",
-            "seating-standard"
+            "seating-standard",
+            "screen-galactic"
           ]
         }
       ],
       "slug": "avengers-doomsday",
       "posterFile": "data/posters/avengers-doomsday.jpg",
+      "certIcon": "data/ratings/ifco-12A.svg",
+      "certLogo": "data/ratings/ifco-IFCO.svg"
+    },
+    {
+      "certSystem": "ifco",
+      "certFile": "12A",
+      "title": "Dune: Part Three",
+      "luxx": false,
+      "sensory": false,
+      "status": "New Release",
+      "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
+      "cert": "12A",
+      "runtime": 150,
+      "release": "December 15, 2026",
+      "releaseDate": "2026-12-15",
+      "director": "Denis Villeneuve",
+      "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+      "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+      "date": "2026-12-18",
+      "times": [
+        "13:40",
+        "15:30",
+        "16:10",
+        "16:55",
+        "19:00",
+        "19:30",
+        "20:10"
+      ],
+      "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=208570",
+      "sessions": [
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "13:40",
+          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=208570",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "new",
+            "matinee",
+            "unallocated",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "15:30",
+          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211042",
+          "luxx": false,
+          "screen": "4",
+          "threeD": false,
+          "tags": [
+            "new",
+            "matinee",
+            "unallocated",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "16:10",
+          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=210397",
+          "luxx": false,
+          "screen": "6",
+          "threeD": false,
+          "tags": [
+            "new",
+            "matinee",
+            "unallocated",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "16:55",
+          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=208571",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "new",
+            "matinee",
+            "unallocated",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "19:00",
+          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211041",
+          "luxx": false,
+          "screen": "4",
+          "threeD": false,
+          "tags": [
+            "new",
+            "evening",
+            "unallocated",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "19:30",
+          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=210396",
+          "luxx": false,
+          "screen": "6",
+          "threeD": false,
+          "tags": [
+            "new",
+            "evening",
+            "unallocated",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "20:10",
+          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=208572",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "new",
+            "evening",
+            "unallocated",
+            "seating-standard"
+          ]
+        }
+      ],
+      "slug": "dune-part-three",
+      "posterFile": "data/posters/dune-part-three.jpg",
       "certIcon": "data/ratings/ifco-12A.svg",
       "certLogo": "data/ratings/ifco-IFCO.svg"
     },
@@ -60,24 +311,38 @@
       "director": "John Hamburg",
       "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
       "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "times": [
-        "19:30"
+        "17:45",
+        "20:15"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=210982",
+      "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211047",
       "sessions": [
         {
-          "day": "Thu 17 December",
-          "date": "2026-12-17",
-          "time": "19:30",
-          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=210982",
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "17:45",
+          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211047",
           "luxx": false,
-          "screen": "11",
+          "screen": "8",
+          "threeD": false,
+          "tags": [
+            "released",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "20:15",
+          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211048",
+          "luxx": false,
+          "screen": "8",
           "threeD": false,
           "tags": [
             "released",
             "evening",
-            "unallocated",
             "seating-standard"
           ]
         }
@@ -89,32 +354,121 @@
     },
     {
       "certSystem": "ifco",
-      "certFile": "12A",
-      "title": "I Play Rocky",
+      "certFile": "G",
+      "title": "The Cat In The Hat",
       "luxx": false,
       "sensory": false,
       "status": null,
-      "poster": "https://media.imc.ie/wp-content/uploads/posters/113217.jpg",
-      "cert": "12A",
-      "runtime": 128,
-      "release": "November 11, 2026",
-      "releaseDate": "2026-11-11",
-      "director": "Peter Farrelly",
-      "synopsis": "Sylvester Stallone, then a failing actor, writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa.",
-      "trailer": "https://www.youtube.com/watch?v=V_g_Ut0jO-0",
-      "date": "2026-12-17",
+      "poster": "https://media.imc.ie/wp-content/uploads/posters/116901.jpg",
+      "cert": "G",
+      "runtime": 125,
+      "release": "December 4, 2026",
+      "releaseDate": "2026-12-04",
+      "director": "Erica Rivinoja, Alessandro Carloni",
+      "synopsis": "Meet the Cat In The Hat you don?t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme.",
+      "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
+      "date": "2026-12-18",
       "times": [
-        "20:15"
+        "13:30",
+        "14:50",
+        "17:20"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=210969",
+      "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211040",
       "sessions": [
         {
-          "day": "Thu 17 December",
-          "date": "2026-12-17",
-          "time": "20:15",
-          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=210969",
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "13:30",
+          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211040",
           "luxx": false,
-          "screen": "6",
+          "screen": "10",
+          "threeD": false,
+          "tags": [
+            "released",
+            "matinee",
+            "unallocated",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "14:50",
+          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211050",
+          "luxx": false,
+          "screen": "11",
+          "threeD": false,
+          "tags": [
+            "released",
+            "matinee",
+            "unallocated",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "17:20",
+          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211051",
+          "luxx": false,
+          "screen": "11",
+          "threeD": false,
+          "tags": [
+            "released",
+            "matinee",
+            "unallocated",
+            "seating-standard"
+          ]
+        }
+      ],
+      "slug": "the-cat-in-the-hat",
+      "posterFile": "data/posters/the-cat-in-the-hat.jpg",
+      "certIcon": "data/ratings/ifco-G.svg",
+      "certLogo": "data/ratings/ifco-IFCO.svg"
+    },
+    {
+      "certSystem": "ifco",
+      "certFile": "12A",
+      "title": "The Hunger Games: Sunrise On The Reaping",
+      "luxx": false,
+      "sensory": false,
+      "status": null,
+      "poster": "https://media.imc.ie/wp-content/uploads/posters/105537.jpg",
+      "cert": "12A",
+      "runtime": 158,
+      "release": "November 18, 2026",
+      "releaseDate": "2026-11-18",
+      "director": null,
+      "synopsis": "THE HUNGER GAMES: SUNRISE ON THE REAPING revisits the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "trailer": "https://www.youtube.com/watch?v=MPjxijuBuSo",
+      "date": "2026-12-18",
+      "times": [
+        "14:15",
+        "19:45"
+      ],
+      "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211046",
+      "sessions": [
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "14:15",
+          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211046",
+          "luxx": false,
+          "screen": "8",
+          "threeD": false,
+          "tags": [
+            "released",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "19:45",
+          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211052",
+          "luxx": false,
+          "screen": "11",
           "threeD": false,
           "tags": [
             "released",
@@ -124,60 +478,71 @@
           ]
         }
       ],
-      "slug": "i-play-rocky",
-      "posterFile": "data/posters/i-play-rocky.jpg",
+      "slug": "the-hunger-games-sunrise-on-the-reaping",
+      "posterFile": "data/posters/the-hunger-games-sunrise-on-the-reaping.jpg",
       "certIcon": "data/ratings/ifco-12A.svg",
       "certLogo": "data/ratings/ifco-IFCO.svg"
     },
     {
       "certSystem": "ifco",
-      "certFile": "16",
-      "title": "Violent Night 2",
+      "certFile": "15A",
+      "title": "You can see everything",
       "luxx": false,
       "sensory": false,
       "status": null,
-      "poster": "https://media.imc.ie/wp-content/uploads/posters/112570.jpg",
-      "cert": "16",
-      "runtime": 110,
-      "release": "December 4, 2026",
-      "releaseDate": "2026-12-04",
-      "director": "Tommy Wirkola",
-      "synopsis": "Violent Night 2 brings back the most unlikely action hero of the festive season as David Harbour returns as a battle-hardened Santa Claus with a surprisingly lethal skill set.",
-      "trailer": "https://www.youtube.com/watch?v=FmM2giDwLAE",
-      "date": "2026-12-17",
+      "poster": "https://media.imc.ie/wp-content/uploads/posters/116405.jpg",
+      "cert": "15A",
+      "runtime": 176,
+      "release": "November 20, 2026",
+      "releaseDate": "2026-11-20",
+      "director": "Nathan Fielder",
+      "synopsis": "Thirty-four days before she?s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+      "trailer": null,
+      "date": "2026-12-18",
       "times": [
-        "20:15"
+        "16:00",
+        "19:30"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=210976",
+      "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211056",
       "sessions": [
         {
-          "day": "Thu 17 December",
-          "date": "2026-12-17",
-          "time": "20:15",
-          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=210976",
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "16:00",
+          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211056",
           "luxx": false,
-          "screen": "8",
+          "screen": "7",
+          "threeD": false,
+          "tags": [
+            "released",
+            "matinee",
+            "unallocated",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "19:30",
+          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211045",
+          "luxx": false,
+          "screen": "7",
           "threeD": false,
           "tags": [
             "released",
             "evening",
+            "unallocated",
             "seating-standard"
           ]
         }
       ],
-      "slug": "violent-night-2",
-      "posterFile": "data/posters/violent-night-2.jpg",
-      "certIcon": "data/ratings/ifco-16.svg",
+      "slug": "you-can-see-everything",
+      "posterFile": "data/posters/you-can-see-everything.jpg",
+      "certIcon": "data/ratings/ifco-15A.svg",
       "certLogo": "data/ratings/ifco-IFCO.svg"
     }
   ],
   "days": [
-    {
-      "label": "Thu 17 Dec",
-      "url": "https://imc.ie/film-times/santry/17-12-2026#dateD",
-      "date": "2026-12-17",
-      "films": []
-    },
     {
       "label": "Fri 18 Dec",
       "url": "https://imc.ie/film-times/santry/18-12-2026#dateD",
@@ -343,7 +708,7 @@
           "title": "Dune: Part Three",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
           "cert": "12A",
           "runtime": 150,
@@ -373,7 +738,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -388,7 +753,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -403,7 +768,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -418,7 +783,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -433,7 +798,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -448,7 +813,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -463,7 +828,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -733,7 +1098,7 @@
           "title": "Avengers: Doomsday",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -765,7 +1130,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -780,7 +1145,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard",
                 "screen-galactic"
@@ -795,7 +1160,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -810,7 +1175,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -825,7 +1190,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard",
                 "screen-galactic"
@@ -840,7 +1205,7 @@
               "screen": "10",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -855,7 +1220,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -870,7 +1235,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -885,7 +1250,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard",
                 "screen-galactic"
@@ -903,7 +1268,7 @@
           "title": "Dune: Part Three",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
           "cert": "12A",
           "runtime": 150,
@@ -935,7 +1300,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -950,7 +1315,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -965,7 +1330,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -980,7 +1345,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -995,7 +1360,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -1010,7 +1375,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -1025,7 +1390,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -1040,7 +1405,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -1055,7 +1420,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -1453,7 +1818,7 @@
           "title": "Avengers: Doomsday",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -1485,7 +1850,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -1500,7 +1865,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard",
                 "screen-galactic"
@@ -1515,7 +1880,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -1530,7 +1895,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -1545,7 +1910,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard",
                 "screen-galactic"
@@ -1560,7 +1925,7 @@
               "screen": "10",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -1575,7 +1940,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -1590,7 +1955,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -1605,7 +1970,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard",
                 "screen-galactic"
@@ -1623,7 +1988,7 @@
           "title": "Dune: Part Three",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
           "cert": "12A",
           "runtime": 150,
@@ -1655,7 +2020,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -1670,7 +2035,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -1685,7 +2050,7 @@
               "screen": "10",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -1700,7 +2065,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -1715,7 +2080,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -1730,7 +2095,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -1745,7 +2110,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -1760,7 +2125,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -1775,7 +2140,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -2080,7 +2445,7 @@
           "title": "Avengers: Doomsday",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -2111,7 +2476,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard",
                 "screen-galactic"
@@ -2126,7 +2491,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -2141,7 +2506,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -2156,7 +2521,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard",
                 "screen-galactic"
@@ -2171,7 +2536,7 @@
               "screen": "10",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -2186,7 +2551,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -2201,7 +2566,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -2216,7 +2581,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard",
                 "screen-galactic"
@@ -2234,7 +2599,7 @@
           "title": "Dune: Part Three",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
           "cert": "12A",
           "runtime": 150,
@@ -2264,7 +2629,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -2279,7 +2644,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -2294,7 +2659,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -2309,7 +2674,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -2324,7 +2689,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -2339,7 +2704,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -2354,7 +2719,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -2428,7 +2793,7 @@
           "title": "THE ANGRY BIRDS MOVIE 3",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "%posterHeader%",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/112582.jpg",
           "cert": "G",
           "runtime": 98,
@@ -2453,7 +2818,6 @@
               "screen": "7",
               "threeD": false,
               "tags": [
-                "advance",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -2468,7 +2832,6 @@
               "screen": "7",
               "threeD": false,
               "tags": [
-                "advance",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -2656,592 +3019,6 @@
       ]
     },
     {
-      "label": "Tue 22 Dec",
-      "url": "https://imc.ie/film-times/santry/22-12-2026#dateD",
-      "date": "2026-12-22",
-      "films": [
-        {
-          "certSystem": "ifco",
-          "certFile": "12A",
-          "title": "Avengers: Doomsday",
-          "luxx": false,
-          "sensory": false,
-          "status": "Coming Soon",
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
-          "cert": "12A",
-          "runtime": 165,
-          "release": "December 16, 2026",
-          "releaseDate": "2026-12-16",
-          "director": "Joe Russo, Anthony Russo",
-          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
-          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
-          "date": "2026-12-22",
-          "times": [
-            "13:10",
-            "14:30",
-            "15:45",
-            "16:30",
-            "17:30",
-            "18:30",
-            "19:15",
-            "20:00"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=207479",
-          "sessions": [
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "13:10",
-              "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=207479",
-              "luxx": false,
-              "screen": "1",
-              "threeD": false,
-              "tags": [
-                "advance",
-                "matinee",
-                "seating-standard",
-                "screen-galactic"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "14:30",
-              "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211079",
-              "luxx": false,
-              "screen": "5",
-              "threeD": false,
-              "tags": [
-                "advance",
-                "matinee",
-                "unallocated",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "15:45",
-              "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=207916",
-              "luxx": false,
-              "screen": "3",
-              "threeD": false,
-              "tags": [
-                "advance",
-                "matinee",
-                "unallocated",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "16:30",
-              "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=207478",
-              "luxx": false,
-              "screen": "1",
-              "threeD": false,
-              "tags": [
-                "advance",
-                "matinee",
-                "seating-standard",
-                "screen-galactic"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "17:30",
-              "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211088",
-              "luxx": false,
-              "screen": "10",
-              "threeD": false,
-              "tags": [
-                "advance",
-                "matinee",
-                "unallocated",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "18:30",
-              "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211078",
-              "luxx": false,
-              "screen": "5",
-              "threeD": false,
-              "tags": [
-                "advance",
-                "evening",
-                "unallocated",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "19:15",
-              "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=207915",
-              "luxx": false,
-              "screen": "3",
-              "threeD": false,
-              "tags": [
-                "advance",
-                "evening",
-                "unallocated",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "20:00",
-              "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=207480",
-              "luxx": false,
-              "screen": "1",
-              "threeD": false,
-              "tags": [
-                "advance",
-                "evening",
-                "seating-standard",
-                "screen-galactic"
-              ]
-            }
-          ],
-          "slug": "avengers-doomsday",
-          "posterFile": "data/posters/avengers-doomsday.jpg",
-          "certIcon": "data/ratings/ifco-12A.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "12A",
-          "title": "Dune: Part Three",
-          "luxx": false,
-          "sensory": false,
-          "status": "Coming Soon",
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
-          "cert": "12A",
-          "runtime": 150,
-          "release": "December 15, 2026",
-          "releaseDate": "2026-12-15",
-          "director": "Denis Villeneuve",
-          "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
-          "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
-          "date": "2026-12-22",
-          "times": [
-            "13:40",
-            "14:40",
-            "15:30",
-            "16:55",
-            "18:00",
-            "19:00",
-            "20:10"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=208582",
-          "sessions": [
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "13:40",
-              "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=208582",
-              "luxx": false,
-              "screen": "2",
-              "threeD": false,
-              "tags": [
-                "advance",
-                "matinee",
-                "unallocated",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "14:40",
-              "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211080",
-              "luxx": false,
-              "screen": "6",
-              "threeD": false,
-              "tags": [
-                "advance",
-                "matinee",
-                "unallocated",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "15:30",
-              "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211076",
-              "luxx": false,
-              "screen": "4",
-              "threeD": false,
-              "tags": [
-                "advance",
-                "matinee",
-                "unallocated",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "16:55",
-              "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=208583",
-              "luxx": false,
-              "screen": "2",
-              "threeD": false,
-              "tags": [
-                "advance",
-                "matinee",
-                "unallocated",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "18:00",
-              "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211081",
-              "luxx": false,
-              "screen": "6",
-              "threeD": false,
-              "tags": [
-                "advance",
-                "evening",
-                "unallocated",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "19:00",
-              "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211077",
-              "luxx": false,
-              "screen": "4",
-              "threeD": false,
-              "tags": [
-                "advance",
-                "evening",
-                "unallocated",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "20:10",
-              "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=208584",
-              "luxx": false,
-              "screen": "2",
-              "threeD": false,
-              "tags": [
-                "advance",
-                "evening",
-                "unallocated",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "dune-part-three",
-          "posterFile": "data/posters/dune-part-three.jpg",
-          "certIcon": "data/ratings/ifco-12A.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "12A",
-          "title": "Focker-In-Law",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/112607.jpg",
-          "cert": "12A",
-          "runtime": 106,
-          "release": "November 25, 2026",
-          "releaseDate": "2026-11-25",
-          "director": "John Hamburg",
-          "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
-          "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
-          "date": "2026-12-22",
-          "times": [
-            "17:45",
-            "20:15"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211086",
-          "sessions": [
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "17:45",
-              "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211086",
-              "luxx": false,
-              "screen": "8",
-              "threeD": false,
-              "tags": [
-                "released",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "20:15",
-              "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211087",
-              "luxx": false,
-              "screen": "8",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "focker-in-law",
-          "posterFile": "data/posters/focker-in-law.jpg",
-          "certIcon": "data/ratings/ifco-12A.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "G",
-          "title": "THE ANGRY BIRDS MOVIE 3",
-          "luxx": false,
-          "sensory": false,
-          "status": "Coming Soon",
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/112582.jpg",
-          "cert": "G",
-          "runtime": 98,
-          "release": "December 21, 2026",
-          "releaseDate": "2026-12-21",
-          "director": "John Rice",
-          "synopsis": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series.",
-          "trailer": "https://www.youtube.com/watch?v=a9DB_aUMzME",
-          "date": "2026-12-22",
-          "times": [
-            "15:00",
-            "17:10"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211083",
-          "sessions": [
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "15:00",
-              "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211083",
-              "luxx": false,
-              "screen": "7",
-              "threeD": false,
-              "tags": [
-                "advance",
-                "matinee",
-                "unallocated",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "17:10",
-              "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211084",
-              "luxx": false,
-              "screen": "7",
-              "threeD": false,
-              "tags": [
-                "advance",
-                "matinee",
-                "unallocated",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "the-angry-birds-movie-3",
-          "posterFile": "data/posters/the-angry-birds-movie-3.jpg",
-          "certIcon": "data/ratings/ifco-G.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "G",
-          "title": "The Cat In The Hat",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/116901.jpg",
-          "cert": "G",
-          "runtime": 125,
-          "release": "December 4, 2026",
-          "releaseDate": "2026-12-04",
-          "director": "Erica Rivinoja, Alessandro Carloni",
-          "synopsis": "Meet the Cat In The Hat you don?t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme.",
-          "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
-          "date": "2026-12-22",
-          "times": [
-            "13:30",
-            "14:50",
-            "17:20"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211089",
-          "sessions": [
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "13:30",
-              "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211089",
-              "luxx": false,
-              "screen": "10",
-              "threeD": false,
-              "tags": [
-                "released",
-                "matinee",
-                "unallocated",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "14:50",
-              "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211090",
-              "luxx": false,
-              "screen": "11",
-              "threeD": false,
-              "tags": [
-                "released",
-                "matinee",
-                "unallocated",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "17:20",
-              "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211091",
-              "luxx": false,
-              "screen": "11",
-              "threeD": false,
-              "tags": [
-                "released",
-                "matinee",
-                "unallocated",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "the-cat-in-the-hat",
-          "posterFile": "data/posters/the-cat-in-the-hat.jpg",
-          "certIcon": "data/ratings/ifco-G.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "12A",
-          "title": "The Hunger Games: Sunrise On The Reaping",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/105537.jpg",
-          "cert": "12A",
-          "runtime": 158,
-          "release": "November 18, 2026",
-          "releaseDate": "2026-11-18",
-          "director": null,
-          "synopsis": "THE HUNGER GAMES: SUNRISE ON THE REAPING revisits the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-          "trailer": "https://www.youtube.com/watch?v=MPjxijuBuSo",
-          "date": "2026-12-22",
-          "times": [
-            "14:15",
-            "19:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211085",
-          "sessions": [
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "14:15",
-              "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211085",
-              "luxx": false,
-              "screen": "8",
-              "threeD": false,
-              "tags": [
-                "released",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "19:45",
-              "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211092",
-              "luxx": false,
-              "screen": "11",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "unallocated",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "the-hunger-games-sunrise-on-the-reaping",
-          "posterFile": "data/posters/the-hunger-games-sunrise-on-the-reaping.jpg",
-          "certIcon": "data/ratings/ifco-12A.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "15A",
-          "title": "You can see everything",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/116405.jpg",
-          "cert": "15A",
-          "runtime": 176,
-          "release": "November 20, 2026",
-          "releaseDate": "2026-11-20",
-          "director": "Nathan Fielder",
-          "synopsis": "Thirty-four days before she?s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-          "trailer": null,
-          "date": "2026-12-22",
-          "times": [
-            "19:30"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211082",
-          "sessions": [
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "19:30",
-              "book": "https://booking.imc.ie/booking/?cinema=santry&stage=tickets&perf=211082",
-              "luxx": false,
-              "screen": "7",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "unallocated",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "you-can-see-everything",
-          "posterFile": "data/posters/you-can-see-everything.jpg",
-          "certIcon": "data/ratings/ifco-15A.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        }
-      ]
-    },
-    {
       "label": "Wed 23 Dec",
       "url": "https://imc.ie/film-times/santry/23-12-2026#dateD",
       "date": "2026-12-23",
@@ -3252,7 +3029,7 @@
           "title": "Avengers: Doomsday",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -3283,7 +3060,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard",
                 "screen-galactic"
@@ -3298,7 +3075,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -3313,7 +3090,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -3328,7 +3105,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard",
                 "screen-galactic"
@@ -3343,7 +3120,7 @@
               "screen": "10",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -3358,7 +3135,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -3373,7 +3150,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -3388,7 +3165,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard",
                 "screen-galactic"
@@ -3406,7 +3183,7 @@
           "title": "Dune: Part Three",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
           "cert": "12A",
           "runtime": 150,
@@ -3436,7 +3213,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -3451,7 +3228,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -3466,7 +3243,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -3481,7 +3258,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -3496,7 +3273,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -3511,7 +3288,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -3526,7 +3303,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -3600,7 +3377,7 @@
           "title": "Jumanji: Open World",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "%posterHeader%",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/112571.jpg",
           "cert": "12A",
           "runtime": 130,
@@ -3626,7 +3403,6 @@
               "screen": "11",
               "threeD": false,
               "tags": [
-                "advance",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -3641,7 +3417,6 @@
               "screen": "11",
               "threeD": false,
               "tags": [
-                "advance",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -3656,7 +3431,6 @@
               "screen": "11",
               "threeD": false,
               "tags": [
-                "advance",
                 "evening",
                 "unallocated",
                 "seating-standard"
@@ -3674,7 +3448,7 @@
           "title": "THE ANGRY BIRDS MOVIE 3",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "%posterHeader%",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/112582.jpg",
           "cert": "G",
           "runtime": 98,
@@ -3699,7 +3473,6 @@
               "screen": "7",
               "threeD": false,
               "tags": [
-                "advance",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -3714,7 +3487,6 @@
               "screen": "7",
               "threeD": false,
               "tags": [
-                "advance",
                 "matinee",
                 "unallocated",
                 "seating-standard"
@@ -3873,6 +3645,12 @@
       "label": "Thu 24 Dec",
       "url": "https://imc.ie/film-times/santry/24-12-2026#dateD",
       "date": "2026-12-24",
+      "films": []
+    },
+    {
+      "label": "Fri 25 Dec",
+      "url": "https://imc.ie/film-times/santry/25-12-2026#dateD",
+      "date": "2026-12-25",
       "films": []
     }
   ],
@@ -5473,21 +5251,22 @@
   ],
   "log": [
     "page failed: home 520 https://imc.ie/santry",
-    "today: 4 films parsed",
-    "day-17-12-2026-dated: 0 films parsed",
+    "today: 6 films parsed",
     "day-18-12-2026-dated: 6 films parsed",
     "day-19-12-2026-dated: 9 films parsed",
     "day-20-12-2026-dated: 6 films parsed",
     "day-21-12-2026-dated: 7 films parsed",
-    "day-22-12-2026-dated: 7 films parsed",
+    "day failed: https://imc.ie/film-times/santry/22-12-2026#dateD 520 https://imc.ie/film-times/santry/22-12-2026#dateD",
     "day-23-12-2026-dated: 8 films parsed",
     "day-24-12-2026-dated: 0 films parsed",
+    "day-25-12-2026-dated: 0 films parsed",
     "page failed: advance 520 https://imc.ie/advance-bookings/santry/",
-    "kids: 2 films parsed",
+    "page failed: kids 520 https://imc.ie/kids-club/santry/",
     "luxx: 0 films parsed",
-    "booking pages read: 8 (Fri, Sat, Sun, Mon, Tue, Wed)",
-    "prices: 20 ticket types, 4 bundles, 9 products",
+    "booking pages read: 7 (Fri, Sat, Sun, Mon, Wed)",
+    "prices: 13 ticket types, 2 bundles, 9 products",
     "kept previous comingSoon",
+    "kept previous kidsClub",
     "kept previous banners",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
@@ -5499,11 +5278,11 @@
         "days": [
           "Fri",
           "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
-          "evening"
+          "evening",
+          "matinee"
         ]
       },
       {
@@ -5514,11 +5293,11 @@
           "Sat",
           "Sun",
           "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
-          "evening"
+          "evening",
+          "matinee"
         ]
       },
       {
@@ -5527,11 +5306,11 @@
         "days": [
           "Fri",
           "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
-          "evening"
+          "evening",
+          "matinee"
         ]
       },
       {
@@ -5542,11 +5321,11 @@
           "Sat",
           "Sun",
           "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
-          "evening"
+          "evening",
+          "matinee"
         ]
       },
       {
@@ -5557,11 +5336,11 @@
           "Sat",
           "Sun",
           "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
-          "evening"
+          "evening",
+          "matinee"
         ]
       },
       {
@@ -5572,11 +5351,11 @@
           "Sat",
           "Sun",
           "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
-          "evening"
+          "evening",
+          "matinee"
         ]
       },
       {
@@ -5606,18 +5385,7 @@
         "price": "€10.00",
         "days": [
           "Mon",
-          "Tue",
           "Wed"
-        ],
-        "seenOn": [
-          "evening"
-        ]
-      },
-      {
-        "name": "Student Meal Deal",
-        "price": "€12.00",
-        "days": [
-          "Tue"
         ],
         "seenOn": [
           "evening"
@@ -5631,66 +5399,6 @@
         ],
         "seenOn": [
           "evening"
-        ]
-      },
-      {
-        "name": "Galactic Adult",
-        "price": "€14.00",
-        "days": [
-          "Fri"
-        ],
-        "seenOn": [
-          "matinee"
-        ]
-      },
-      {
-        "name": "Galactic Teen",
-        "price": "€11.50",
-        "days": [
-          "Fri"
-        ],
-        "seenOn": [
-          "matinee"
-        ]
-      },
-      {
-        "name": "Galactic Child",
-        "price": "€11.00",
-        "days": [
-          "Fri"
-        ],
-        "seenOn": [
-          "matinee"
-        ]
-      },
-      {
-        "name": "Galactic Student",
-        "price": "€11.50",
-        "days": [
-          "Fri"
-        ],
-        "seenOn": [
-          "matinee"
-        ]
-      },
-      {
-        "name": "Galactic Family",
-        "price": "€42.50",
-        "days": [
-          "Fri"
-        ],
-        "seenOn": [
-          "matinee"
-        ]
-      },
-      {
-        "name": "Galactic OAP",
-        "price": "€11.50",
-        "days": [
-          "Fri"
-        ],
-        "seenOn": [
-          "matinee"
         ]
       },
       {
@@ -5734,11 +5442,11 @@
           "Fri",
           "Sat",
           "Sun",
-          "Mon",
-          "Tue"
+          "Mon"
         ],
         "seenOn": [
-          "evening"
+          "evening",
+          "matinee"
         ],
         "file": "data/products/t1mcb.jpg"
       },
@@ -5752,37 +5460,13 @@
           "Sat",
           "Sun",
           "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
-          "evening"
+          "evening",
+          "matinee"
         ],
         "file": "data/products/t1scb.jpg"
-      },
-      {
-        "name": "Medium Combo Bundle GalacticDetails1 Adult Ticket + a Medium Combo",
-        "price": "€20.00",
-        "image": "https://booking.imc.ie/Booking/Images/tickets/T1MCBG.jpg",
-        "days": [
-          "Fri"
-        ],
-        "seenOn": [
-          "matinee"
-        ],
-        "file": "data/products/t1mcbg.jpg"
-      },
-      {
-        "name": "Share Combo Bundle GalacticDetails2 Adult Tickets + a Share Combo",
-        "price": "€33.00",
-        "image": "https://booking.imc.ie/Booking/Images/tickets/T1SCBG.jpg",
-        "days": [
-          "Fri"
-        ],
-        "seenOn": [
-          "matinee"
-        ],
-        "file": "data/products/t1scbg.jpg"
       }
     ],
     "products": [
@@ -5795,7 +5479,6 @@
           "Sat",
           "Sun",
           "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
@@ -5814,7 +5497,6 @@
           "Sat",
           "Sun",
           "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
@@ -5833,7 +5515,6 @@
           "Sat",
           "Sun",
           "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
@@ -5852,7 +5533,6 @@
           "Sat",
           "Sun",
           "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
@@ -5871,7 +5551,6 @@
           "Sat",
           "Sun",
           "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
@@ -5890,7 +5569,6 @@
           "Sat",
           "Sun",
           "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
@@ -5909,7 +5587,6 @@
           "Sat",
           "Sun",
           "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
@@ -5928,7 +5605,6 @@
           "Sat",
           "Sun",
           "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
@@ -5947,7 +5623,6 @@
           "Sat",
           "Sun",
           "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
@@ -5958,17 +5633,16 @@
         "file": "data/products/nacholargchese.jpg"
       }
     ],
-    "checked": "2026-12-17T21:38:22.114Z",
+    "checked": "2026-12-18T13:16:32.305Z",
     "sampledDays": [
       "Fri",
       "Sat",
       "Sun",
       "Mon",
-      "Tue",
       "Wed"
     ]
   },
-  "checked": "2026-12-17T21:38:33.353Z",
+  "checked": "2026-12-18T13:16:42.137Z",
   "blocked": false,
   "ratings": {
     "bbfc": {

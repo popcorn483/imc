@@ -2,15 +2,131 @@
   "id": "mullingar",
   "cinema": "IMC Mullingar",
   "source": "https://imc.ie/mullingar",
-  "updated": "2026-12-17T21:35:49.808Z",
+  "updated": "2026-12-18T13:13:37.304Z",
   "today": [
+    {
+      "certSystem": "ifco",
+      "certFile": "12A",
+      "title": "Avengers: Doomsday",
+      "luxx": false,
+      "sensory": false,
+      "status": "New Release",
+      "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
+      "cert": "12A",
+      "runtime": 165,
+      "release": "December 16, 2026",
+      "releaseDate": "2026-12-16",
+      "director": "Joe Russo, Anthony Russo",
+      "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+      "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+      "date": "2026-12-18",
+      "times": [
+        "14:35",
+        "15:00",
+        "15:45",
+        "17:45",
+        "18:30",
+        "19:15"
+      ],
+      "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105732",
+      "sessions": [
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "14:35",
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105732",
+          "luxx": false,
+          "screen": "6",
+          "threeD": false,
+          "tags": [
+            "new",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "15:00",
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105728",
+          "luxx": false,
+          "screen": "4",
+          "threeD": false,
+          "tags": [
+            "new",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "15:45",
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104127",
+          "luxx": false,
+          "screen": "3",
+          "threeD": false,
+          "tags": [
+            "new",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "17:45",
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105733",
+          "luxx": false,
+          "screen": "6",
+          "threeD": false,
+          "tags": [
+            "new",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "18:30",
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105729",
+          "luxx": false,
+          "screen": "4",
+          "threeD": false,
+          "tags": [
+            "new",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "19:15",
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104128",
+          "luxx": false,
+          "screen": "3",
+          "threeD": false,
+          "tags": [
+            "new",
+            "evening",
+            "seating-standard"
+          ]
+        }
+      ],
+      "slug": "avengers-doomsday",
+      "posterFile": "data/posters/avengers-doomsday.jpg",
+      "certIcon": "data/ratings/ifco-12A.svg",
+      "certLogo": "data/ratings/ifco-IFCO.svg"
+    },
     {
       "certSystem": "ifco",
       "certFile": "12A",
       "title": "Avengers: Doomsday",
       "luxx": true,
       "sensory": false,
-      "status": "Coming Soon",
+      "status": "New Release",
       "poster": "https://media.imc.ie/wp-content/uploads/posters/115392.jpg",
       "cert": "12A",
       "runtime": 165,
@@ -19,22 +135,52 @@
       "director": "Joe Russo, Anthony Russo",
       "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
       "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "times": [
+        "13:00",
+        "16:30",
         "20:00"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=103958",
+      "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=103959",
       "sessions": [
         {
-          "day": "Thu 17 December",
-          "date": "2026-12-17",
-          "time": "20:00",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=103958",
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "13:00",
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=103959",
           "luxx": true,
           "screen": "1",
           "threeD": false,
           "tags": [
-            "advance",
+            "new",
+            "matinee",
+            "seating-lux"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "16:30",
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=103960",
+          "luxx": true,
+          "screen": "1",
+          "threeD": false,
+          "tags": [
+            "new",
+            "matinee",
+            "seating-lux"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "20:00",
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=103961",
+          "luxx": true,
+          "screen": "1",
+          "threeD": false,
+          "tags": [
+            "new",
             "evening",
             "seating-lux"
           ]
@@ -42,6 +188,131 @@
       ],
       "slug": "avengers-doomsday",
       "posterFile": "data/posters/avengers-doomsday.jpg",
+      "certIcon": "data/ratings/ifco-12A.svg",
+      "certLogo": "data/ratings/ifco-IFCO.svg"
+    },
+    {
+      "certSystem": "ifco",
+      "certFile": "12A",
+      "title": "Dune: Part Three",
+      "luxx": false,
+      "sensory": false,
+      "status": "%posterHeader%",
+      "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
+      "cert": "12A",
+      "runtime": 150,
+      "release": "December 18, 2026",
+      "releaseDate": "2026-12-18",
+      "director": "Denis Villeneuve",
+      "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+      "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+      "date": "2026-12-18",
+      "times": [
+        "16:00",
+        "19:15"
+      ],
+      "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105730",
+      "sessions": [
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "16:00",
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105730",
+          "luxx": false,
+          "screen": "5",
+          "threeD": false,
+          "tags": [
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "19:15",
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105731",
+          "luxx": false,
+          "screen": "5",
+          "threeD": false,
+          "tags": [
+            "evening",
+            "seating-standard"
+          ]
+        }
+      ],
+      "slug": "dune-part-three",
+      "posterFile": "data/posters/dune-part-three.jpg",
+      "certIcon": "data/ratings/ifco-12A.svg",
+      "certLogo": "data/ratings/ifco-IFCO.svg"
+    },
+    {
+      "certSystem": "ifco",
+      "certFile": "12A",
+      "title": "Dune: Part Three",
+      "luxx": true,
+      "sensory": false,
+      "status": "New Release",
+      "poster": "https://media.imc.ie/wp-content/uploads/posters/115415.jpg",
+      "cert": "12A",
+      "runtime": 150,
+      "release": "December 15, 2026",
+      "releaseDate": "2026-12-15",
+      "director": "Denis Villeneuve",
+      "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+      "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+      "date": "2026-12-18",
+      "times": [
+        "13:40",
+        "16:55",
+        "20:10"
+      ],
+      "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104456",
+      "sessions": [
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "13:40",
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104456",
+          "luxx": true,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "new",
+            "matinee",
+            "seating-lux"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "16:55",
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104458",
+          "luxx": true,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "new",
+            "matinee",
+            "seating-lux"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "20:10",
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104457",
+          "luxx": true,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "new",
+            "evening",
+            "seating-lux"
+          ]
+        }
+      ],
+      "slug": "dune-part-three",
+      "posterFile": "data/posters/dune-part-three.jpg",
       "certIcon": "data/ratings/ifco-12A.svg",
       "certLogo": "data/ratings/ifco-IFCO.svg"
     },
@@ -60,19 +331,19 @@
       "director": "John Hamburg",
       "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
       "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "times": [
-        "20:45"
+        "19:45"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105701",
+      "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105734",
       "sessions": [
         {
-          "day": "Thu 17 December",
-          "date": "2026-12-17",
-          "time": "20:45",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105701",
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "19:45",
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105734",
           "luxx": false,
-          "screen": "4",
+          "screen": "7",
           "threeD": false,
           "tags": [
             "released",
@@ -88,53 +359,62 @@
     },
     {
       "certSystem": "ifco",
-      "certFile": "12A",
-      "title": "The Hunger Games: Sunrise On The Reaping",
+      "certFile": "G",
+      "title": "The Cat In The Hat",
       "luxx": false,
       "sensory": false,
       "status": null,
-      "poster": "https://media.imc.ie/wp-content/uploads/posters/105537.jpg",
-      "cert": "12A",
-      "runtime": 158,
-      "release": "November 18, 2026",
-      "releaseDate": "2026-11-18",
-      "director": null,
-      "synopsis": "THE HUNGER GAMES: SUNRISE ON THE REAPING revisits the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-      "trailer": "https://www.youtube.com/watch?v=MPjxijuBuSo",
-      "date": "2026-12-17",
+      "poster": "https://media.imc.ie/wp-content/uploads/posters/116901.jpg",
+      "cert": "G",
+      "runtime": 125,
+      "release": "December 4, 2026",
+      "releaseDate": "2026-12-04",
+      "director": "Erica Rivinoja, Alessandro Carloni",
+      "synopsis": "Meet the Cat In The Hat you don?t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme.",
+      "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
+      "date": "2026-12-18",
       "times": [
-        "20:00"
+        "14:35",
+        "17:10"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105708",
+      "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105735",
       "sessions": [
         {
-          "day": "Thu 17 December",
-          "date": "2026-12-17",
-          "time": "20:00",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105708",
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "14:35",
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105735",
           "luxx": false,
-          "screen": "6",
+          "screen": "7",
           "threeD": false,
           "tags": [
             "released",
-            "evening",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 18 December",
+          "date": "2026-12-18",
+          "time": "17:10",
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105736",
+          "luxx": false,
+          "screen": "7",
+          "threeD": false,
+          "tags": [
+            "released",
+            "matinee",
             "seating-standard"
           ]
         }
       ],
-      "slug": "the-hunger-games-sunrise-on-the-reaping",
-      "posterFile": "data/posters/the-hunger-games-sunrise-on-the-reaping.jpg",
-      "certIcon": "data/ratings/ifco-12A.svg",
+      "slug": "the-cat-in-the-hat",
+      "posterFile": "data/posters/the-cat-in-the-hat.jpg",
+      "certIcon": "data/ratings/ifco-G.svg",
       "certLogo": "data/ratings/ifco-IFCO.svg"
     }
   ],
   "days": [
-    {
-      "label": "Thu 17 Dec",
-      "url": "https://imc.ie/film-times/mullingar/17-12-2026#dateD",
-      "date": "2026-12-17",
-      "films": []
-    },
     {
       "label": "Fri 18 Dec",
       "url": "https://imc.ie/film-times/mullingar/18-12-2026#dateD",
@@ -146,7 +426,7 @@
           "title": "Avengers: Doomsday",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -175,7 +455,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -189,7 +469,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -203,7 +483,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -217,7 +497,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -231,7 +511,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -245,7 +525,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -262,7 +542,7 @@
           "title": "Avengers: Doomsday",
           "luxx": true,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/115392.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -288,7 +568,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-lux"
               ]
@@ -302,7 +582,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-lux"
               ]
@@ -316,7 +596,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-lux"
               ]
@@ -333,7 +613,7 @@
           "title": "Dune: Part Three",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "%posterHeader%",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
           "cert": "12A",
           "runtime": 150,
@@ -358,7 +638,6 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "advance",
                 "matinee",
                 "seating-standard"
               ]
@@ -372,7 +651,6 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "advance",
                 "evening",
                 "seating-standard"
               ]
@@ -389,7 +667,7 @@
           "title": "Dune: Part Three",
           "luxx": true,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/115415.jpg",
           "cert": "12A",
           "runtime": 150,
@@ -415,7 +693,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-lux"
               ]
@@ -429,7 +707,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-lux"
               ]
@@ -443,7 +721,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-lux"
               ]
@@ -564,7 +842,7 @@
           "title": "Avengers: Doomsday",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -592,7 +870,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -606,7 +884,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -620,7 +898,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -634,7 +912,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -648,7 +926,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -665,7 +943,7 @@
           "title": "Avengers: Doomsday",
           "luxx": true,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/115392.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -691,7 +969,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-lux"
               ]
@@ -705,7 +983,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-lux"
               ]
@@ -719,7 +997,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-lux"
               ]
@@ -736,7 +1014,7 @@
           "title": "Dune: Part Three",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "%posterHeader%",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
           "cert": "12A",
           "runtime": 150,
@@ -762,7 +1040,6 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "advance",
                 "evening",
                 "seating-standard"
               ]
@@ -776,7 +1053,6 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "advance",
                 "evening",
                 "seating-standard"
               ]
@@ -790,7 +1066,6 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "advance",
                 "evening",
                 "seating-standard"
               ]
@@ -807,7 +1082,7 @@
           "title": "Dune: Part Three",
           "luxx": true,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/115415.jpg",
           "cert": "12A",
           "runtime": 150,
@@ -833,7 +1108,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-lux"
               ]
@@ -847,7 +1122,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-lux"
               ]
@@ -861,7 +1136,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-lux"
               ]
@@ -1084,6 +1359,522 @@
       ]
     },
     {
+      "label": "Sun 20 Dec",
+      "url": "https://imc.ie/film-times/mullingar/20-12-2026#dateD",
+      "date": "2026-12-20",
+      "films": [
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Avengers: Doomsday",
+          "luxx": false,
+          "sensory": false,
+          "status": "New Release",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
+          "cert": "12A",
+          "runtime": 165,
+          "release": "December 16, 2026",
+          "releaseDate": "2026-12-16",
+          "director": "Joe Russo, Anthony Russo",
+          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+          "date": "2026-12-20",
+          "times": [
+            "12:15",
+            "14:35",
+            "15:20",
+            "15:45",
+            "17:45",
+            "18:30",
+            "19:15"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105752",
+          "sessions": [
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "12:15",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105752",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "14:35",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105757",
+              "luxx": false,
+              "screen": "6",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "15:20",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105749",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "15:45",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104131",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "17:45",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105758",
+              "luxx": false,
+              "screen": "6",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "18:30",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105751",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "19:15",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104132",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "avengers-doomsday",
+          "posterFile": "data/posters/avengers-doomsday.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Avengers: Doomsday",
+          "luxx": true,
+          "sensory": false,
+          "status": "New Release",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/115392.jpg",
+          "cert": "12A",
+          "runtime": 165,
+          "release": "December 16, 2026",
+          "releaseDate": "2026-12-16",
+          "director": "Joe Russo, Anthony Russo",
+          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+          "date": "2026-12-20",
+          "times": [
+            "13:00",
+            "16:30",
+            "20:00"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=103965",
+          "sessions": [
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "13:00",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=103965",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "16:30",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=103966",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "20:00",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=103967",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-lux"
+              ]
+            }
+          ],
+          "slug": "avengers-doomsday",
+          "posterFile": "data/posters/avengers-doomsday.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Dune: Part Three",
+          "luxx": false,
+          "sensory": false,
+          "status": "%posterHeader%",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
+          "cert": "12A",
+          "runtime": 150,
+          "release": "December 18, 2026",
+          "releaseDate": "2026-12-18",
+          "director": "Denis Villeneuve",
+          "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+          "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+          "date": "2026-12-20",
+          "times": [
+            "12:40",
+            "16:00",
+            "19:15"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105753",
+          "sessions": [
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "12:40",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105753",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "16:00",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105755",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "19:15",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105754",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "dune-part-three",
+          "posterFile": "data/posters/dune-part-three.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Dune: Part Three",
+          "luxx": true,
+          "sensory": false,
+          "status": "New Release",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/115415.jpg",
+          "cert": "12A",
+          "runtime": 150,
+          "release": "December 15, 2026",
+          "releaseDate": "2026-12-15",
+          "director": "Denis Villeneuve",
+          "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+          "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+          "date": "2026-12-20",
+          "times": [
+            "13:40",
+            "16:55",
+            "20:10"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104462",
+          "sessions": [
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "13:40",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104462",
+              "luxx": true,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "16:55",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104464",
+              "luxx": true,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "20:10",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104463",
+              "luxx": true,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-lux"
+              ]
+            }
+          ],
+          "slug": "dune-part-three",
+          "posterFile": "data/posters/dune-part-three.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "EBENEZER",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/113257.jpg",
+          "cert": "12A",
+          "runtime": 120,
+          "release": "November 13, 2026",
+          "releaseDate": "2026-11-13",
+          "director": "Ti West",
+          "synopsis": "This November, Johnny Depp is Ebenezer Scrooge. The classic Christmas tale. Told like never before. From Ti West, Ebenezer also stars Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy, with Tramell Tillman and Ian McKellen.",
+          "trailer": "https://www.youtube.com/watch?v=A7lyvgnDuDE",
+          "date": "2026-12-20",
+          "times": [
+            "12:05",
+            "12:50"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105756",
+          "sessions": [
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "12:05",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105756",
+              "luxx": false,
+              "screen": "6",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "12:50",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105750",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "ebenezer",
+          "posterFile": "data/posters/ebenezer.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Focker-In-Law",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112607.jpg",
+          "cert": "12A",
+          "runtime": 106,
+          "release": "November 25, 2026",
+          "releaseDate": "2026-11-25",
+          "director": "John Hamburg",
+          "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
+          "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
+          "date": "2026-12-20",
+          "times": [
+            "19:45"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105760",
+          "sessions": [
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "19:45",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105760",
+              "luxx": false,
+              "screen": "7",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "focker-in-law",
+          "posterFile": "data/posters/focker-in-law.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "G",
+          "title": "The Cat In The Hat",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/116901.jpg",
+          "cert": "G",
+          "runtime": 125,
+          "release": "December 4, 2026",
+          "releaseDate": "2026-12-04",
+          "director": "Erica Rivinoja, Alessandro Carloni",
+          "synopsis": "Meet the Cat In The Hat you don?t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme.",
+          "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
+          "date": "2026-12-20",
+          "times": [
+            "12:10",
+            "14:35",
+            "17:10"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105759",
+          "sessions": [
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "12:10",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105759",
+              "luxx": false,
+              "screen": "7",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "14:35",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105761",
+              "luxx": false,
+              "screen": "7",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 20 December",
+              "date": "2026-12-20",
+              "time": "17:10",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105762",
+              "luxx": false,
+              "screen": "7",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "the-cat-in-the-hat",
+          "posterFile": "data/posters/the-cat-in-the-hat.jpg",
+          "certIcon": "data/ratings/ifco-G.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        }
+      ]
+    },
+    {
       "label": "Mon 21 Dec",
       "url": "https://imc.ie/film-times/mullingar/21-12-2026#dateD",
       "date": "2026-12-21",
@@ -1094,7 +1885,7 @@
           "title": "Avengers: Doomsday",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -1121,7 +1912,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1135,7 +1926,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1149,7 +1940,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1163,7 +1954,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1236,7 +2027,7 @@
           "title": "Dune: Part Three",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "%posterHeader%",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
           "cert": "12A",
           "runtime": 150,
@@ -1261,7 +2052,6 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "advance",
                 "matinee",
                 "seating-standard"
               ]
@@ -1275,7 +2065,6 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "advance",
                 "evening",
                 "seating-standard"
               ]
@@ -1292,7 +2081,7 @@
           "title": "Dune: Part Three",
           "luxx": true,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/115415.jpg",
           "cert": "12A",
           "runtime": 150,
@@ -1317,7 +2106,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-lux"
               ]
@@ -1331,7 +2120,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-lux"
               ]
@@ -1389,7 +2178,7 @@
           "title": "THE ANGRY BIRDS MOVIE 3",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "%posterHeader%",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/112582.jpg",
           "cert": "G",
           "runtime": 98,
@@ -1414,7 +2203,6 @@
               "screen": "7",
               "threeD": false,
               "tags": [
-                "advance",
                 "matinee",
                 "seating-standard"
               ]
@@ -1428,7 +2216,6 @@
               "screen": "7",
               "threeD": false,
               "tags": [
-                "advance",
                 "matinee",
                 "seating-standard"
               ]
@@ -1452,7 +2239,7 @@
           "title": "Avengers: Doomsday",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -1481,7 +2268,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1495,7 +2282,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1509,7 +2296,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1523,7 +2310,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1537,7 +2324,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1551,7 +2338,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1568,7 +2355,7 @@
           "title": "Avengers: Doomsday",
           "luxx": true,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/115392.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -1594,7 +2381,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-lux"
               ]
@@ -1608,7 +2395,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-lux"
               ]
@@ -1622,7 +2409,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-lux"
               ]
@@ -1639,7 +2426,7 @@
           "title": "Dune: Part Three",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "%posterHeader%",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
           "cert": "12A",
           "runtime": 150,
@@ -1664,7 +2451,6 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "advance",
                 "matinee",
                 "seating-standard"
               ]
@@ -1678,7 +2464,6 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "advance",
                 "evening",
                 "seating-standard"
               ]
@@ -1695,7 +2480,7 @@
           "title": "Dune: Part Three",
           "luxx": true,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/115415.jpg",
           "cert": "12A",
           "runtime": 150,
@@ -1720,7 +2505,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-lux"
               ]
@@ -1734,7 +2519,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-lux"
               ]
@@ -1792,7 +2577,7 @@
           "title": "THE ANGRY BIRDS MOVIE 3",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "%posterHeader%",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/112582.jpg",
           "cert": "G",
           "runtime": 98,
@@ -1817,7 +2602,6 @@
               "screen": "7",
               "threeD": false,
               "tags": [
-                "advance",
                 "matinee",
                 "seating-standard"
               ]
@@ -1831,7 +2615,6 @@
               "screen": "7",
               "threeD": false,
               "tags": [
-                "advance",
                 "matinee",
                 "seating-standard"
               ]
@@ -1855,7 +2638,7 @@
           "title": "Avengers: Doomsday",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -1883,7 +2666,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1897,7 +2680,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1911,7 +2694,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1925,7 +2708,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1939,7 +2722,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1956,7 +2739,7 @@
           "title": "Avengers: Doomsday",
           "luxx": true,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/115392.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -1982,7 +2765,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-lux"
               ]
@@ -1996,7 +2779,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-lux"
               ]
@@ -2010,7 +2793,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-lux"
               ]
@@ -2027,7 +2810,7 @@
           "title": "Dune: Part Three",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "%posterHeader%",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
           "cert": "12A",
           "runtime": 150,
@@ -2053,7 +2836,6 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "advance",
                 "matinee",
                 "seating-standard"
               ]
@@ -2067,7 +2849,6 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "advance",
                 "matinee",
                 "seating-standard"
               ]
@@ -2081,7 +2862,6 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "advance",
                 "evening",
                 "seating-standard"
               ]
@@ -2098,7 +2878,7 @@
           "title": "Dune: Part Three",
           "luxx": true,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/115415.jpg",
           "cert": "12A",
           "runtime": 150,
@@ -2124,7 +2904,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-lux"
               ]
@@ -2138,7 +2918,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "matinee",
                 "seating-lux"
               ]
@@ -2152,7 +2932,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
-                "advance",
+                "new",
                 "evening",
                 "seating-lux"
               ]
@@ -2251,7 +3031,7 @@
           "title": "Jumanji: Open World",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "%posterHeader%",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/112571.jpg",
           "cert": "12A",
           "runtime": 130,
@@ -2278,7 +3058,6 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "advance",
                 "matinee",
                 "seating-standard"
               ]
@@ -2292,7 +3071,6 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "advance",
                 "matinee",
                 "seating-standard"
               ]
@@ -2306,7 +3084,6 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "advance",
                 "matinee",
                 "seating-standard"
               ]
@@ -2320,7 +3097,6 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "advance",
                 "evening",
                 "seating-standard"
               ]
@@ -2337,7 +3113,7 @@
           "title": "THE ANGRY BIRDS MOVIE 3",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "%posterHeader%",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/112582.jpg",
           "cert": "G",
           "runtime": 98,
@@ -2363,7 +3139,6 @@
               "screen": "7",
               "threeD": false,
               "tags": [
-                "advance",
                 "matinee",
                 "seating-standard"
               ]
@@ -2377,7 +3152,6 @@
               "screen": "7",
               "threeD": false,
               "tags": [
-                "advance",
                 "matinee",
                 "seating-standard"
               ]
@@ -2391,7 +3165,6 @@
               "screen": "7",
               "threeD": false,
               "tags": [
-                "advance",
                 "matinee",
                 "seating-standard"
               ]
@@ -2409,2185 +3182,15 @@
       "url": "https://imc.ie/film-times/mullingar/24-12-2026#dateD",
       "date": "2026-12-24",
       "films": []
+    },
+    {
+      "label": "Fri 25 Dec",
+      "url": "https://imc.ie/film-times/mullingar/25-12-2026#dateD",
+      "date": "2026-12-25",
+      "films": []
     }
   ],
   "comingSoon": [
-    {
-      "certSystem": "ifco",
-      "certFile": "12A",
-      "title": "Avengers: Doomsday",
-      "luxx": false,
-      "sensory": false,
-      "status": "Coming Soon",
-      "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
-      "cert": "12A",
-      "runtime": 165,
-      "release": "December 16, 2026",
-      "releaseDate": "2026-12-16",
-      "director": "Joe Russo, Anthony Russo",
-      "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
-      "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
-      "date": "2026-12-18",
-      "times": [
-        "14:35",
-        "15:00",
-        "15:45",
-        "17:45",
-        "18:30",
-        "19:15"
-      ],
-      "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105732",
-      "sessions": [
-        {
-          "day": "Fri 18 December",
-          "date": "2026-12-18",
-          "time": "14:35",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105732",
-          "luxx": false,
-          "screen": "6",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Fri 18 December",
-          "date": "2026-12-18",
-          "time": "15:00",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105728",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Fri 18 December",
-          "date": "2026-12-18",
-          "time": "15:45",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104127",
-          "luxx": false,
-          "screen": "3",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Fri 18 December",
-          "date": "2026-12-18",
-          "time": "17:45",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105733",
-          "luxx": false,
-          "screen": "6",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Fri 18 December",
-          "date": "2026-12-18",
-          "time": "18:30",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105729",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Fri 18 December",
-          "date": "2026-12-18",
-          "time": "19:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104128",
-          "luxx": false,
-          "screen": "3",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sat 19 December",
-          "date": "2026-12-19",
-          "time": "12:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105737",
-          "luxx": false,
-          "screen": "3",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sat 19 December",
-          "date": "2026-12-19",
-          "time": "14:35",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105744",
-          "luxx": false,
-          "screen": "6",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sat 19 December",
-          "date": "2026-12-19",
-          "time": "15:45",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104129",
-          "luxx": false,
-          "screen": "3",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sat 19 December",
-          "date": "2026-12-19",
-          "time": "17:45",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105745",
-          "luxx": false,
-          "screen": "6",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sat 19 December",
-          "date": "2026-12-19",
-          "time": "19:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104130",
-          "luxx": false,
-          "screen": "3",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sun 20 December",
-          "date": "2026-12-20",
-          "time": "12:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105752",
-          "luxx": false,
-          "screen": "3",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sun 20 December",
-          "date": "2026-12-20",
-          "time": "14:35",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105757",
-          "luxx": false,
-          "screen": "6",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sun 20 December",
-          "date": "2026-12-20",
-          "time": "15:20",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105749",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sun 20 December",
-          "date": "2026-12-20",
-          "time": "15:45",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104131",
-          "luxx": false,
-          "screen": "3",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sun 20 December",
-          "date": "2026-12-20",
-          "time": "17:45",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105758",
-          "luxx": false,
-          "screen": "6",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sun 20 December",
-          "date": "2026-12-20",
-          "time": "18:30",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105751",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sun 20 December",
-          "date": "2026-12-20",
-          "time": "19:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104132",
-          "luxx": false,
-          "screen": "3",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Mon 21 December",
-          "date": "2026-12-21",
-          "time": "15:45",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104133",
-          "luxx": false,
-          "screen": "3",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Mon 21 December",
-          "date": "2026-12-21",
-          "time": "17:45",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105770",
-          "luxx": false,
-          "screen": "6",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Mon 21 December",
-          "date": "2026-12-21",
-          "time": "18:30",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105765",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Mon 21 December",
-          "date": "2026-12-21",
-          "time": "19:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104134",
-          "luxx": false,
-          "screen": "3",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Tue 22 December",
-          "date": "2026-12-22",
-          "time": "14:35",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105776",
-          "luxx": false,
-          "screen": "6",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Tue 22 December",
-          "date": "2026-12-22",
-          "time": "15:00",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105773",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Tue 22 December",
-          "date": "2026-12-22",
-          "time": "15:45",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104135",
-          "luxx": false,
-          "screen": "3",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Tue 22 December",
-          "date": "2026-12-22",
-          "time": "17:45",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105777",
-          "luxx": false,
-          "screen": "6",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Tue 22 December",
-          "date": "2026-12-22",
-          "time": "18:30",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105772",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Tue 22 December",
-          "date": "2026-12-22",
-          "time": "19:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104136",
-          "luxx": false,
-          "screen": "3",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Wed 23 December",
-          "date": "2026-12-23",
-          "time": "12:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105781",
-          "luxx": false,
-          "screen": "3",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Wed 23 December",
-          "date": "2026-12-23",
-          "time": "14:35",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105790",
-          "luxx": false,
-          "screen": "6",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Wed 23 December",
-          "date": "2026-12-23",
-          "time": "15:45",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104137",
-          "luxx": false,
-          "screen": "3",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Wed 23 December",
-          "date": "2026-12-23",
-          "time": "17:45",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105791",
-          "luxx": false,
-          "screen": "6",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Wed 23 December",
-          "date": "2026-12-23",
-          "time": "19:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104138",
-          "luxx": false,
-          "screen": "3",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sun 27 December",
-          "date": "2026-12-27",
-          "time": "15:45",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105804",
-          "luxx": false,
-          "screen": "3",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sun 27 December",
-          "date": "2026-12-27",
-          "time": "19:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105806",
-          "luxx": false,
-          "screen": "3",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Mon 28 December",
-          "date": "2026-12-28",
-          "time": "12:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105819",
-          "luxx": false,
-          "screen": "3",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Mon 28 December",
-          "date": "2026-12-28",
-          "time": "15:45",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105827",
-          "luxx": false,
-          "screen": "3",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Mon 28 December",
-          "date": "2026-12-28",
-          "time": "19:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105828",
-          "luxx": false,
-          "screen": "3",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Tue 29 December",
-          "date": "2026-12-29",
-          "time": "12:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105840",
-          "luxx": false,
-          "screen": "3",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Tue 29 December",
-          "date": "2026-12-29",
-          "time": "15:45",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105839",
-          "luxx": false,
-          "screen": "3",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Tue 29 December",
-          "date": "2026-12-29",
-          "time": "19:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105841",
-          "luxx": false,
-          "screen": "3",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Wed 30 December",
-          "date": "2026-12-30",
-          "time": "12:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105853",
-          "luxx": false,
-          "screen": "3",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Wed 30 December",
-          "date": "2026-12-30",
-          "time": "15:45",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105852",
-          "luxx": false,
-          "screen": "3",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Wed 30 December",
-          "date": "2026-12-30",
-          "time": "19:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105854",
-          "luxx": false,
-          "screen": "3",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Thu 31 December",
-          "date": "2026-12-31",
-          "time": "12:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105864",
-          "luxx": false,
-          "screen": "3",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Thu 31 December",
-          "date": "2026-12-31",
-          "time": "15:45",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105863",
-          "luxx": false,
-          "screen": "3",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        }
-      ],
-      "slug": "avengers-doomsday",
-      "posterFile": "data/posters/avengers-doomsday.jpg",
-      "certIcon": "data/ratings/ifco-12A.svg",
-      "certLogo": "data/ratings/ifco-IFCO.svg"
-    },
-    {
-      "certSystem": "ifco",
-      "certFile": "12A",
-      "title": "Avengers: Doomsday",
-      "luxx": true,
-      "sensory": false,
-      "status": "Coming Soon",
-      "poster": "https://media.imc.ie/wp-content/uploads/posters/115392.jpg",
-      "cert": "12A",
-      "runtime": 165,
-      "release": "December 16, 2026",
-      "releaseDate": "2026-12-16",
-      "director": "Joe Russo, Anthony Russo",
-      "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
-      "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
-      "date": "2026-12-17",
-      "times": [
-        "20:00"
-      ],
-      "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=103958",
-      "sessions": [
-        {
-          "day": "Thu 17 December",
-          "date": "2026-12-17",
-          "time": "20:00",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=103958",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Fri 18 December",
-          "date": "2026-12-18",
-          "time": "13:00",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=103959",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Fri 18 December",
-          "date": "2026-12-18",
-          "time": "16:30",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=103960",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Fri 18 December",
-          "date": "2026-12-18",
-          "time": "20:00",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=103961",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Sat 19 December",
-          "date": "2026-12-19",
-          "time": "13:00",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=103962",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Sat 19 December",
-          "date": "2026-12-19",
-          "time": "16:30",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=103963",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Sat 19 December",
-          "date": "2026-12-19",
-          "time": "20:00",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=103964",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Sun 20 December",
-          "date": "2026-12-20",
-          "time": "13:00",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=103965",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Sun 20 December",
-          "date": "2026-12-20",
-          "time": "16:30",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=103966",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Sun 20 December",
-          "date": "2026-12-20",
-          "time": "20:00",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=103967",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Mon 21 December",
-          "date": "2026-12-21",
-          "time": "16:30",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=103969",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Mon 21 December",
-          "date": "2026-12-21",
-          "time": "20:00",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=103970",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Tue 22 December",
-          "date": "2026-12-22",
-          "time": "13:00",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=103971",
-          "luxx": true,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Tue 22 December",
-          "date": "2026-12-22",
-          "time": "16:30",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=103972",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Tue 22 December",
-          "date": "2026-12-22",
-          "time": "20:00",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=103973",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Wed 23 December",
-          "date": "2026-12-23",
-          "time": "13:00",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=103974",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Wed 23 December",
-          "date": "2026-12-23",
-          "time": "16:30",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=103975",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Wed 23 December",
-          "date": "2026-12-23",
-          "time": "20:00",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=103976",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Sun 27 December",
-          "date": "2026-12-27",
-          "time": "13:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105799",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Sun 27 December",
-          "date": "2026-12-27",
-          "time": "16:30",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105798",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Sun 27 December",
-          "date": "2026-12-27",
-          "time": "20:00",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105800",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Mon 28 December",
-          "date": "2026-12-28",
-          "time": "13:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105822",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Mon 28 December",
-          "date": "2026-12-28",
-          "time": "16:30",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105821",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Mon 28 December",
-          "date": "2026-12-28",
-          "time": "20:00",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105823",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Tue 29 December",
-          "date": "2026-12-29",
-          "time": "13:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105834",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Tue 29 December",
-          "date": "2026-12-29",
-          "time": "16:30",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105833",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Tue 29 December",
-          "date": "2026-12-29",
-          "time": "20:00",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105835",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Wed 30 December",
-          "date": "2026-12-30",
-          "time": "13:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105846",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Wed 30 December",
-          "date": "2026-12-30",
-          "time": "16:30",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105848",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Wed 30 December",
-          "date": "2026-12-30",
-          "time": "20:00",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105847",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Thu 31 December",
-          "date": "2026-12-31",
-          "time": "13:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105860",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Thu 31 December",
-          "date": "2026-12-31",
-          "time": "16:30",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105859",
-          "luxx": true,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-lux"
-          ]
-        }
-      ],
-      "slug": "avengers-doomsday",
-      "posterFile": "data/posters/avengers-doomsday.jpg",
-      "certIcon": "data/ratings/ifco-12A.svg",
-      "certLogo": "data/ratings/ifco-IFCO.svg"
-    },
-    {
-      "certSystem": "ifco",
-      "certFile": "12A",
-      "title": "Dune: Part Three",
-      "luxx": false,
-      "sensory": false,
-      "status": "Coming Soon",
-      "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
-      "cert": "12A",
-      "runtime": 150,
-      "release": "December 18, 2026",
-      "releaseDate": "2026-12-18",
-      "director": "Denis Villeneuve",
-      "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
-      "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
-      "date": "2026-12-18",
-      "times": [
-        "16:00",
-        "19:15"
-      ],
-      "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105730",
-      "sessions": [
-        {
-          "day": "Fri 18 December",
-          "date": "2026-12-18",
-          "time": "16:00",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105730",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Fri 18 December",
-          "date": "2026-12-18",
-          "time": "19:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105731",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sat 19 December",
-          "date": "2026-12-19",
-          "time": "12:40",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105740",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sat 19 December",
-          "date": "2026-12-19",
-          "time": "16:00",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105743",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sat 19 December",
-          "date": "2026-12-19",
-          "time": "19:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105742",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sun 20 December",
-          "date": "2026-12-20",
-          "time": "12:40",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105753",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sun 20 December",
-          "date": "2026-12-20",
-          "time": "16:00",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105755",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sun 20 December",
-          "date": "2026-12-20",
-          "time": "19:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105754",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Mon 21 December",
-          "date": "2026-12-21",
-          "time": "16:00",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105768",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Mon 21 December",
-          "date": "2026-12-21",
-          "time": "19:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105767",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Tue 22 December",
-          "date": "2026-12-22",
-          "time": "16:00",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105774",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Tue 22 December",
-          "date": "2026-12-22",
-          "time": "19:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105775",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Wed 23 December",
-          "date": "2026-12-23",
-          "time": "12:40",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105795",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Wed 23 December",
-          "date": "2026-12-23",
-          "time": "16:00",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105788",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Wed 23 December",
-          "date": "2026-12-23",
-          "time": "19:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105789",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        }
-      ],
-      "slug": "dune-part-three",
-      "posterFile": "data/posters/dune-part-three.jpg",
-      "certIcon": "data/ratings/ifco-12A.svg",
-      "certLogo": "data/ratings/ifco-IFCO.svg"
-    },
-    {
-      "certSystem": "ifco",
-      "certFile": "12A",
-      "title": "Dune: Part Three",
-      "luxx": true,
-      "sensory": false,
-      "status": "Coming Soon",
-      "poster": "https://media.imc.ie/wp-content/uploads/posters/115415.jpg",
-      "cert": "12A",
-      "runtime": 150,
-      "release": "December 15, 2026",
-      "releaseDate": "2026-12-15",
-      "director": "Denis Villeneuve",
-      "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
-      "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
-      "date": "2026-12-18",
-      "times": [
-        "13:40",
-        "16:55",
-        "20:10"
-      ],
-      "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104456",
-      "sessions": [
-        {
-          "day": "Fri 18 December",
-          "date": "2026-12-18",
-          "time": "13:40",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104456",
-          "luxx": true,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Fri 18 December",
-          "date": "2026-12-18",
-          "time": "16:55",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104458",
-          "luxx": true,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Fri 18 December",
-          "date": "2026-12-18",
-          "time": "20:10",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104457",
-          "luxx": true,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Sat 19 December",
-          "date": "2026-12-19",
-          "time": "13:40",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104459",
-          "luxx": true,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Sat 19 December",
-          "date": "2026-12-19",
-          "time": "16:55",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104461",
-          "luxx": true,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Sat 19 December",
-          "date": "2026-12-19",
-          "time": "20:10",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104460",
-          "luxx": true,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Sun 20 December",
-          "date": "2026-12-20",
-          "time": "13:40",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104462",
-          "luxx": true,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Sun 20 December",
-          "date": "2026-12-20",
-          "time": "16:55",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104464",
-          "luxx": true,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Sun 20 December",
-          "date": "2026-12-20",
-          "time": "20:10",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104463",
-          "luxx": true,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Mon 21 December",
-          "date": "2026-12-21",
-          "time": "16:55",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104467",
-          "luxx": true,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Mon 21 December",
-          "date": "2026-12-21",
-          "time": "20:10",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104466",
-          "luxx": true,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Tue 22 December",
-          "date": "2026-12-22",
-          "time": "16:55",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104470",
-          "luxx": true,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Tue 22 December",
-          "date": "2026-12-22",
-          "time": "20:10",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104469",
-          "luxx": true,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Wed 23 December",
-          "date": "2026-12-23",
-          "time": "13:40",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104471",
-          "luxx": true,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Wed 23 December",
-          "date": "2026-12-23",
-          "time": "16:55",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104473",
-          "luxx": true,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Wed 23 December",
-          "date": "2026-12-23",
-          "time": "20:10",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=104472",
-          "luxx": true,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Sun 27 December",
-          "date": "2026-12-27",
-          "time": "13:40",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105802",
-          "luxx": true,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Sun 27 December",
-          "date": "2026-12-27",
-          "time": "16:55",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105801",
-          "luxx": true,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Sun 27 December",
-          "date": "2026-12-27",
-          "time": "20:10",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105803",
-          "luxx": true,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Mon 28 December",
-          "date": "2026-12-28",
-          "time": "13:40",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105825",
-          "luxx": true,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Mon 28 December",
-          "date": "2026-12-28",
-          "time": "16:55",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105824",
-          "luxx": true,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Mon 28 December",
-          "date": "2026-12-28",
-          "time": "20:10",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105826",
-          "luxx": true,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Tue 29 December",
-          "date": "2026-12-29",
-          "time": "13:40",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105836",
-          "luxx": true,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Tue 29 December",
-          "date": "2026-12-29",
-          "time": "16:55",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105838",
-          "luxx": true,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Tue 29 December",
-          "date": "2026-12-29",
-          "time": "20:10",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105837",
-          "luxx": true,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Wed 30 December",
-          "date": "2026-12-30",
-          "time": "13:40",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105849",
-          "luxx": true,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Wed 30 December",
-          "date": "2026-12-30",
-          "time": "16:55",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105851",
-          "luxx": true,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Wed 30 December",
-          "date": "2026-12-30",
-          "time": "20:10",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105850",
-          "luxx": true,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Thu 31 December",
-          "date": "2026-12-31",
-          "time": "13:40",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105861",
-          "luxx": true,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-lux"
-          ]
-        },
-        {
-          "day": "Thu 31 December",
-          "date": "2026-12-31",
-          "time": "16:55",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105862",
-          "luxx": true,
-          "screen": "2",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-lux"
-          ]
-        }
-      ],
-      "slug": "dune-part-three",
-      "posterFile": "data/posters/dune-part-three.jpg",
-      "certIcon": "data/ratings/ifco-12A.svg",
-      "certLogo": "data/ratings/ifco-IFCO.svg"
-    },
-    {
-      "certSystem": "ifco",
-      "certFile": "12A",
-      "title": "Jumanji: Open World",
-      "luxx": false,
-      "sensory": false,
-      "status": "Coming Soon",
-      "poster": "https://media.imc.ie/wp-content/uploads/posters/112571.jpg",
-      "cert": "12A",
-      "runtime": 130,
-      "release": "December 23, 2026",
-      "releaseDate": "2026-12-23",
-      "director": "Jake Kasdan",
-      "synopsis": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
-      "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
-      "date": "2026-12-23",
-      "times": [
-        "12:15",
-        "14:55",
-        "17:35",
-        "20:15"
-      ],
-      "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105783",
-      "sessions": [
-        {
-          "day": "Wed 23 December",
-          "date": "2026-12-23",
-          "time": "12:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105783",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Wed 23 December",
-          "date": "2026-12-23",
-          "time": "14:55",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105784",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Wed 23 December",
-          "date": "2026-12-23",
-          "time": "17:35",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105785",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Wed 23 December",
-          "date": "2026-12-23",
-          "time": "20:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105786",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sun 27 December",
-          "date": "2026-12-27",
-          "time": "14:55",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105809",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sun 27 December",
-          "date": "2026-12-27",
-          "time": "17:35",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105808",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sun 27 December",
-          "date": "2026-12-27",
-          "time": "20:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105810",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Mon 28 December",
-          "date": "2026-12-28",
-          "time": "12:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105820",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Mon 28 December",
-          "date": "2026-12-28",
-          "time": "14:55",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105830",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Mon 28 December",
-          "date": "2026-12-28",
-          "time": "17:35",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105829",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Mon 28 December",
-          "date": "2026-12-28",
-          "time": "20:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105831",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Tue 29 December",
-          "date": "2026-12-29",
-          "time": "12:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105842",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Tue 29 December",
-          "date": "2026-12-29",
-          "time": "14:55",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105844",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Tue 29 December",
-          "date": "2026-12-29",
-          "time": "17:35",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105843",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Tue 29 December",
-          "date": "2026-12-29",
-          "time": "20:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105845",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Wed 30 December",
-          "date": "2026-12-30",
-          "time": "12:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105855",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Wed 30 December",
-          "date": "2026-12-30",
-          "time": "14:55",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105857",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Wed 30 December",
-          "date": "2026-12-30",
-          "time": "17:35",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105856",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Wed 30 December",
-          "date": "2026-12-30",
-          "time": "20:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105858",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Thu 31 December",
-          "date": "2026-12-31",
-          "time": "12:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105865",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Thu 31 December",
-          "date": "2026-12-31",
-          "time": "14:55",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105867",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Thu 31 December",
-          "date": "2026-12-31",
-          "time": "17:35",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105866",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        }
-      ],
-      "slug": "jumanji-open-world",
-      "posterFile": "data/posters/jumanji-open-world.jpg",
-      "certIcon": "data/ratings/ifco-12A.svg",
-      "certLogo": "data/ratings/ifco-IFCO.svg"
-    },
     {
       "certSystem": "ifco",
       "certFile": "TBC",
@@ -4670,132 +3273,6 @@
       "slug": "king-hindi",
       "posterFile": "data/posters/king-hindi.jpg",
       "certIcon": "data/ratings/ifco-TBC.svg",
-      "certLogo": "data/ratings/ifco-IFCO.svg"
-    },
-    {
-      "certSystem": "ifco",
-      "certFile": "G",
-      "title": "THE ANGRY BIRDS MOVIE 3",
-      "luxx": false,
-      "sensory": false,
-      "status": "Coming Soon",
-      "poster": "https://media.imc.ie/wp-content/uploads/posters/112582.jpg",
-      "cert": "G",
-      "runtime": 98,
-      "release": "December 21, 2026",
-      "releaseDate": "2026-12-21",
-      "director": "John Rice",
-      "synopsis": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series.",
-      "trailer": "https://www.youtube.com/watch?v=a9DB_aUMzME",
-      "date": "2026-12-21",
-      "times": [
-        "14:55",
-        "17:15"
-      ],
-      "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105763",
-      "sessions": [
-        {
-          "day": "Mon 21 December",
-          "date": "2026-12-21",
-          "time": "14:55",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105763",
-          "luxx": false,
-          "screen": "7",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Mon 21 December",
-          "date": "2026-12-21",
-          "time": "17:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105764",
-          "luxx": false,
-          "screen": "7",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Tue 22 December",
-          "date": "2026-12-22",
-          "time": "14:55",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105778",
-          "luxx": false,
-          "screen": "7",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Tue 22 December",
-          "date": "2026-12-22",
-          "time": "17:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105779",
-          "luxx": false,
-          "screen": "7",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Wed 23 December",
-          "date": "2026-12-23",
-          "time": "12:35",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105787",
-          "luxx": false,
-          "screen": "7",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Wed 23 December",
-          "date": "2026-12-23",
-          "time": "14:55",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105792",
-          "luxx": false,
-          "screen": "7",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Wed 23 December",
-          "date": "2026-12-23",
-          "time": "17:15",
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105793",
-          "luxx": false,
-          "screen": "7",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        }
-      ],
-      "slug": "the-angry-birds-movie-3",
-      "posterFile": "data/posters/the-angry-birds-movie-3.jpg",
-      "certIcon": "data/ratings/ifco-G.svg",
       "certLogo": "data/ratings/ifco-IFCO.svg"
     }
   ],
@@ -5657,19 +4134,19 @@
   ],
   "log": [
     "page failed: home 520 https://imc.ie/mullingar",
-    "today: 3 films parsed",
-    "day-17-12-2026-dated: 0 films parsed",
+    "today: 6 films parsed",
     "day-18-12-2026-dated: 6 films parsed",
     "day-19-12-2026-dated: 8 films parsed",
-    "day failed: https://imc.ie/film-times/mullingar/20-12-2026#dateD 520 https://imc.ie/film-times/mullingar/20-12-2026#dateD",
+    "day-20-12-2026-dated: 7 films parsed",
     "day-21-12-2026-dated: 6 films parsed",
     "day-22-12-2026-dated: 6 films parsed",
     "day-23-12-2026-dated: 8 films parsed",
     "day-24-12-2026-dated: 0 films parsed",
-    "advance: 7 films parsed",
+    "day-25-12-2026-dated: 0 films parsed",
+    "advance: 1 films parsed",
     "kids: 0 films parsed",
     "luxx: 5 films parsed",
-    "booking pages read: 8 (Fri, Sat, Mon, Tue, Wed)",
+    "booking pages read: 8 (Fri, Sat, Sun, Mon, Tue, Wed)",
     "prices: 14 ticket types, 4 bundles, 9 products",
     "kept previous kidsClub",
     "kept previous banners",
@@ -5697,6 +4174,7 @@
         "days": [
           "Fri",
           "Sat",
+          "Sun",
           "Mon",
           "Tue",
           "Wed"
@@ -5726,6 +4204,7 @@
         "days": [
           "Fri",
           "Sat",
+          "Sun",
           "Mon",
           "Tue",
           "Wed"
@@ -5741,6 +4220,7 @@
         "days": [
           "Fri",
           "Sat",
+          "Sun",
           "Mon",
           "Tue",
           "Wed"
@@ -5756,6 +4236,7 @@
         "days": [
           "Fri",
           "Sat",
+          "Sun",
           "Mon",
           "Tue",
           "Wed"
@@ -5769,7 +4250,8 @@
         "name": "Adult Peak",
         "price": "€12.50",
         "days": [
-          "Sat"
+          "Sat",
+          "Sun"
         ],
         "seenOn": [
           "evening"
@@ -5779,43 +4261,11 @@
         "name": "Child Peak",
         "price": "€10.50",
         "days": [
-          "Sat"
+          "Sat",
+          "Sun"
         ],
         "seenOn": [
           "evening"
-        ]
-      },
-      {
-        "name": "LUXX Recliner",
-        "price": "€15.50",
-        "days": [
-          "Sun",
-          "Fri"
-        ],
-        "seenOn": [
-          "luxx"
-        ]
-      },
-      {
-        "name": "LUXX Child/Student/OAP",
-        "price": "€12.50",
-        "days": [
-          "Sun",
-          "Fri"
-        ],
-        "seenOn": [
-          "luxx"
-        ]
-      },
-      {
-        "name": "Family Luxx",
-        "price": "€52.00",
-        "days": [
-          "Sun",
-          "Fri"
-        ],
-        "seenOn": [
-          "luxx"
         ]
       },
       {
@@ -5849,6 +4299,36 @@
         "seenOn": [
           "evening"
         ]
+      },
+      {
+        "name": "LUXX Recliner",
+        "price": "€15.50",
+        "days": [
+          "Fri"
+        ],
+        "seenOn": [
+          "luxx"
+        ]
+      },
+      {
+        "name": "LUXX Child/Student/OAP",
+        "price": "€12.50",
+        "days": [
+          "Fri"
+        ],
+        "seenOn": [
+          "luxx"
+        ]
+      },
+      {
+        "name": "Family Luxx",
+        "price": "€52.00",
+        "days": [
+          "Fri"
+        ],
+        "seenOn": [
+          "luxx"
+        ]
       }
     ],
     "bundles": [
@@ -5860,6 +4340,7 @@
         "days": [
           "Fri",
           "Sat",
+          "Sun",
           "Mon",
           "Tue"
         ],
@@ -5877,6 +4358,7 @@
         "days": [
           "Fri",
           "Sat",
+          "Sun",
           "Mon",
           "Tue",
           "Wed"
@@ -5893,7 +4375,6 @@
         "details": "1 Adult Ticket + a Medium Combo",
         "image": "https://booking.imc.ie/Booking/Images/tickets/T1MCBLUXX.jpg",
         "days": [
-          "Sun",
           "Fri"
         ],
         "seenOn": [
@@ -5907,7 +4388,6 @@
         "details": "2 Adult Tickets + a Share Combo",
         "image": "https://booking.imc.ie/Booking/Images/tickets/T1SCBLUXX.jpg",
         "days": [
-          "Sun",
           "Fri"
         ],
         "seenOn": [
@@ -5931,8 +4411,8 @@
         ],
         "seenOn": [
           "evening",
-          "luxx",
-          "matinee"
+          "matinee",
+          "luxx"
         ],
         "file": "data/products/flexi.jpg"
       },
@@ -5950,8 +4430,8 @@
         ],
         "seenOn": [
           "evening",
-          "luxx",
-          "matinee"
+          "matinee",
+          "luxx"
         ],
         "file": "data/products/maltesers.jpg"
       },
@@ -5969,8 +4449,8 @@
         ],
         "seenOn": [
           "evening",
-          "luxx",
-          "matinee"
+          "matinee",
+          "luxx"
         ],
         "file": "data/products/minstrels.jpg"
       },
@@ -5988,8 +4468,8 @@
         ],
         "seenOn": [
           "evening",
-          "luxx",
-          "matinee"
+          "matinee",
+          "luxx"
         ],
         "file": "data/products/ttc.jpg"
       },
@@ -6007,8 +4487,8 @@
         ],
         "seenOn": [
           "evening",
-          "luxx",
-          "matinee"
+          "matinee",
+          "luxx"
         ],
         "file": "data/products/combotest.jpg"
       },
@@ -6026,8 +4506,8 @@
         ],
         "seenOn": [
           "evening",
-          "luxx",
-          "matinee"
+          "matinee",
+          "luxx"
         ],
         "file": "data/products/lccc.jpg"
       },
@@ -6045,8 +4525,8 @@
         ],
         "seenOn": [
           "evening",
-          "luxx",
-          "matinee"
+          "matinee",
+          "luxx"
         ],
         "file": "data/products/onkt.jpg"
       },
@@ -6064,8 +4544,8 @@
         ],
         "seenOn": [
           "evening",
-          "luxx",
-          "matinee"
+          "matinee",
+          "luxx"
         ],
         "file": "data/products/scon.jpg"
       },
@@ -6083,22 +4563,23 @@
         ],
         "seenOn": [
           "evening",
-          "luxx",
-          "matinee"
+          "matinee",
+          "luxx"
         ],
         "file": "data/products/nacholargchese.jpg"
       }
     ],
-    "checked": "2026-12-17T21:37:01.263Z",
+    "checked": "2026-12-18T13:14:24.091Z",
     "sampledDays": [
       "Fri",
       "Sat",
+      "Sun",
       "Mon",
       "Tue",
       "Wed"
     ]
   },
-  "checked": "2026-12-17T21:37:12.299Z",
+  "checked": "2026-12-18T13:14:35.174Z",
   "blocked": false,
   "ratings": {
     "bbfc": {
