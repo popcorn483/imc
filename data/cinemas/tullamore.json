@@ -2,8 +2,165 @@
   "id": "tullamore",
   "cinema": "IMC Tullamore",
   "source": "https://imc.ie/tullamore",
-  "updated": "2026-12-18T21:34:42.042Z",
+  "updated": "2026-12-19T17:31:41.859Z",
   "today": [
+    {
+      "certSystem": "ifco",
+      "certFile": "12A",
+      "title": "Avengers: Doomsday",
+      "luxx": false,
+      "sensory": false,
+      "status": "New Release",
+      "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
+      "cert": "12A",
+      "runtime": 165,
+      "release": "December 16, 2026",
+      "releaseDate": "2026-12-16",
+      "director": "Joe Russo, Anthony Russo",
+      "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+      "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+      "date": "2026-12-19",
+      "times": [
+        "17:45",
+        "18:35",
+        "19:15",
+        "20:10"
+      ],
+      "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91858",
+      "sessions": [
+        {
+          "day": "Sat 19 December",
+          "date": "2026-12-19",
+          "time": "17:45",
+          "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91858",
+          "luxx": false,
+          "screen": "6",
+          "threeD": false,
+          "tags": [
+            "new",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Sat 19 December",
+          "date": "2026-12-19",
+          "time": "18:35",
+          "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91853",
+          "luxx": false,
+          "screen": "5",
+          "threeD": false,
+          "tags": [
+            "new",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Sat 19 December",
+          "date": "2026-12-19",
+          "time": "19:15",
+          "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91817",
+          "luxx": false,
+          "screen": "3",
+          "threeD": false,
+          "tags": [
+            "new",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Sat 19 December",
+          "date": "2026-12-19",
+          "time": "20:10",
+          "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=90478",
+          "luxx": false,
+          "screen": "1",
+          "threeD": false,
+          "tags": [
+            "new",
+            "evening",
+            "seating-standard"
+          ]
+        }
+      ],
+      "slug": "avengers-doomsday",
+      "posterFile": "data/posters/avengers-doomsday.jpg",
+      "certIcon": "data/ratings/ifco-12A.svg",
+      "certLogo": "data/ratings/ifco-IFCO.svg"
+    },
+    {
+      "certSystem": "ifco",
+      "certFile": "12A",
+      "title": "Dune: Part Three",
+      "luxx": false,
+      "sensory": false,
+      "status": "New Release",
+      "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
+      "cert": "12A",
+      "runtime": 150,
+      "release": "December 15, 2026",
+      "releaseDate": "2026-12-15",
+      "director": "Denis Villeneuve",
+      "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+      "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+      "date": "2026-12-19",
+      "times": [
+        "16:45",
+        "19:10",
+        "20:15"
+      ],
+      "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=90826",
+      "sessions": [
+        {
+          "day": "Sat 19 December",
+          "date": "2026-12-19",
+          "time": "16:45",
+          "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=90826",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "new",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Sat 19 December",
+          "date": "2026-12-19",
+          "time": "19:10",
+          "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91850",
+          "luxx": false,
+          "screen": "4",
+          "threeD": false,
+          "tags": [
+            "new",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Sat 19 December",
+          "date": "2026-12-19",
+          "time": "20:15",
+          "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=90828",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "new",
+            "evening",
+            "seating-standard"
+          ]
+        }
+      ],
+      "slug": "dune-part-three",
+      "posterFile": "data/posters/dune-part-three.jpg",
+      "certIcon": "data/ratings/ifco-12A.svg",
+      "certLogo": "data/ratings/ifco-IFCO.svg"
+    },
     {
       "certSystem": "ifco",
       "certFile": "12A",
@@ -19,17 +176,32 @@
       "director": "John Hamburg",
       "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
       "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "times": [
+        "18:15",
         "20:45"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91844",
+      "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91856",
       "sessions": [
         {
-          "day": "Fri 18 December",
-          "date": "2026-12-18",
+          "day": "Sat 19 December",
+          "date": "2026-12-19",
+          "time": "18:15",
+          "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91856",
+          "luxx": false,
+          "screen": "7",
+          "threeD": false,
+          "tags": [
+            "released",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Sat 19 December",
+          "date": "2026-12-19",
           "time": "20:45",
-          "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91844",
+          "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91854",
           "luxx": false,
           "screen": "7",
           "threeD": false,
@@ -47,54 +219,6 @@
     }
   ],
   "days": [
-    {
-      "label": "Fri 18 Dec",
-      "url": "https://imc.ie/film-times/tullamore/18-12-2026#dateD",
-      "date": "2026-12-18",
-      "films": [
-        {
-          "certSystem": "ifco",
-          "certFile": "12A",
-          "title": "Focker-In-Law",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/112607.jpg",
-          "cert": "12A",
-          "runtime": 106,
-          "release": "November 25, 2026",
-          "releaseDate": "2026-11-25",
-          "director": "John Hamburg",
-          "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
-          "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
-          "date": "2026-12-18",
-          "times": [
-            "20:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91844",
-          "sessions": [
-            {
-              "day": "Fri 18 December",
-              "date": "2026-12-18",
-              "time": "20:45",
-              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91844",
-              "luxx": false,
-              "screen": "7",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "focker-in-law",
-          "posterFile": "data/posters/focker-in-law.jpg",
-          "certIcon": "data/ratings/ifco-12A.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        }
-      ]
-    },
     {
       "label": "Sat 19 Dec",
       "url": "https://imc.ie/film-times/tullamore/19-12-2026#dateD",
@@ -117,74 +241,14 @@
           "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
           "date": "2026-12-19",
           "times": [
-            "12:15",
-            "12:50",
-            "15:05",
-            "15:45",
             "16:30",
             "17:45",
             "18:35",
             "19:15",
             "20:10"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91828",
+          "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=90477",
           "sessions": [
-            {
-              "day": "Sat 19 December",
-              "date": "2026-12-19",
-              "time": "12:15",
-              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91828",
-              "luxx": false,
-              "screen": "3",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Sat 19 December",
-              "date": "2026-12-19",
-              "time": "12:50",
-              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=90485",
-              "luxx": false,
-              "screen": "1",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Sat 19 December",
-              "date": "2026-12-19",
-              "time": "15:05",
-              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91852",
-              "luxx": false,
-              "screen": "5",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Sat 19 December",
-              "date": "2026-12-19",
-              "time": "15:45",
-              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91816",
-              "luxx": false,
-              "screen": "3",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-standard"
-              ]
-            },
             {
               "day": "Sat 19 December",
               "date": "2026-12-19",
@@ -278,43 +342,13 @@
           "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
           "date": "2026-12-19",
           "times": [
-            "12:50",
-            "13:40",
             "15:55",
             "16:45",
             "19:10",
             "20:15"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91848",
+          "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91849",
           "sessions": [
-            {
-              "day": "Sat 19 December",
-              "date": "2026-12-19",
-              "time": "12:50",
-              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91848",
-              "luxx": false,
-              "screen": "4",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Sat 19 December",
-              "date": "2026-12-19",
-              "time": "13:40",
-              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=90827",
-              "luxx": false,
-              "screen": "2",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-standard"
-              ]
-            },
             {
               "day": "Sat 19 December",
               "date": "2026-12-19",
@@ -379,47 +413,6 @@
         },
         {
           "certSystem": "ifco",
-          "certFile": "PG",
-          "title": "Elf - 2003",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/44796.jpg",
-          "cert": "PG",
-          "runtime": 92,
-          "release": "December 5, 2026",
-          "releaseDate": "2026-12-05",
-          "director": "Jon Favreau",
-          "synopsis": "For his sophomore stab at directing, actor/writer/director Jon Favreau (Swingers, Made), took on this holiday comedy starring Saturday Night Live-alum Will Ferrell. Ferrell stars as Buddy, a regular-sized man who was raised as an elf by Santa Claus (Edward Asner). When the news is finally broken to Buddy that he's not a real elf, he decides to head back to his place of birth, New York City, in search of his biological family. Elf also stars James Caan, Mary Steenburgen, Zooey Deschanel, and Bob Newhart.",
-          "trailer": null,
-          "date": "2026-12-19",
-          "times": [
-            "14:50"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=90670",
-          "sessions": [
-            {
-              "day": "Sat 19 December",
-              "date": "2026-12-19",
-              "time": "14:50",
-              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=90670",
-              "luxx": false,
-              "screen": "6",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "elf-2003",
-          "posterFile": "data/posters/elf-2003.jpg",
-          "certIcon": "data/ratings/ifco-PG.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
           "certFile": "12A",
           "title": "Focker-In-Law",
           "luxx": false,
@@ -472,118 +465,6 @@
           "slug": "focker-in-law",
           "posterFile": "data/posters/focker-in-law.jpg",
           "certIcon": "data/ratings/ifco-12A.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "PG",
-          "title": "Home Alone",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/64287.jpg",
-          "cert": "PG",
-          "runtime": 100,
-          "release": "December 5, 2026",
-          "releaseDate": "2026-12-05",
-          "director": "Chris Columbus",
-          "synopsis": "When bratty 8-year-old Kevin McCallister (Macaulay Culkin) acts out the night before a family trip to Paris, his mother (Catherine O'Hara) makes him sleep in the attic. After the McCallisters mistakenly leave for the airport without Kevin, he awakens to an empty house and assumes his wish to have no family has come true. But his excitement sours when he realizes that two con men (Joe Pesci, Daniel Stern) plan to rob the McCallister residence, and that he alone must protect the family home.",
-          "trailer": "https://www.youtube.com/watch?v=dzdpqRGA1qc",
-          "date": "2026-12-19",
-          "times": [
-            "12:20"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=90669",
-          "sessions": [
-            {
-              "day": "Sat 19 December",
-              "date": "2026-12-19",
-              "time": "12:20",
-              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=90669",
-              "luxx": false,
-              "screen": "6",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "home-alone",
-          "posterFile": "data/posters/home-alone.jpg",
-          "certIcon": "data/ratings/ifco-PG.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "G",
-          "title": "The Cat In The Hat",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/116901.jpg",
-          "cert": "G",
-          "runtime": 125,
-          "release": "December 4, 2026",
-          "releaseDate": "2026-12-04",
-          "director": "Erica Rivinoja, Alessandro Carloni",
-          "synopsis": "Meet the Cat In The Hat you don?t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme.",
-          "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
-          "date": "2026-12-19",
-          "times": [
-            "12:15",
-            "13:15",
-            "15:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91851",
-          "sessions": [
-            {
-              "day": "Sat 19 December",
-              "date": "2026-12-19",
-              "time": "12:15",
-              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91851",
-              "luxx": false,
-              "screen": "5",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Sat 19 December",
-              "date": "2026-12-19",
-              "time": "13:15",
-              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91855",
-              "luxx": false,
-              "screen": "7",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Sat 19 December",
-              "date": "2026-12-19",
-              "time": "15:45",
-              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91857",
-              "luxx": false,
-              "screen": "7",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "the-cat-in-the-hat",
-          "posterFile": "data/posters/the-cat-in-the-hat.jpg",
-          "certIcon": "data/ratings/ifco-G.svg",
           "certLogo": "data/ratings/ifco-IFCO.svg"
         }
       ]
@@ -1402,426 +1283,6 @@
               "date": "2026-12-21",
               "time": "15:45",
               "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91882",
-              "luxx": false,
-              "screen": "7",
-              "threeD": false,
-              "tags": [
-                "released",
-                "matinee",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "the-cat-in-the-hat",
-          "posterFile": "data/posters/the-cat-in-the-hat.jpg",
-          "certIcon": "data/ratings/ifco-G.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        }
-      ]
-    },
-    {
-      "label": "Tue 22 Dec",
-      "url": "https://imc.ie/film-times/tullamore/22-12-2026#dateD",
-      "date": "2026-12-22",
-      "films": [
-        {
-          "certSystem": "ifco",
-          "certFile": "12A",
-          "title": "Avengers: Doomsday",
-          "luxx": false,
-          "sensory": false,
-          "status": "New Release",
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
-          "cert": "12A",
-          "runtime": 165,
-          "release": "December 16, 2026",
-          "releaseDate": "2026-12-16",
-          "director": "Joe Russo, Anthony Russo",
-          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
-          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
-          "date": "2026-12-22",
-          "times": [
-            "13:00",
-            "15:05",
-            "15:45",
-            "16:15",
-            "17:45",
-            "18:35",
-            "19:15",
-            "20:00"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91886",
-          "sessions": [
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "13:00",
-              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91886",
-              "luxx": false,
-              "screen": "1",
-              "threeD": false,
-              "tags": [
-                "new",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "15:05",
-              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91890",
-              "luxx": false,
-              "screen": "5",
-              "threeD": false,
-              "tags": [
-                "new",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "15:45",
-              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91822",
-              "luxx": false,
-              "screen": "3",
-              "threeD": false,
-              "tags": [
-                "new",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "16:15",
-              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=90481",
-              "luxx": false,
-              "screen": "1",
-              "threeD": false,
-              "tags": [
-                "new",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "17:45",
-              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91893",
-              "luxx": false,
-              "screen": "6",
-              "threeD": false,
-              "tags": [
-                "new",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "18:35",
-              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91891",
-              "luxx": false,
-              "screen": "5",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "19:15",
-              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91823",
-              "luxx": false,
-              "screen": "3",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "20:00",
-              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=90482",
-              "luxx": false,
-              "screen": "1",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "avengers-doomsday",
-          "posterFile": "data/posters/avengers-doomsday.jpg",
-          "certIcon": "data/ratings/ifco-12A.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "12A",
-          "title": "Dune: Part Three",
-          "luxx": false,
-          "sensory": false,
-          "status": "New Release",
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
-          "cert": "12A",
-          "runtime": 150,
-          "release": "December 15, 2026",
-          "releaseDate": "2026-12-15",
-          "director": "Denis Villeneuve",
-          "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
-          "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
-          "date": "2026-12-22",
-          "times": [
-            "13:40",
-            "15:55",
-            "16:45",
-            "19:10",
-            "20:15"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91887",
-          "sessions": [
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "13:40",
-              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91887",
-              "luxx": false,
-              "screen": "2",
-              "threeD": false,
-              "tags": [
-                "new",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "15:55",
-              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91888",
-              "luxx": false,
-              "screen": "4",
-              "threeD": false,
-              "tags": [
-                "new",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "16:45",
-              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=90834",
-              "luxx": false,
-              "screen": "2",
-              "threeD": false,
-              "tags": [
-                "new",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "19:10",
-              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91889",
-              "luxx": false,
-              "screen": "4",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "20:15",
-              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=90835",
-              "luxx": false,
-              "screen": "2",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "dune-part-three",
-          "posterFile": "data/posters/dune-part-three.jpg",
-          "certIcon": "data/ratings/ifco-12A.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "12A",
-          "title": "Focker-In-Law",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/112607.jpg",
-          "cert": "12A",
-          "runtime": 106,
-          "release": "November 25, 2026",
-          "releaseDate": "2026-11-25",
-          "director": "John Hamburg",
-          "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
-          "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
-          "date": "2026-12-22",
-          "times": [
-            "18:15",
-            "20:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91895",
-          "sessions": [
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "18:15",
-              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91895",
-              "luxx": false,
-              "screen": "7",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "20:45",
-              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91896",
-              "luxx": false,
-              "screen": "7",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "focker-in-law",
-          "posterFile": "data/posters/focker-in-law.jpg",
-          "certIcon": "data/ratings/ifco-12A.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "G",
-          "title": "THE ANGRY BIRDS MOVIE 3",
-          "luxx": false,
-          "sensory": false,
-          "status": "%posterHeader%",
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/112582.jpg",
-          "cert": "G",
-          "runtime": 98,
-          "release": "December 21, 2026",
-          "releaseDate": "2026-12-21",
-          "director": "John Rice",
-          "synopsis": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series.",
-          "trailer": "https://www.youtube.com/watch?v=a9DB_aUMzME",
-          "date": "2026-12-22",
-          "times": [
-            "13:10",
-            "15:25"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91894",
-          "sessions": [
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "13:10",
-              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91894",
-              "luxx": false,
-              "screen": "6",
-              "threeD": false,
-              "tags": [
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "15:25",
-              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91892",
-              "luxx": false,
-              "screen": "6",
-              "threeD": false,
-              "tags": [
-                "matinee",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "the-angry-birds-movie-3",
-          "posterFile": "data/posters/the-angry-birds-movie-3.jpg",
-          "certIcon": "data/ratings/ifco-G.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "G",
-          "title": "The Cat In The Hat",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/116901.jpg",
-          "cert": "G",
-          "runtime": 125,
-          "release": "December 4, 2026",
-          "releaseDate": "2026-12-04",
-          "director": "Erica Rivinoja, Alessandro Carloni",
-          "synopsis": "Meet the Cat In The Hat you don?t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme.",
-          "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
-          "date": "2026-12-22",
-          "times": [
-            "13:15",
-            "15:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91897",
-          "sessions": [
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "13:15",
-              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91897",
-              "luxx": false,
-              "screen": "7",
-              "threeD": false,
-              "tags": [
-                "released",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "15:45",
-              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91898",
               "luxx": false,
               "screen": "7",
               "threeD": false,
@@ -4757,20 +4218,20 @@
   ],
   "log": [
     "page failed: home 520 https://imc.ie/tullamore",
-    "today: 1 films parsed",
-    "day-18-12-2026-dated: 1 films parsed",
-    "day-19-12-2026-dated: 6 films parsed",
+    "today: 3 films parsed",
+    "day-19-12-2026-dated: 3 films parsed",
     "day-20-12-2026-dated: 4 films parsed",
     "day-21-12-2026-dated: 5 films parsed",
-    "day-22-12-2026-dated: 5 films parsed",
+    "day failed: https://imc.ie/film-times/tullamore/22-12-2026#dateD 520 https://imc.ie/film-times/tullamore/22-12-2026#dateD",
     "day-23-12-2026-dated: 6 films parsed",
     "day-24-12-2026-dated: 0 films parsed",
     "day failed: https://imc.ie/film-times/tullamore/25-12-2026#dateD 520 https://imc.ie/film-times/tullamore/25-12-2026#dateD",
+    "day failed: https://imc.ie/film-times/tullamore/26-12-2026#dateD 520 https://imc.ie/film-times/tullamore/26-12-2026#dateD",
     "advance: 0 films parsed",
-    "kids: 0 films parsed",
+    "page failed: kids 520 https://imc.ie/kids-club/tullamore/",
     "luxx: 0 films parsed",
-    "booking pages read: 6 (Sat, Sun, Mon, Tue, Wed)",
-    "prices: 11 ticket types, 2 bundles, 9 products",
+    "booking pages read: 5 (Sat, Sun, Mon, Wed)",
+    "prices: 10 ticket types, 2 bundles, 9 products",
     "kept previous comingSoon",
     "kept previous kidsClub",
     "kept previous banners",
@@ -4797,7 +4258,6 @@
           "Sat",
           "Sun",
           "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
@@ -4824,7 +4284,6 @@
           "Sat",
           "Sun",
           "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
@@ -4839,7 +4298,6 @@
           "Sat",
           "Sun",
           "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
@@ -4854,7 +4312,6 @@
           "Sat",
           "Sun",
           "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
@@ -4867,7 +4324,6 @@
         "price": "€10.50",
         "days": [
           "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
@@ -4879,7 +4335,6 @@
         "price": "€9.50",
         "days": [
           "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
@@ -4891,18 +4346,7 @@
         "price": "€10.00",
         "days": [
           "Mon",
-          "Tue",
           "Wed"
-        ],
-        "seenOn": [
-          "evening"
-        ]
-      },
-      {
-        "name": "Student Meal Deal",
-        "price": "€12.50",
-        "days": [
-          "Tue"
         ],
         "seenOn": [
           "evening"
@@ -4928,8 +4372,7 @@
         "days": [
           "Sat",
           "Sun",
-          "Mon",
-          "Tue"
+          "Mon"
         ],
         "seenOn": [
           "evening",
@@ -4946,7 +4389,6 @@
           "Sat",
           "Sun",
           "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
@@ -4965,7 +4407,6 @@
           "Sat",
           "Sun",
           "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
@@ -4982,7 +4423,6 @@
           "Sat",
           "Sun",
           "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
@@ -4999,7 +4439,6 @@
           "Sat",
           "Sun",
           "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
@@ -5016,7 +4455,6 @@
           "Sat",
           "Sun",
           "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
@@ -5033,7 +4471,6 @@
           "Sat",
           "Sun",
           "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
@@ -5050,7 +4487,6 @@
           "Sat",
           "Sun",
           "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
@@ -5067,7 +4503,6 @@
           "Sat",
           "Sun",
           "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
@@ -5084,7 +4519,6 @@
           "Sat",
           "Sun",
           "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
@@ -5101,7 +4535,6 @@
           "Sat",
           "Sun",
           "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
@@ -5111,16 +4544,15 @@
         "file": "data/products/nacholargchese.jpg"
       }
     ],
-    "checked": "2026-12-18T21:35:53.613Z",
+    "checked": "2026-12-19T17:34:08.515Z",
     "sampledDays": [
       "Sat",
       "Sun",
       "Mon",
-      "Tue",
       "Wed"
     ]
   },
-  "checked": "2026-12-18T21:36:01.657Z",
+  "checked": "2026-12-19T17:34:16.099Z",
   "blocked": false,
   "ratings": {
     "bbfc": {
