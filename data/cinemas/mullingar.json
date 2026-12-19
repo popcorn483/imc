@@ -1,7 +1,7 @@
 {
   "id": "mullingar",
   "cinema": "IMC Mullingar",
-  "source": "https://imc.ie/mullingar",
+  "source": null,
   "updated": "2026-12-19T17:26:32.622Z",
   "today": [
     {
@@ -3170,22 +3170,13 @@
     }
   ],
   "log": [
-    "page failed: home 520 https://imc.ie/mullingar",
-    "today: 7 films parsed",
-    "day-19-12-2026-dated: 7 films parsed",
-    "day-20-12-2026-dated: 7 films parsed",
-    "day failed: https://imc.ie/film-times/mullingar/21-12-2026#dateD 520 https://imc.ie/film-times/mullingar/21-12-2026#dateD",
-    "day-22-12-2026-dated: 6 films parsed",
-    "day-23-12-2026-dated: 8 films parsed",
-    "day-24-12-2026-dated: 0 films parsed",
-    "day-25-12-2026-dated: 0 films parsed",
-    "day failed: https://imc.ie/film-times/mullingar/26-12-2026#dateD 520 https://imc.ie/film-times/mullingar/26-12-2026#dateD",
-    "advance: 1 films parsed",
-    "kids: 0 films parsed",
-    "luxx: 2 films parsed",
-    "booking pages read: 9 (Sat, Sun, Tue, Wed)",
-    "prices: 16 ticket types, 4 bundles, 9 products",
+    "mullingar: 520 https://imc.ie/film-times/mullingar/today/",
+    "no working imc.ie address for mullingar",
+    "kept previous today",
+    "kept previous days",
+    "kept previous comingSoon",
     "kept previous kidsClub",
+    "kept previous luxx",
     "kept previous banners",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
@@ -3610,7 +3601,7 @@
       "Wed"
     ]
   },
-  "checked": "2026-12-19T17:28:22.486Z",
+  "checked": "2026-12-19T20:40:40.968Z",
   "blocked": false,
   "ratings": {
     "bbfc": {
