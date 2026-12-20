@@ -582,6 +582,14 @@ for (const cin of CINEMAS) {
       const m = /(?:v=|youtu\.be\/|embed\/)([\w-]{11})/.exec(f.trailer || ""); if (m) ids.add(m[1]);
     }
   }
+  // the film reel in the editor can also show films from the UK release calendar that aren't at IMC yet: keep one
+  // trailer picture each for upcoming wide / major-studio releases (just the thumbnail, so the repo stays small)
+  const relOnly = new Set();
+  {
+    const rel = await fs.readFile(path.join(OUT, "releases.json"), "utf8").then(JSON.parse).catch(() => null);
+    const today = new Date().toISOString().slice(0, 10), BIG = /disney|warner|universal|sony|paramount|amazon mgm|lionsgate|20th century|marvel|pixar|dreamworks|legendary|columbia|studiocanal|a24/i;
+    for (const r of (rel && rel.items) || []) if (r.yt && r.d >= today && (BIG.test(r.dist || "") || /^(300|100)\+/.test(r.loc || "")) && !ids.has(r.yt)) { ids.add(r.yt); relOnly.add(r.yt); }
+  }
   await fs.mkdir(dir, { recursive: true });
   let added = 0;
   const grab = async (url) => { try { const r = await fetch(url, { headers: { "user-agent": UA } }); if (!r.ok) return null; const b = Buffer.from(await r.arrayBuffer()); return b.length > 6000 ? b : null; } catch { return null; } };
@@ -589,7 +597,7 @@ for (const cin of CINEMAS) {
     if (idx[id] && idx[id].length) continue;
     const files = [];
     const tries = [["maxresdefault", "sddefault", "hqdefault"], ["maxres1", "sd1"], ["maxres2", "sd2"]];
-    for (let n = 0; n < tries.length; n++) {
+    for (let n = 0; n < (relOnly.has(id) ? 1 : tries.length); n++) {
       for (const name of tries[n]) { const b = await grab(`https://i.ytimg.com/vi/${id}/${name}.jpg`); if (b) { const f = `${id}-${n}.jpg`; await fs.writeFile(path.join(dir, f), b); files.push(`${OUT}/stills/${f}`); break; } }
       await sleep(150);
     }
