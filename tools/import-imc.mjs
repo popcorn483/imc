@@ -607,6 +607,43 @@ for (const cin of CINEMAS) {
   await fs.writeFile(idxFile, JSON.stringify(idx, null, 1));
   console.log(`stills: ${ids.size} trailers, ${added} newly saved`);
 }
+// posters from IMDb for films on the UK release calendar that aren't at IMC yet, so the editor's film reel can show them.
+// Uses IMDb's public title-suggestion feed; saved as data/imdb/<id>.jpg with data/imdb/index.json. A few each run; past films removed.
+{
+  const dir = path.join(OUT, "imdb"), idxFile = path.join(dir, "index.json");
+  const idx = await fs.readFile(idxFile, "utf8").then(JSON.parse).catch(() => ({}));
+  const rel = await fs.readFile(path.join(OUT, "releases.json"), "utf8").then(JSON.parse).catch(() => null);
+  const today = new Date().toISOString().slice(0, 10), until = new Date(Date.now() + 400 * 864e5).toISOString().slice(0, 10);
+  const want = new Map();
+  for (const r of (rel && rel.items) || []) if (r.id && r.t && r.d >= today && r.d <= until) want.set(String(r.id).replace(/[^a-z0-9-]/gi, "").slice(0, 80), r);
+  await fs.mkdir(dir, { recursive: true });
+  const norm = (t) => String(t || "").toLowerCase().replace(/[’']/g, "").replace(/\(.*?\)/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+  let looked = 0, saved = 0;
+  for (const [id, r] of want) {
+    const had = idx[id];
+    if (had && (had.file || (had.t && (Date.now() - new Date(had.t)) < 7 * 864e5))) continue; // found, or checked this week
+    if (looked >= 40) break;
+    looked++;
+    try {
+      const q = norm(r.t).slice(0, 60);
+      if (!q) { idx[id] = { file: null, t: today }; continue; }
+      const res = await fetch(`https://v3.sg.media-imdb.com/suggestion/x/${encodeURIComponent(q)}.json`, { headers: { "user-agent": UA } });
+      const j = res.ok ? await res.json() : null, y = +r.d.slice(0, 4);
+      const c = ((j && j.d) || []).filter((x) => x.i && x.i.imageUrl && /^tt/.test(x.id || "") && (!x.qid || /movie|short|tvMovie|musicVideo/i.test(x.qid)));
+      const best = c.find((x) => norm(x.l) === norm(r.t) && Math.abs((x.y || y) - y) <= 1) || c.find((x) => norm(x.l) === norm(r.t) && !x.y);
+      if (best) {
+        const url = best.i.imageUrl.replace(/\._V1_.*?\.jpg$/i, "._V1_SX500.jpg");
+        const b = await fetch(url, { headers: { "user-agent": UA } }).then((x) => (x.ok ? x.arrayBuffer() : null)).catch(() => null);
+        if (b && b.byteLength > 5000) { await fs.writeFile(path.join(dir, id + ".jpg"), Buffer.from(b)); idx[id] = { file: `${OUT}/imdb/${id}.jpg`, tt: best.id, t: today }; saved++; }
+        else idx[id] = { file: null, t: today };
+      } else idx[id] = { file: null, t: today };
+    } catch { idx[id] = { file: null, t: today }; }
+    await sleep(350);
+  }
+  for (const id of Object.keys(idx)) if (!want.has(id)) { await fs.rm(path.join(dir, id + ".jpg"), { force: true }); delete idx[id]; }
+  await fs.writeFile(idxFile, JSON.stringify(idx, null, 1));
+  console.log(`imdb posters: ${looked} looked up, ${saved} saved, ${Object.values(idx).filter((x) => x.file).length} in total`);
+}
 // newest public trailers from the distributors' official YouTube channels, for the hub's "Recommended" list
 try { const { buildRecommended } = await import("./recommended.mjs"); await buildRecommended(OUT); } catch (e) { console.log("recommended failed: " + e.message); }
 // trailer lengths (seconds) for every YouTube trailer the foyer TVs might play, so every TV plans the same timings and stays in step:
