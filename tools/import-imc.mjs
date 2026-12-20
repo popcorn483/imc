@@ -597,7 +597,7 @@ for (const cin of CINEMAS) {
     if (idx[id] && idx[id].length) continue;
     const files = [];
     const tries = [["maxresdefault", "sddefault", "hqdefault"], ["maxres1", "sd1"], ["maxres2", "sd2"]];
-    for (let n = 0; n < (relOnly.has(id) ? 1 : tries.length); n++) {
+    for (let n = 0; n < (relOnly.has(id) ? 2 : tries.length); n++) {
       for (const name of tries[n]) { const b = await grab(`https://i.ytimg.com/vi/${id}/${name}.jpg`); if (b) { const f = `${id}-${n}.jpg`; await fs.writeFile(path.join(dir, f), b); files.push(`${OUT}/stills/${f}`); break; } }
       await sleep(150);
     }
