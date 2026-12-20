@@ -2,7 +2,7 @@
   "id": "tullamore",
   "cinema": "IMC Tullamore",
   "source": "https://imc.ie/tullamore",
-  "updated": "2026-12-20T12:42:53.141Z",
+  "updated": "2026-12-20T14:20:26.049Z",
   "today": [
     {
       "certSystem": "ifco",
@@ -21,8 +21,6 @@
       "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
       "date": "2026-12-20",
       "times": [
-        "12:10",
-        "12:50",
         "14:15",
         "15:05",
         "15:45",
@@ -32,36 +30,8 @@
         "19:15",
         "20:10"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91829",
+      "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91865",
       "sessions": [
-        {
-          "day": "Sun 20 December",
-          "date": "2026-12-20",
-          "time": "12:10",
-          "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91829",
-          "luxx": false,
-          "screen": "3",
-          "threeD": false,
-          "tags": [
-            "new",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sun 20 December",
-          "date": "2026-12-20",
-          "time": "12:50",
-          "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=90488",
-          "luxx": false,
-          "screen": "1",
-          "threeD": false,
-          "tags": [
-            "new",
-            "evening",
-            "seating-standard"
-          ]
-        },
         {
           "day": "Sun 20 December",
           "date": "2026-12-20",
@@ -197,29 +167,14 @@
       "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
       "date": "2026-12-20",
       "times": [
-        "12:30",
         "13:15",
         "15:55",
         "16:45",
         "19:10",
         "20:15"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91859",
+      "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=90830",
       "sessions": [
-        {
-          "day": "Sun 20 December",
-          "date": "2026-12-20",
-          "time": "12:30",
-          "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91859",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "new",
-            "evening",
-            "seating-standard"
-          ]
-        },
         {
           "day": "Sun 20 December",
           "date": "2026-12-20",
@@ -369,26 +324,11 @@
       "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
       "date": "2026-12-20",
       "times": [
-        "12:15",
         "13:15",
         "15:45"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91862",
+      "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91868",
       "sessions": [
-        {
-          "day": "Sun 20 December",
-          "date": "2026-12-20",
-          "time": "12:15",
-          "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91862",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "released",
-            "evening",
-            "seating-standard"
-          ]
-        },
         {
           "day": "Sun 20 December",
           "date": "2026-12-20",
@@ -2188,12 +2128,6 @@
       "label": "Fri 25 Dec",
       "url": "https://imc.ie/film-times/tullamore/25-12-2026#dateD",
       "date": "2026-12-25",
-      "films": []
-    },
-    {
-      "label": "Sat 26 Dec",
-      "url": "https://imc.ie/film-times/tullamore/26-12-2026#dateD",
-      "date": "2026-12-26",
       "films": []
     },
     {
@@ -4905,10 +4839,10 @@
     "day-23-12-2026-dated: 6 films parsed",
     "day-24-12-2026-dated: 0 films parsed",
     "day-25-12-2026-dated: 0 films parsed",
-    "day-26-12-2026-dated: 0 films parsed",
+    "day failed: https://imc.ie/film-times/tullamore/26-12-2026#dateD 520 https://imc.ie/film-times/tullamore/26-12-2026#dateD",
     "day-27-12-2026-dated: 3 films parsed",
-    "page failed: advance 520 https://imc.ie/advance-bookings/tullamore/",
-    "page failed: kids 520 https://imc.ie/kids-club/tullamore/",
+    "advance: 0 films parsed",
+    "kids: 0 films parsed",
     "luxx: 0 films parsed",
     "booking pages read: 6 (Sun, Mon, Tue, Wed)",
     "prices: 11 ticket types, 2 bundles, 9 products",
@@ -5235,7 +5169,7 @@
         "file": "data/products/nacholargchese.jpg"
       }
     ],
-    "checked": "2026-12-20T12:44:25.679Z",
+    "checked": "2026-12-20T14:21:38.646Z",
     "sampledDays": [
       "Sun",
       "Mon",
@@ -5243,7 +5177,7 @@
       "Wed"
     ]
   },
-  "checked": "2026-12-20T12:44:34.024Z",
+  "checked": "2026-12-20T14:21:47.508Z",
   "blocked": false,
   "ratings": {
     "bbfc": {

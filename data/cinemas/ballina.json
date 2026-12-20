@@ -2,7 +2,7 @@
   "id": "ballina",
   "cinema": "IMC Ballina",
   "source": "https://imc.ie/ballina",
-  "updated": "2026-12-20T12:22:24.085Z",
+  "updated": "2026-12-20T14:02:17.512Z",
   "today": [
     {
       "certSystem": "ifco",
@@ -444,8 +444,6 @@
           "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
           "date": "2026-12-20",
           "times": [
-            "12:15",
-            "13:00",
             "15:20",
             "15:45",
             "16:30",
@@ -453,36 +451,8 @@
             "19:15",
             "20:00"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballina&stage=tickets&perf=80458",
+          "book": "https://booking.imc.ie/booking/?cinema=ballina&stage=tickets&perf=80456",
           "sessions": [
-            {
-              "day": "Sun 20 December",
-              "date": "2026-12-20",
-              "time": "12:15",
-              "book": "https://booking.imc.ie/booking/?cinema=ballina&stage=tickets&perf=80458",
-              "luxx": false,
-              "screen": "4",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Sun 20 December",
-              "date": "2026-12-20",
-              "time": "13:00",
-              "book": "https://booking.imc.ie/booking/?cinema=ballina&stage=tickets&perf=79493",
-              "luxx": false,
-              "screen": "1",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-standard"
-              ]
-            },
             {
               "day": "Sun 20 December",
               "date": "2026-12-20",
@@ -662,48 +632,6 @@
         {
           "certSystem": "ifco",
           "certFile": "12A",
-          "title": "EBENEZER",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/113257.jpg",
-          "cert": "12A",
-          "runtime": 120,
-          "release": "November 13, 2026",
-          "releaseDate": "2026-11-13",
-          "director": "Ti West",
-          "synopsis": "This November, Johnny Depp is Ebenezer Scrooge. The classic Christmas tale. Told like never before. From Ti West, Ebenezer also stars Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy, with Tramell Tillman and Ian McKellen.",
-          "trailer": "https://www.youtube.com/watch?v=A7lyvgnDuDE",
-          "date": "2026-12-20",
-          "times": [
-            "12:40"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballina&stage=tickets&perf=80461",
-          "sessions": [
-            {
-              "day": "Sun 20 December",
-              "date": "2026-12-20",
-              "time": "12:40",
-              "book": "https://booking.imc.ie/booking/?cinema=ballina&stage=tickets&perf=80461",
-              "luxx": false,
-              "screen": "2",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "teenclub",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "ebenezer",
-          "posterFile": "data/posters/ebenezer.jpg",
-          "certIcon": "data/ratings/ifco-12A.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "12A",
           "title": "Focker-In-Law",
           "luxx": false,
           "sensory": false,
@@ -774,27 +702,12 @@
           "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
           "date": "2026-12-20",
           "times": [
-            "13:05",
             "14:20",
             "15:40",
             "16:55"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=ballina&stage=tickets&perf=80462",
+          "book": "https://booking.imc.ie/booking/?cinema=ballina&stage=tickets&perf=80468",
           "sessions": [
-            {
-              "day": "Sun 20 December",
-              "date": "2026-12-20",
-              "time": "13:05",
-              "book": "https://booking.imc.ie/booking/?cinema=ballina&stage=tickets&perf=80462",
-              "luxx": false,
-              "screen": "5",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            },
             {
               "day": "Sun 20 December",
               "date": "2026-12-20",
@@ -4011,7 +3924,7 @@
   "log": [
     "page failed: home 520 https://imc.ie/ballina",
     "today: 5 films parsed",
-    "day-20-12-2026-dated: 5 films parsed",
+    "day-20-12-2026-dated: 4 films parsed",
     "day-21-12-2026-dated: 5 films parsed",
     "day-22-12-2026-dated: 5 films parsed",
     "day-23-12-2026-dated: 5 films parsed",
@@ -4023,7 +3936,7 @@
     "kids: 0 films parsed",
     "luxx: 0 films parsed",
     "booking pages read: 6 (Sun, Mon, Tue, Wed)",
-    "prices: 13 ticket types, 2 bundles, 9 products",
+    "prices: 11 ticket types, 2 bundles, 9 products",
     "kept previous comingSoon",
     "kept previous kidsClub",
     "kept previous banners",
@@ -4040,7 +3953,8 @@
           "Tue"
         ],
         "seenOn": [
-          "evening"
+          "evening",
+          "matinee"
         ]
       },
       {
@@ -4053,7 +3967,8 @@
           "Wed"
         ],
         "seenOn": [
-          "evening"
+          "evening",
+          "matinee"
         ]
       },
       {
@@ -4065,7 +3980,8 @@
           "Tue"
         ],
         "seenOn": [
-          "evening"
+          "evening",
+          "matinee"
         ]
       },
       {
@@ -4078,7 +3994,8 @@
           "Wed"
         ],
         "seenOn": [
-          "evening"
+          "evening",
+          "matinee"
         ]
       },
       {
@@ -4091,7 +4008,8 @@
           "Wed"
         ],
         "seenOn": [
-          "evening"
+          "evening",
+          "matinee"
         ]
       },
       {
@@ -4104,7 +4022,8 @@
           "Wed"
         ],
         "seenOn": [
-          "evening"
+          "evening",
+          "matinee"
         ]
       },
       {
@@ -4159,26 +4078,6 @@
         "seenOn": [
           "evening"
         ]
-      },
-      {
-        "name": "Adult",
-        "price": "€5.00",
-        "days": [
-          "Sun"
-        ],
-        "seenOn": [
-          "matinee"
-        ]
-      },
-      {
-        "name": "Child",
-        "price": "€5.00",
-        "days": [
-          "Sun"
-        ],
-        "seenOn": [
-          "matinee"
-        ]
       }
     ],
     "bundles": [
@@ -4193,7 +4092,8 @@
           "Tue"
         ],
         "seenOn": [
-          "evening"
+          "evening",
+          "matinee"
         ],
         "file": "data/products/t1mcb.jpg"
       },
@@ -4209,7 +4109,8 @@
           "Wed"
         ],
         "seenOn": [
-          "evening"
+          "evening",
+          "matinee"
         ],
         "file": "data/products/t1scb.jpg"
       }
@@ -4360,7 +4261,7 @@
         "file": "data/products/nacholargchese.jpg"
       }
     ],
-    "checked": "2026-12-20T12:23:10.938Z",
+    "checked": "2026-12-20T14:03:04.775Z",
     "sampledDays": [
       "Sun",
       "Mon",
@@ -4368,7 +4269,7 @@
       "Wed"
     ]
   },
-  "checked": "2026-12-20T12:23:19.169Z",
+  "checked": "2026-12-20T14:03:13.669Z",
   "blocked": false,
   "ratings": {
     "bbfc": {

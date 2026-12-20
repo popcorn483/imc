@@ -2,7 +2,7 @@
   "id": "athlone",
   "cinema": "IMC Athlone",
   "source": "https://imc.ie/athlone",
-  "updated": "2026-12-20T12:20:35.851Z",
+  "updated": "2026-12-20T14:01:16.177Z",
   "today": [
     {
       "certSystem": "ifco",
@@ -414,29 +414,14 @@
           "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
           "date": "2026-12-20",
           "times": [
-            "12:15",
             "14:10",
             "15:45",
             "16:15",
             "17:40",
             "19:15"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=98989",
+          "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=100422",
           "sessions": [
-            {
-              "day": "Sun 20 December",
-              "date": "2026-12-20",
-              "time": "12:15",
-              "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=98989",
-              "luxx": false,
-              "screen": "3",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-standard"
-              ]
-            },
             {
               "day": "Sun 20 December",
               "date": "2026-12-20",
@@ -601,29 +586,14 @@
           "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
           "date": "2026-12-20",
           "times": [
-            "12:20",
             "13:40",
             "15:30",
             "16:55",
             "18:50",
             "20:10"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=100415",
+          "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=100124",
           "sessions": [
-            {
-              "day": "Sun 20 December",
-              "date": "2026-12-20",
-              "time": "12:20",
-              "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=100415",
-              "luxx": false,
-              "screen": "5",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-standard"
-              ]
-            },
             {
               "day": "Sun 20 December",
               "date": "2026-12-20",
@@ -698,48 +668,6 @@
           "slug": "dune-part-three",
           "posterFile": "data/posters/dune-part-three.jpg",
           "certIcon": "data/ratings/ifco-12A.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "G",
-          "title": "The Cat In The Hat",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/116901.jpg",
-          "cert": "G",
-          "runtime": 125,
-          "release": "December 4, 2026",
-          "releaseDate": "2026-12-04",
-          "director": "Erica Rivinoja, Alessandro Carloni",
-          "synopsis": "Meet the Cat In The Hat you don?t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme.",
-          "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
-          "date": "2026-12-20",
-          "times": [
-            "12:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=100418",
-          "sessions": [
-            {
-              "day": "Sun 20 December",
-              "date": "2026-12-20",
-              "time": "12:45",
-              "book": "https://booking.imc.ie/booking/?cinema=athlone&stage=tickets&perf=100418",
-              "luxx": false,
-              "screen": "6",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "kidsclub",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "the-cat-in-the-hat",
-          "posterFile": "data/posters/the-cat-in-the-hat.jpg",
-          "certIcon": "data/ratings/ifco-G.svg",
           "certLogo": "data/ratings/ifco-IFCO.svg"
         },
         {
@@ -1903,6 +1831,12 @@
       "label": "Thu 24 Dec",
       "url": "https://imc.ie/film-times/athlone/24-12-2026#dateD",
       "date": "2026-12-24",
+      "films": []
+    },
+    {
+      "label": "Fri 25 Dec",
+      "url": "https://imc.ie/film-times/athlone/25-12-2026#dateD",
+      "date": "2026-12-25",
       "films": []
     },
     {
@@ -4935,21 +4869,20 @@
   "log": [
     "page failed: home 520 https://imc.ie/athlone",
     "today: 5 films parsed",
-    "day-20-12-2026-dated: 5 films parsed",
+    "day-20-12-2026-dated: 4 films parsed",
     "day-21-12-2026-dated: 5 films parsed",
     "day-22-12-2026-dated: 5 films parsed",
     "day-23-12-2026-dated: 4 films parsed",
     "day-24-12-2026-dated: 0 films parsed",
-    "day failed: https://imc.ie/film-times/athlone/25-12-2026#dateD 520 https://imc.ie/film-times/athlone/25-12-2026#dateD",
+    "day-25-12-2026-dated: 0 films parsed",
     "day-26-12-2026-dated: 0 films parsed",
     "day-27-12-2026-dated: 4 films parsed",
     "advance: 0 films parsed",
-    "page failed: kids 520 https://imc.ie/kids-club/athlone/",
+    "kids: 1 films parsed",
     "luxx: 3 films parsed",
-    "booking pages read: 10 (Sun, Mon, Tue, Wed)",
-    "prices: 18 ticket types, 4 bundles, 9 products",
+    "booking pages read: 9 (Sun, Mon, Tue, Wed)",
+    "prices: 15 ticket types, 4 bundles, 9 products",
     "kept previous comingSoon",
-    "kept previous kidsClub",
     "kept previous banners",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
@@ -5133,36 +5066,6 @@
         "seenOn": [
           "luxx"
         ]
-      },
-      {
-        "name": "Kids Club",
-        "price": "€5.00",
-        "days": [
-          "Sun"
-        ],
-        "seenOn": [
-          "kids"
-        ]
-      },
-      {
-        "name": "Kids Club Adult",
-        "price": "€5.00",
-        "days": [
-          "Sun"
-        ],
-        "seenOn": [
-          "kids"
-        ]
-      },
-      {
-        "name": "Kids Club Meal Deal",
-        "price": "€9.50",
-        "days": [
-          "Sun"
-        ],
-        "seenOn": [
-          "kids"
-        ]
       }
     ],
     "bundles": [
@@ -5244,8 +5147,7 @@
         "seenOn": [
           "evening",
           "luxx",
-          "matinee",
-          "kids"
+          "matinee"
         ],
         "file": "data/products/flexi.jpg"
       },
@@ -5262,8 +5164,7 @@
         "seenOn": [
           "evening",
           "luxx",
-          "matinee",
-          "kids"
+          "matinee"
         ],
         "file": "data/products/maltesers.jpg"
       },
@@ -5280,8 +5181,7 @@
         "seenOn": [
           "evening",
           "luxx",
-          "matinee",
-          "kids"
+          "matinee"
         ],
         "file": "data/products/minstrels.jpg"
       },
@@ -5298,8 +5198,7 @@
         "seenOn": [
           "evening",
           "luxx",
-          "matinee",
-          "kids"
+          "matinee"
         ],
         "file": "data/products/ttc.jpg"
       },
@@ -5316,8 +5215,7 @@
         "seenOn": [
           "evening",
           "luxx",
-          "matinee",
-          "kids"
+          "matinee"
         ],
         "file": "data/products/combotest.jpg"
       },
@@ -5334,8 +5232,7 @@
         "seenOn": [
           "evening",
           "luxx",
-          "matinee",
-          "kids"
+          "matinee"
         ],
         "file": "data/products/lccc.jpg"
       },
@@ -5352,8 +5249,7 @@
         "seenOn": [
           "evening",
           "luxx",
-          "matinee",
-          "kids"
+          "matinee"
         ],
         "file": "data/products/onkt.jpg"
       },
@@ -5370,8 +5266,7 @@
         "seenOn": [
           "evening",
           "luxx",
-          "matinee",
-          "kids"
+          "matinee"
         ],
         "file": "data/products/scon.jpg"
       },
@@ -5388,13 +5283,12 @@
         "seenOn": [
           "evening",
           "luxx",
-          "matinee",
-          "kids"
+          "matinee"
         ],
         "file": "data/products/nacholargchese.jpg"
       }
     ],
-    "checked": "2026-12-20T12:22:10.319Z",
+    "checked": "2026-12-20T14:02:04.364Z",
     "sampledDays": [
       "Sun",
       "Mon",
@@ -5402,7 +5296,7 @@
       "Wed"
     ]
   },
-  "checked": "2026-12-20T12:22:24.082Z",
+  "checked": "2026-12-20T14:02:17.508Z",
   "blocked": false,
   "ratings": {
     "bbfc": {

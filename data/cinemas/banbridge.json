@@ -2,7 +2,7 @@
   "id": "banbridge",
   "cinema": "IMC Banbridge",
   "source": "https://imc.ie/banbridge",
-  "updated": "2026-12-20T12:16:44.357Z",
+  "updated": "2026-12-20T13:58:18.257Z",
   "today": [
     {
       "certSystem": "bbfc",
@@ -3661,21 +3661,18 @@
   ],
   "log": [
     "page failed: home 520 https://imc.ie/banbridge",
-    "today: 3 films parsed",
-    "day-20-12-2026-dated: 3 films parsed",
-    "day-21-12-2026-dated: 3 films parsed",
-    "day-22-12-2026-dated: 3 films parsed",
-    "day-23-12-2026-dated: 4 films parsed",
-    "day-24-12-2026-dated: 0 films parsed",
-    "day-25-12-2026-dated: 0 films parsed",
-    "day-26-12-2026-dated: 0 films parsed",
-    "day-27-12-2026-dated: 3 films parsed",
-    "page failed: advance 520 https://imc.ie/advance-bookings/banbridge/",
-    "kids: 1 films parsed",
+    "page failed: today 520 https://imc.ie/film-times/banbridge/today/",
+    "advance: 0 films parsed",
+    "page failed: kids 520 https://imc.ie/kids-club/banbridge/",
     "luxx: 0 films parsed",
-    "booking pages read: 6 (Sun, Mon, Tue, Wed)",
-    "prices: 1 ticket types, 0 bundles, 8 products",
+    "schedules failed: 520 schedules banbridge",
+    "schedules advance failed: 520 schedules banbridge",
+    "booking pages read: 0 ()",
+    "prices: 0 ticket types, 0 bundles, 0 products",
+    "kept previous today",
+    "kept previous days",
     "kept previous comingSoon",
+    "kept previous kidsClub",
     "kept previous banners",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
@@ -3835,7 +3832,7 @@
       "Wed"
     ]
   },
-  "checked": "2026-12-20T12:18:02.629Z",
+  "checked": "2026-12-20T13:59:40.887Z",
   "blocked": false,
   "ratings": {
     "bbfc": {
