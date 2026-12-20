@@ -1,7 +1,7 @@
 {
   "id": "newtownards",
   "cinema": "IMC Newtownards",
-  "source": "https://imc.ie/newtownards",
+  "source": null,
   "updated": "2026-12-20T13:59:40.890Z",
   "today": [
     {
@@ -2138,22 +2138,13 @@
     }
   ],
   "log": [
-    "home: 1 films parsed",
-    "today: 4 films parsed",
-    "day failed: https://imc.ie/film-times/newtownards/20-12-2026#dateD 520 https://imc.ie/film-times/newtownards/20-12-2026#dateD",
-    "day-21-12-2026-dated: 3 films parsed",
-    "day-22-12-2026-dated: 3 films parsed",
-    "day failed: https://imc.ie/film-times/newtownards/23-12-2026#dateD 520 https://imc.ie/film-times/newtownards/23-12-2026#dateD",
-    "day-24-12-2026-dated: 0 films parsed",
-    "day-25-12-2026-dated: 0 films parsed",
-    "day-26-12-2026-dated: 0 films parsed",
-    "day-27-12-2026-dated: 3 films parsed",
-    "advance: 0 films parsed",
-    "kids: 1 films parsed",
-    "luxx: 0 films parsed",
-    "booking pages read: 5 (Sun, Mon, Tue)",
-    "prices: 9 ticket types, 2 bundles, 8 products",
+    "newtownards: 520 https://imc.ie/film-times/newtownards/today/",
+    "no working imc.ie address for newtownards",
+    "kept previous today",
+    "kept previous days",
     "kept previous comingSoon",
+    "kept previous kidsClub",
+    "kept previous banners",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC,G · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
   "prices": {
@@ -2424,7 +2415,7 @@
       "Tue"
     ]
   },
-  "checked": "2026-12-20T14:01:16.174Z",
+  "checked": "2026-12-20T14:27:30.908Z",
   "blocked": false,
   "ratings": {
     "bbfc": {

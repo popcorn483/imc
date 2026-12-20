@@ -2,7 +2,7 @@
   "id": "mullingar",
   "cinema": "IMC Mullingar",
   "source": "https://imc.ie/mullingar",
-  "updated": "2026-12-20T14:16:58.126Z",
+  "updated": "2026-12-20T14:42:19.609Z",
   "today": [
     {
       "certSystem": "ifco",
@@ -3592,11 +3592,12 @@
     "day-25-12-2026-dated: 0 films parsed",
     "day-26-12-2026-dated: 0 films parsed",
     "day-27-12-2026-dated: 5 films parsed",
-    "advance: 1 films parsed",
-    "kids: 0 films parsed",
+    "page failed: advance 520 https://imc.ie/advance-bookings/mullingar/",
+    "page failed: kids 520 https://imc.ie/kids-club/mullingar/",
     "luxx: 2 films parsed",
     "booking pages read: 9 (Sun, Mon, Tue, Wed)",
     "prices: 16 ticket types, 4 bundles, 9 products",
+    "kept previous comingSoon",
     "kept previous kidsClub",
     "kept previous banners",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
@@ -4015,7 +4016,7 @@
         "file": "data/products/nacholargchese.jpg"
       }
     ],
-    "checked": "2026-12-20T14:17:45.958Z",
+    "checked": "2026-12-20T14:43:52.767Z",
     "sampledDays": [
       "Sun",
       "Mon",
@@ -4023,7 +4024,7 @@
       "Wed"
     ]
   },
-  "checked": "2026-12-20T14:17:58.507Z",
+  "checked": "2026-12-20T14:44:05.684Z",
   "blocked": false,
   "ratings": {
     "bbfc": {
