@@ -2,7 +2,7 @@
   "id": "kilkenny",
   "cinema": "IMC Kilkenny",
   "source": "https://imc.ie/kilkenny-barrack-street",
-  "updated": "2026-12-22T20:45:28.953Z",
+  "updated": "2026-12-22T22:20:36.913Z",
   "today": [
     {
       "certSystem": "ifco",
@@ -3167,7 +3167,7 @@
           "title": "Dune: Part Three",
           "luxx": false,
           "sensory": false,
-          "status": "New Release",
+          "status": null,
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
           "cert": "12A",
           "runtime": 150,
@@ -3196,7 +3196,7 @@
               "screen": "11",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "matinee",
                 "seating-standard"
               ]
@@ -3210,7 +3210,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "matinee",
                 "seating-standard"
               ]
@@ -3224,7 +3224,7 @@
               "screen": "11",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "matinee",
                 "seating-standard"
               ]
@@ -3238,7 +3238,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "matinee",
                 "seating-standard"
               ]
@@ -3252,7 +3252,7 @@
               "screen": "11",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
@@ -3266,7 +3266,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
@@ -4823,8 +4823,10 @@
     }
   ],
   "log": [
+    "kilkenny-barrack-street: no films on the film-times page",
+    "kilkenny: 520 https://imc.ie/film-times/kilkenny/today/",
     "page failed: home 520 https://imc.ie/kilkenny-barrack-street",
-    "today: 6 films parsed",
+    "today: 0 films parsed",
     "day-22-12-2026-dated: 1 films parsed",
     "day-23-12-2026-dated: 9 films parsed",
     "day-24-12-2026-dated: 0 films parsed",
@@ -4834,10 +4836,12 @@
     "day-28-12-2026-dated: 11 films parsed",
     "day-29-12-2026-dated: 11 films parsed",
     "advance: 3 films parsed",
-    "kids: 1 films parsed",
+    "page failed: kids 520 https://imc.ie/kids-club/kilkenny-barrack-street/",
     "luxx: 2 films parsed",
-    "booking pages read: 10 (Wed, Sun, Mon, Tue)",
+    "booking pages read: 7 (Wed, Sun, Mon, Tue)",
     "prices: 18 ticket types, 3 bundles, 12 products",
+    "kept previous today",
+    "kept previous kidsClub",
     "kept previous banners",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
@@ -4983,9 +4987,6 @@
         "name": "Kids Club",
         "price": "€5.00",
         "days": [
-          "Sat",
-          "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
@@ -4996,9 +4997,6 @@
         "name": "Kids Club Adult",
         "price": "€5.00",
         "days": [
-          "Sat",
-          "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
@@ -5009,9 +5007,6 @@
         "name": "Kids Club Meal Deal",
         "price": "€9.50",
         "days": [
-          "Sat",
-          "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
@@ -5022,9 +5017,6 @@
         "name": "LUXX Recliner",
         "price": "€15.50",
         "days": [
-          "Sat",
-          "Mon",
-          "Tue",
           "Wed"
         ],
         "seenOn": [
@@ -5119,13 +5111,12 @@
           "Wed",
           "Sun",
           "Mon",
-          "Tue",
-          "Sat"
+          "Tue"
         ],
         "seenOn": [
           "evening",
-          "kids",
           "matinee",
+          "kids",
           "luxx"
         ],
         "file": "data/products/flexi.jpg"
@@ -5138,13 +5129,12 @@
           "Wed",
           "Sun",
           "Mon",
-          "Tue",
-          "Sat"
+          "Tue"
         ],
         "seenOn": [
           "evening",
-          "kids",
           "matinee",
+          "kids",
           "luxx"
         ],
         "file": "data/products/maltesers.jpg"
@@ -5157,13 +5147,12 @@
           "Wed",
           "Sun",
           "Mon",
-          "Tue",
-          "Sat"
+          "Tue"
         ],
         "seenOn": [
           "evening",
-          "kids",
           "matinee",
+          "kids",
           "luxx"
         ],
         "file": "data/products/minstrels.jpg"
@@ -5176,13 +5165,12 @@
           "Wed",
           "Sun",
           "Mon",
-          "Tue",
-          "Sat"
+          "Tue"
         ],
         "seenOn": [
           "evening",
-          "kids",
           "matinee",
+          "kids",
           "luxx"
         ],
         "file": "data/products/ttc.jpg"
@@ -5195,13 +5183,12 @@
           "Wed",
           "Sun",
           "Mon",
-          "Tue",
-          "Sat"
+          "Tue"
         ],
         "seenOn": [
           "evening",
-          "kids",
           "matinee",
+          "kids",
           "luxx"
         ],
         "file": "data/products/combotest.jpg"
@@ -5214,13 +5201,12 @@
           "Wed",
           "Sun",
           "Mon",
-          "Tue",
-          "Sat"
+          "Tue"
         ],
         "seenOn": [
           "evening",
-          "kids",
           "matinee",
+          "kids",
           "luxx"
         ],
         "file": "data/products/lccc.jpg"
@@ -5233,13 +5219,12 @@
           "Wed",
           "Sun",
           "Mon",
-          "Tue",
-          "Sat"
+          "Tue"
         ],
         "seenOn": [
           "evening",
-          "kids",
           "matinee",
+          "kids",
           "luxx"
         ],
         "file": "data/products/onkt.jpg"
@@ -5252,13 +5237,12 @@
           "Wed",
           "Sun",
           "Mon",
-          "Tue",
-          "Sat"
+          "Tue"
         ],
         "seenOn": [
           "evening",
-          "kids",
           "matinee",
+          "kids",
           "luxx"
         ],
         "file": "data/products/scon.jpg"
@@ -5271,13 +5255,12 @@
           "Wed",
           "Sun",
           "Mon",
-          "Tue",
-          "Sat"
+          "Tue"
         ],
         "seenOn": [
           "evening",
-          "kids",
           "matinee",
+          "kids",
           "luxx"
         ],
         "file": "data/products/softserve1.jpg"
@@ -5290,13 +5273,12 @@
           "Wed",
           "Sun",
           "Mon",
-          "Tue",
-          "Sat"
+          "Tue"
         ],
         "seenOn": [
           "evening",
-          "kids",
           "matinee",
+          "kids",
           "luxx"
         ],
         "file": "data/products/softserve2.jpg"
@@ -5309,13 +5291,12 @@
           "Wed",
           "Sun",
           "Mon",
-          "Tue",
-          "Sat"
+          "Tue"
         ],
         "seenOn": [
           "evening",
-          "kids",
           "matinee",
+          "kids",
           "luxx"
         ],
         "file": "data/products/softserve3.jpg"
@@ -5328,19 +5309,18 @@
           "Wed",
           "Sun",
           "Mon",
-          "Tue",
-          "Sat"
+          "Tue"
         ],
         "seenOn": [
           "evening",
-          "kids",
           "matinee",
+          "kids",
           "luxx"
         ],
         "file": "data/products/nacholargchese.jpg"
       }
     ],
-    "checked": "2026-12-22T20:46:16.989Z",
+    "checked": "2026-12-22T22:22:12.849Z",
     "sampledDays": [
       "Wed",
       "Sun",
@@ -5348,7 +5328,7 @@
       "Tue"
     ]
   },
-  "checked": "2026-12-22T20:46:31.035Z",
+  "checked": "2026-12-22T22:22:22.745Z",
   "blocked": false,
   "ratings": {
     "bbfc": {

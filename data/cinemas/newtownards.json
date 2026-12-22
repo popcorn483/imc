@@ -2,7 +2,7 @@
   "id": "newtownards",
   "cinema": "IMC Newtownards",
   "source": "https://imc.ie/newtownards",
-  "updated": "2026-12-22T20:26:20.951Z",
+  "updated": "2026-12-22T22:01:36.362Z",
   "today": [
     {
       "certSystem": "bbfc",
@@ -92,120 +92,7 @@
       "label": "Tue 22 Dec",
       "url": "https://imc.ie/film-times/newtownards/22-12-2026#dateD",
       "date": "2026-12-22",
-      "films": [
-        {
-          "certSystem": "bbfc",
-          "certFile": "12A",
-          "title": "Avengers: Doomsday",
-          "luxx": false,
-          "sensory": false,
-          "status": "New Release",
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
-          "cert": "12A",
-          "runtime": 165,
-          "release": "December 16, 2026",
-          "releaseDate": "2026-12-16",
-          "director": "Joe Russo, Anthony Russo",
-          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
-          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
-          "date": "2026-12-22",
-          "times": [
-            "19:00",
-            "19:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=53565",
-          "sessions": [
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "19:00",
-              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=53565",
-              "luxx": false,
-              "screen": "03",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "19:45",
-              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=53563",
-              "luxx": false,
-              "screen": "01",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "avengers-doomsday",
-          "posterFile": "data/posters/avengers-doomsday.jpg",
-          "certIcon": "data/ratings/bbfc-12A.svg",
-          "certLogo": "data/ratings/bbfc-BBFC.svg"
-        },
-        {
-          "certSystem": "bbfc",
-          "certFile": "12A",
-          "title": "Dune: Part Three",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
-          "cert": "12A",
-          "runtime": 150,
-          "release": "December 15, 2026",
-          "releaseDate": "2026-12-15",
-          "director": "Denis Villeneuve",
-          "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
-          "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
-          "date": "2026-12-22",
-          "times": [
-            "19:15",
-            "20:00"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54682",
-          "sessions": [
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "19:15",
-              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54682",
-              "luxx": false,
-              "screen": "04",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "20:00",
-              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=53897",
-              "luxx": false,
-              "screen": "02",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "dune-part-three",
-          "posterFile": "data/posters/dune-part-three.jpg",
-          "certIcon": "data/ratings/bbfc-12A.svg",
-          "certLogo": "data/ratings/bbfc-BBFC.svg"
-        }
-      ]
+      "films": []
     },
     {
       "label": "Wed 23 Dec",
@@ -1137,13 +1024,13 @@
   "comingSoon": [
     {
       "certSystem": "bbfc",
-      "certFile": "TBC",
+      "certFile": "15",
       "title": "Werwulf",
       "luxx": false,
       "sensory": false,
       "status": "Coming Soon",
       "poster": "https://media.imc.ie/wp-content/uploads/posters/129580.jpg",
-      "cert": "TBC",
+      "cert": "15",
       "runtime": 120,
       "release": "January 1, 2027",
       "releaseDate": "2027-01-01",
@@ -1356,7 +1243,7 @@
       ],
       "slug": "werwulf",
       "posterFile": "data/posters/werwulf.jpg",
-      "certIcon": "data/ratings/bbfc-TBC.svg",
+      "certIcon": "data/ratings/bbfc-15.svg",
       "certLogo": "data/ratings/bbfc-BBFC.svg"
     }
   ],
@@ -1548,9 +1435,10 @@
     }
   ],
   "log": [
+    "newtownards: no films on the film-times page",
     "home: 1 films parsed",
-    "today: 2 films parsed",
-    "day-22-12-2026-dated: 2 films parsed",
+    "today: 0 films parsed",
+    "day-22-12-2026-dated: 0 films parsed",
     "day-23-12-2026-dated: 5 films parsed",
     "day-24-12-2026-dated: 0 films parsed",
     "day-25-12-2026-dated: 0 films parsed",
@@ -1558,13 +1446,12 @@
     "day-27-12-2026-dated: 6 films parsed",
     "day failed: https://imc.ie/film-times/newtownards/28-12-2026#dateD 520 https://imc.ie/film-times/newtownards/28-12-2026#dateD",
     "day failed: https://imc.ie/film-times/newtownards/29-12-2026#dateD 520 https://imc.ie/film-times/newtownards/29-12-2026#dateD",
-    "page failed: advance 520 https://imc.ie/advance-bookings/newtownards/",
-    "page failed: kids 520 https://imc.ie/kids-club/newtownards/",
+    "advance: 1 films parsed",
+    "kids: 2 films parsed",
     "luxx: 0 films parsed",
-    "booking pages read: 4 (Wed, Sun)",
+    "booking pages read: 6 (Wed, Sun)",
     "prices: 10 ticket types, 2 bundles, 8 products",
-    "kept previous comingSoon",
-    "kept previous kidsClub",
+    "kept previous today",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC,G · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
   "prices": {
@@ -1656,6 +1543,7 @@
         "name": "Kids Club",
         "price": "£3.40",
         "days": [
+          "Sat",
           "Sun"
         ],
         "seenOn": [
@@ -1666,6 +1554,7 @@
         "name": "Kids Club Adult",
         "price": "£3.40",
         "days": [
+          "Sat",
           "Sun"
         ],
         "seenOn": [
@@ -1676,6 +1565,7 @@
         "name": "Kids Club Meal Deal",
         "price": "£7.50",
         "days": [
+          "Sat",
           "Sun"
         ],
         "seenOn": [
@@ -1720,12 +1610,13 @@
         "image": "https://booking.imc.ie/Booking/Images/products/FLEXI.jpg",
         "days": [
           "Wed",
-          "Sun"
+          "Sun",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
-          "kids"
+          "kids",
+          "matinee"
         ],
         "file": "data/products/flexi.jpg"
       },
@@ -1735,12 +1626,13 @@
         "image": "https://booking.imc.ie/Booking/Images/products/MALTESERS.jpg",
         "days": [
           "Wed",
-          "Sun"
+          "Sun",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
-          "kids"
+          "kids",
+          "matinee"
         ],
         "file": "data/products/maltesers.jpg"
       },
@@ -1750,12 +1642,13 @@
         "image": "https://booking.imc.ie/Booking/Images/products/MINSTRELS.jpg",
         "days": [
           "Wed",
-          "Sun"
+          "Sun",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
-          "kids"
+          "kids",
+          "matinee"
         ],
         "file": "data/products/minstrels.jpg"
       },
@@ -1765,12 +1658,13 @@
         "image": "https://booking.imc.ie/Booking/Images/products/TTC.jpg",
         "days": [
           "Wed",
-          "Sun"
+          "Sun",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
-          "kids"
+          "kids",
+          "matinee"
         ],
         "file": "data/products/ttc.jpg"
       },
@@ -1780,12 +1674,13 @@
         "image": "https://booking.imc.ie/Booking/Images/products/COMBOTEST.jpg",
         "days": [
           "Wed",
-          "Sun"
+          "Sun",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
-          "kids"
+          "kids",
+          "matinee"
         ],
         "file": "data/products/combotest.jpg"
       },
@@ -1795,12 +1690,13 @@
         "image": "https://booking.imc.ie/Booking/Images/products/LCCC.jpg",
         "days": [
           "Wed",
-          "Sun"
+          "Sun",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
-          "kids"
+          "kids",
+          "matinee"
         ],
         "file": "data/products/lccc.jpg"
       },
@@ -1810,12 +1706,13 @@
         "image": "https://booking.imc.ie/Booking/Images/products/ONKT.jpg",
         "days": [
           "Wed",
-          "Sun"
+          "Sun",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
-          "kids"
+          "kids",
+          "matinee"
         ],
         "file": "data/products/onkt.jpg"
       },
@@ -1825,23 +1722,24 @@
         "image": "https://booking.imc.ie/Booking/Images/products/SCON.jpg",
         "days": [
           "Wed",
-          "Sun"
+          "Sun",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
-          "kids"
+          "kids",
+          "matinee"
         ],
         "file": "data/products/scon.jpg"
       }
     ],
-    "checked": "2026-12-22T20:28:22.309Z",
+    "checked": "2026-12-22T22:02:50.995Z",
     "sampledDays": [
       "Wed",
       "Sun"
     ]
   },
-  "checked": "2026-12-22T20:28:28.417Z",
+  "checked": "2026-12-22T22:02:59.176Z",
   "blocked": false,
   "ratings": {
     "bbfc": {
