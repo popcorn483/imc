@@ -20,6 +20,7 @@ const rec = (await soft("data/recommended.json")) || { items: [] };
 const trl = (await soft("data/trailers.json")) || {};
 const dur = (await soft("data/durations.json")) || {};
 const tsafe = (await soft("data/trailer-safety.json")) || {};
+const ukrel = (await soft("data/releases.json")) || { items: [] };
 const foyer = (await soft(`data/foyer/${SITE}.json`, "foyer-settings")) || (await soft(`data/foyer/${SITE}.json`)) || {};
 
 const now = new Date(), today = now.toISOString().slice(0, 10), since = new Date(now - DAYS * 864e5);
@@ -116,37 +117,43 @@ const certBadge = (c) => { c = String(c || "TBC").toUpperCase(); const col = { U
 const row = (title, meta, body, cert) => `<tr><td style="padding:12px 14px;border-bottom:1px solid #e6e8f0;vertical-align:top"><div style="font-weight:800;font-size:15px;color:#101436">${cert !== undefined ? certBadge(cert) : ""}${esc(title)}</div><div style="color:#667;font-size:12.5px;margin:2px 0 6px">${meta}</div>${body}</td></tr>`;
 const section = (h, sub, rows, empty) => `<h2 style="font-size:18px;color:#101436;margin:26px 0 4px">${h}</h2><p style="color:#556;font-size:13px;margin:0 0 8px">${sub}</p>` +
   (rows.length ? `<table style="width:100%;border-collapse:collapse;background:#fff;border:1px solid #e6e8f0;border-radius:8px">${rows.join("")}</table>` : `<p style="color:#889;font-size:13px;font-style:italic">${empty}</p>`);
+const ukBy = new Map(); for (const r of ukrel.items || []) if (r.t && r.d) { const k = tnorm(r.t); if (!ukBy.has(k)) ukBy.set(k, r.d); }
+const ukDate = (f) => ukBy.get(tnorm(f.title)) || f.releaseDate || "";
+const dayY = (d) => d ? new Date(d.slice(0, 10) + "T12:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }) : "";
+const ukTxt = (f) => ukDate(f) ? "UK release " + dayY(ukDate(f)) : "UK release date TBC";
 const rel = (f) => f.releaseDate && f.releaseDate >= today ? "Opens " + day(f.releaseDate) : f.sessions.some((d) => d >= today) ? "Showing now" : "";
 
 const stOf = (f) => st.find((x) => x.f === f) || {};
 const rowF = (f, meta, body) => row(f.title, meta, body, f.cert || "TBC");
-const s1 = noFile.map(({ f, cur, curTitle, best, isNew, none }) => rowF(f, [rel(f), false, isNew && "<b style='color:#c0392b'>New trailer this week</b>"].filter(Boolean).join(" · "),
-  none ? `<div style="font-size:13px;color:#a33">No trailer found yet: not on the TVs until there is one.</div>` :
-  (best ? `<div style="font-size:13px;margin-bottom:6px">Newest official trailer: ${esc(best.title)} <span style="color:#889">(${esc(best.dist || "")}, ${day(best.published)})</span></div>${btn(yt(best.id), "Watch / download")}` : "") +
-  (cur ? `<div style="font-size:13px;margin:${best ? "10px" : "0"} 0 6px">${stOf(f).on ? "Playing on the TVs from YouTube" : "YouTube trailer, <b style='color:#a33'>not playing: " + esc(stOf(f).why || "") + "</b>"}: ${esc(curTitle || "trailer")}</div>${btn(yt(cur), best ? "Current YouTube trailer" : "Watch / download")}` : "")));
-const s2 = updated.map(({ f, x, files, len }) => rowF(f, [rel(f), `${esc(x.dist || "")} · released ${day(x.published)}`].filter(Boolean).join(" · "),
+const mini = (href, label, strong) => `<a href="${esc(href)}" style="display:inline-block;margin:2px 0 2px 4px;padding:3px 9px;border-radius:5px;border:1.5px solid #0a1f5c;background:${strong ? "#ffd84a" : "#ffffff"};color:#0a1f5c;font:700 12px Arial,sans-serif;text-decoration:underline;white-space:nowrap">▶ ${esc(label)}</a>`;
+const s1rows = noFile.map(({ f, cur, best, isNew, none }) => { const so = stOf(f);
+  return `<tr><td style="padding:8px 10px;border-bottom:1px solid #eef0f5;vertical-align:top">${certBadge(f.cert || "TBC")}<b style="color:#101436;font-size:13.5px">${esc(f.title)}</b>${isNew ? ` <span style="color:#c0392b;font-size:11px;font-weight:800">NEW TRAILER</span>` : ""}
+    <div style="font-size:11.5px;color:#778;margin:2px 0 0 40px">${esc(ukTxt(f))} · <span style="color:${so.on ? "#1a7a35" : "#a33"}">${so.on ? "playing from YouTube" : "not playing" + (so.why ? ": " + esc(so.why.replace(/:.*$/, "")) : "")}</span></div></td>
+    <td style="padding:8px 10px;border-bottom:1px solid #eef0f5;text-align:right;vertical-align:top">${none ? `<span style="font-size:12px;color:#a33">No trailer yet</span>` : (best ? mini(yt(best.id), "Newest trailer", true) : "") + (cur ? mini(yt(cur), best ? "TV trailer" : "Trailer", !best) : "")}</td></tr>`; });
+const s1 = s1rows.length ? [`<tr><td colspan="2" style="padding:0"></td></tr>${s1rows.join("")}`] : [];
+const s2 = updated.map(({ f, x, files, len }) => rowF(f, [esc(ukTxt(f)), `${esc(x.dist || "")} · released ${day(x.published)}`].filter(Boolean).join(" · "),
   `<div style="font-size:13px;margin-bottom:6px">New: <b>${esc(x.title)}</b>${len ? ` (${Math.floor(len / 60)}:${String(len % 60).padStart(2, "0")})` : ""}</div><div style="font-size:12.5px;color:#667;margin-bottom:6px">In the trailers folder now: ${files.map((d) => esc(d.name)).join("; ")}</div>${btn(yt(x.id), "Watch / download")}`));
 const stars = (w) => /^\[/.test(w) ? "bleeped word" : w.replace(/^(.).*(.)$/, (m, a, b) => a + "*".repeat(Math.max(1, m.length - 2)) + b);
-const s4 = flagged.map(({ f, id, s }) => rowF(f, [rel(f), false].filter(Boolean).join(" · "),
+const s4 = flagged.map(({ f, id, s }) => rowF(f, [esc(ukTxt(f))].filter(Boolean).join(" · "),
   `<div style="font-size:13px;color:#a33;margin-bottom:6px">${s.age ? "Age-restricted on YouTube. " : ""}${(s.swears || []).length ? "Strong language in the captions: " + esc(s.swears.map(stars).join(", ")) : ""}</div><div style="font-size:12.5px;color:#667;margin-bottom:6px">Not playing on the TVs. Find a clean (all-audiences) trailer and put it in the IMC TRAILERS folder, or approve this one in the hub if you've watched it and it's fine.</div>${btn(yt(id), "Check this trailer")}`));
-const tvRow = (x) => `<tr><td style="padding:7px 10px;border-bottom:1px solid #eef0f5;font-size:13.5px">${certBadge(x.f.cert || "TBC")}<b style="color:#101436">${esc(x.f.title)}</b></td><td style="padding:7px 10px;border-bottom:1px solid #eef0f5;font-size:12.5px;color:${x.on ? "#1a7a35" : "#a33"};text-align:right">${esc(x.on ? x.src : x.why)}</td></tr>`;
+const tvRow = (x) => `<tr><td style="padding:7px 10px;border-bottom:1px solid #eef0f5;font-size:13.5px">${certBadge(x.f.cert || "TBC")}<b style="color:#101436">${esc(x.f.title)}</b><div style="font-size:11.5px;color:#778;margin:2px 0 0 40px">${esc(ukTxt(x.f))}</div></td><td style="padding:7px 10px;border-bottom:1px solid #eef0f5;font-size:12.5px;color:${x.on ? "#1a7a35" : "#a33"};text-align:right">${esc(x.on ? x.src : x.why)}</td></tr>`;
 const tvTable = (h, list, col) => `<div style="font-weight:800;font-size:14px;color:${col};margin:12px 0 4px">${h} (${list.length})</div>` + (list.length ? `<table style="width:100%;border-collapse:collapse;background:#fff;border:1px solid #e6e8f0">${list.map(tvRow).join("")}</table>` : `<p style="color:#889;font-size:13px;font-style:italic;margin:0">None</p>`);
 const s0 = tvTable("✅ Playing on the foyer TVs", playing, "#1a7a35") + tvTable("⛔ Not playing", notPlaying, "#a33");
-const s3 = notOnTv.slice(0, 15).map((x) => row(x.film || x.title, [x.releaseDate ? "Opens " + day(x.releaseDate) : esc(x.release || ""), esc(x.dist || ""), "released " + day(x.published)].filter(Boolean).join(" · "),
+const s3 = notOnTv.slice(0, 15).map((x) => row(x.film || x.title, [esc(ukBy.get(tnorm(x.film || x.title)) ? "UK release " + dayY(ukBy.get(tnorm(x.film || x.title))) : x.releaseDate ? "UK release " + dayY(x.releaseDate) : x.release || ""), esc(x.dist || ""), "released " + day(x.published)].filter(Boolean).join(" · "),
   `<div style="font-size:13px;margin-bottom:6px">${esc(x.title)}</div>${btn(yt(x.id), "Watch")}`));
 const html = `<div style="font-family:Segoe UI,Arial,sans-serif;max-width:680px;margin:0 auto;background:#f5f6fa;padding:20px;color:#223">
 <div style="background:linear-gradient(135deg,#0a1f5c,#1557c0);color:#fff;border-radius:10px;padding:18px 20px"><div style="font-size:12px;letter-spacing:.2em;color:#ffd84a;font-weight:700">IMC ENNISKILLEN · FOYER TVS</div><div style="font-size:22px;font-weight:800;margin-top:4px">Weekly trailer check</div><div style="font-size:13px;opacity:.85;margin-top:2px">${when}</div></div>
 <p style="font-size:14px;margin:16px 0 0">${noFile.length} film${noFile.length === 1 ? "" : "s"} on the TVs with no trailer file, ${updated.length} updated trailer${updated.length === 1 ? "" : "s"} this week, and ${notOnTv.length} new trailer${notOnTv.length === 1 ? "" : "s"} for films not on the TVs yet.</p>
 <h2 style="font-size:18px;color:#101436;margin:26px 0 4px">What's on the foyer TVs</h2><p style="color:#556;font-size:13px;margin:0 0 4px">Every film showing or coming soon, with its BBFC certificate. Only U, PG, 12A and 12 trailers play in the foyer.</p>${s0}
-${section("1. Films with no trailer in the IMC Trailers folder", "These play from YouTube on the TVs (or not at all). Download the trailer and put it in the IMC TRAILERS folder so it plays reliably.", s1, "Every film on the TVs has a trailer file. 🎉")}
+${section("1. Films with no trailer in the IMC Trailers folder", "Download the trailer and put it in the IMC TRAILERS folder so it plays reliably. “Newest trailer” is the latest official one; “TV trailer” is what the TVs use now.", s1, "Every film on the TVs has a trailer file. 🎉")}
 ${section("2. Updated trailers this week", "A new official trailer came out for a film you already have a file for. Swap the file if the new one is better.", s2, "No new trailers this week for films you already have files for.")}
 ${flagged.length ? section("⚠ Trailers kept off the TVs for children's safety", "YouTube age-restricts these, or their captions contain strong language, so the TVs skip them.", s4, "") : ""}
 ${section("3. New trailers for films not on the TVs yet", "Released this week by UK distributors, for films that aren't on IMC's listings yet. Useful if you're adding them as extras.", s3, "None this week.")}
 <p style="font-size:11.5px;color:#889;margin-top:24px">Trailer files are checked against the list the foyer PC last sent to the hub (${esc(day((foyer.updated || "").slice(0, 10)) || "unknown")}). Red-band trailers are left out, and trailers are checked for age restrictions and strong language. Sent automatically each week by the IMC hub.</p></div>`;
 const text = [`IMC Enniskillen foyer TVs: weekly trailer check (${when})`, "",
-  "PLAYING ON THE FOYER TVS", ...(playing.length ? playing.map((x) => `- [${x.f.cert || "TBC"}] ${x.f.title} (${x.src})`) : ["- none"]), "",
-  "NOT PLAYING", ...(notPlaying.length ? notPlaying.map((x) => `- [${x.f.cert || "TBC"}] ${x.f.title}: ${x.why}`) : ["- none"]), "",
-  "1. FILMS WITH NO TRAILER IN THE IMC TRAILERS FOLDER", ...(noFile.length ? noFile.map(({ f, cur, best, none }) => `- [${f.cert || "TBC"}] ${f.title}${rel(f) ? " (" + rel(f) + ")" : ""}: ${none ? "no trailer found yet" : [best && "newest official " + yt(best.id), cur && (stOf(f).on ? "playing on the TVs from YouTube " : "YouTube (not playing: " + stOf(f).why + ") ") + yt(cur)].filter(Boolean).join(" | ")}`) : ["- none"]), "",
+  "PLAYING ON THE FOYER TVS", ...(playing.length ? playing.map((x) => `- [${x.f.cert || "TBC"}] ${x.f.title} (${x.src}; ${ukTxt(x.f)})`) : ["- none"]), "",
+  "NOT PLAYING", ...(notPlaying.length ? notPlaying.map((x) => `- [${x.f.cert || "TBC"}] ${x.f.title} (${ukTxt(x.f)}): ${x.why}`) : ["- none"]), "",
+  "1. FILMS WITH NO TRAILER IN THE IMC TRAILERS FOLDER", ...(noFile.length ? noFile.map(({ f, cur, best, none }) => `- [${f.cert || "TBC"}] ${f.title} (${ukTxt(f)}): ${none ? "no trailer found yet" : [best && "newest official " + yt(best.id), cur && (stOf(f).on ? "playing on the TVs from YouTube " : "YouTube (not playing: " + stOf(f).why + ") ") + yt(cur)].filter(Boolean).join(" | ")}`) : ["- none"]), "",
   "2. UPDATED TRAILERS THIS WEEK", ...(updated.length ? updated.map(({ f, x }) => `- ${f.title}: ${x.title} ${yt(x.id)}`) : ["- none"]), "",
   ...(flagged.length ? ["KEPT OFF THE TVS FOR CHILDREN'S SAFETY", ...flagged.map(({ f, id, s }) => `- ${f.title}: ${s.age ? "age-restricted; " : ""}${(s.swears || []).map(stars).join(", ")} ${yt(id)}`), ""] : []),
   "3. NEW TRAILERS FOR FILMS NOT ON THE TVS YET", ...(notOnTv.length ? notOnTv.slice(0, 15).map((x) => `- ${x.film || x.title}: ${x.title} ${yt(x.id)}`) : ["- none"])].join("\n");
