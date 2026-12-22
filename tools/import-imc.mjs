@@ -676,6 +676,44 @@ try {
   }
   await fs.writeFile(file, JSON.stringify(known));
   console.log(`durations: ${Object.keys(known).length} known, ${n} looked up`);
+  // child safety for the foyer TVs (children watch them): for each trailer, whether YouTube age-restricts it, and any strong
+  // language in its captions (YouTube's own auto-captions show bleeped swearing as "[ __ ]", which counts too).
+  // Saved in data/trailer-safety.json: { id: { age, swears:[words], caps, checked } }. The foyer won't play a flagged trailer
+  // unless the trailer is approved in the hub. Rechecked every 30 days (captions can arrive after upload).
+  try {
+    const sf = path.join(OUT, "trailer-safety.json"), safe = await fs.readFile(sf, "utf8").then(JSON.parse).catch(() => ({}));
+    const SW = /\b(f+u+c+k\w*|motherf\w*|shit\w*|bullshit\w*|c+u+n+t\w*|bitch\w*|bastard\w*|asshole\w*|arsehole\w*|prick\w*|wank\w*|twat\w*|bollocks|goddamn\w*|god damn|son of a bitch|slut\w*|whore\w*|piss(ed|ing)? off|dickhead\w*)\b|\[\s*_+\s*\]/gi;
+    let c = 0;
+    for (const id of ids) {
+      const had = safe[id];
+      if (had && had.checked && (Date.now() - new Date(had.checked)) < 30 * 864e5) continue;
+      if (c >= 60) break;
+      c++; await sleep(600);
+      try {
+        const r = await fetch(`https://www.youtube.com/watch?v=${id}&hl=en&gl=GB`, { headers: { "user-agent": UA, "accept-language": "en-GB,en;q=0.9" } });
+        if (!r.ok) continue;
+        const h = await r.text();
+        const play = (/"playabilityStatus":\{"status":"(\w+)"(?:,"reason":"([^"]*)")?/.exec(h) || []);
+        const age = /"isFamilySafe":false/.test(h) || /AGE_VERIFICATION|AGE_CHECK|age-restricted|Sign in to confirm your age/i.test(play[2] || "") || /"status":"AGE_CHECK_REQUIRED"/.test(h);
+        let caps = false, swears = [];
+        const m = /"captionTracks":(\[.*?\])/.exec(h);
+        if (m) {
+          let tracks = []; try { tracks = JSON.parse(m[1].replace(/\\u0026/g, "&")); } catch {}
+          const tr = tracks.find((t) => /^en/.test(t.languageCode) && t.kind !== "asr") || tracks.find((t) => /^en/.test(t.languageCode)) || tracks[0];
+          if (tr && tr.baseUrl) {
+            const j = await fetch(tr.baseUrl.replace(/\\u0026/g, "&") + "&fmt=json3", { headers: { "user-agent": UA } }).then((x) => (x.ok ? x.json() : null)).catch(() => null);
+            const text = ((j && j.events) || []).map((e) => (e.segs || []).map((x) => x.utf8 || "").join("")).join(" ");
+            if (text.trim()) { caps = true; swears = [...new Set((text.match(SW) || []).map((w) => w.toLowerCase().replace(/\s+/g, " ")))]; }
+          }
+        }
+        safe[id] = { age, swears, caps, checked: new Date().toISOString() };
+      } catch {}
+    }
+    for (const id of Object.keys(safe)) if (!ids.has(id)) delete safe[id];
+    await fs.writeFile(sf, JSON.stringify(safe));
+    const bad = Object.entries(safe).filter(([, v]) => v.age || (v.swears || []).length);
+    console.log(`trailer safety: ${c} checked, ${Object.values(safe).filter((v) => v.caps).length} with captions, ${bad.length} flagged: ${bad.map(([k, v]) => k + (v.age ? " age" : "") + ((v.swears || []).length ? " [" + v.swears.join(", ") + "]" : "")).join("; ")}`);
+  } catch (e) { console.log("trailer safety failed: " + e.message); }
 } catch (e) { console.log("durations failed: " + e.message); }
 // cinema building photos from imc.ie's cinema list (used for LUXX and "visit us" designs): data/sites/<id>.<ext>
 const SITE_PICS = {};
