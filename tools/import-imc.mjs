@@ -592,12 +592,17 @@ for (const cin of CINEMAS) {
   }
   await fs.mkdir(dir, { recursive: true });
   let added = 0;
+  const topFile = path.join(dir, "topped.json"), topped = new Set(await fs.readFile(topFile, "utf8").then(JSON.parse).catch(() => []));
   const grab = async (url) => { try { const r = await fetch(url, { headers: { "user-agent": UA } }); if (!r.ok) return null; const b = Buffer.from(await r.arrayBuffer()); return b.length > 6000 ? b : null; } catch { return null; } };
   for (const id of ids) {
-    if (idx[id] && idx[id].length) continue;
-    const files = [];
-    const tries = [["maxresdefault", "sddefault", "hqdefault"], ["maxres1", "sd1"], ["maxres2", "sd2"]];
-    for (let n = 0; n < (relOnly.has(id) ? 2 : tries.length); n++) {
+    // IMC films get a third frame from inside the trailer (for the editor's scene layouts); older entries are topped up once
+    const want = relOnly.has(id) ? 2 : 4, have = (idx[id] || []).length;
+    if (have && (have >= want || topped.has(id))) continue;
+    const files = [...(idx[id] || [])];
+    const tries = [["maxresdefault", "sddefault", "hqdefault"], ["maxres1", "sd1"], ["maxres2", "sd2"], ["maxres3", "sd3"]];
+    if (have) topped.add(id);
+    for (let n = 0; n < want; n++) {
+      if (files.some((x) => x.endsWith(`/${id}-${n}.jpg`))) continue;
       for (const name of tries[n]) { const b = await grab(`https://i.ytimg.com/vi/${id}/${name}.jpg`); if (b) { const f = `${id}-${n}.jpg`; await fs.writeFile(path.join(dir, f), b); files.push(`${OUT}/stills/${f}`); break; } }
       await sleep(150);
     }
@@ -605,6 +610,7 @@ for (const cin of CINEMAS) {
   }
   for (const id of Object.keys(idx)) if (!ids.has(id)) { for (const f of idx[id]) await fs.rm(path.join(dir, path.basename(f)), { force: true }); delete idx[id]; }
   await fs.writeFile(idxFile, JSON.stringify(idx, null, 1));
+  await fs.writeFile(topFile, JSON.stringify([...topped].filter((id) => ids.has(id))));
   console.log(`stills: ${ids.size} trailers, ${added} newly saved`);
 }
 // posters from IMDb for films on the UK release calendar that aren't at IMC yet, so the editor's film reel can show them.
