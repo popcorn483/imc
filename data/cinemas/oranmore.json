@@ -2,7 +2,7 @@
   "id": "oranmore",
   "cinema": "IMC Oranmore",
   "source": "https://imc.ie/galway-oranmore",
-  "updated": "2026-12-22T22:17:39.558Z",
+  "updated": "2026-12-23T17:05:06.635Z",
   "today": [
     {
       "certSystem": "ifco",
@@ -19,17 +19,33 @@
       "director": "Joe Russo, Anthony Russo",
       "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
       "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "times": [
+        "16:30",
         "20:00"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=79775",
+      "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=79776",
       "sessions": [
         {
-          "day": "Tue 22 December",
-          "date": "2026-12-22",
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "16:30",
+          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=79776",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "new",
+            "matinee",
+            "seating-standard",
+            "screen-galactic"
+          ]
+        },
+        {
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
           "time": "20:00",
-          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=79775",
+          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=79777",
           "luxx": false,
           "screen": "2",
           "threeD": false,
@@ -49,31 +65,61 @@
     {
       "certSystem": "ifco",
       "certFile": "12A",
-      "title": "Dune: Part Three",
+      "title": "Avengers: Doomsday",
       "luxx": false,
       "sensory": false,
       "status": null,
-      "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
+      "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
       "cert": "12A",
-      "runtime": 150,
-      "release": "December 15, 2026",
-      "releaseDate": "2026-12-15",
-      "director": "Denis Villeneuve",
-      "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
-      "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
-      "date": "2026-12-22",
+      "runtime": 165,
+      "release": "December 16, 2026",
+      "releaseDate": "2026-12-16",
+      "director": "Joe Russo, Anthony Russo",
+      "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+      "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+      "date": "2026-12-23",
       "times": [
-        "19:30"
+        "17:30",
+        "18:20",
+        "19:15"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=80988",
+      "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81006",
       "sessions": [
         {
-          "day": "Tue 22 December",
-          "date": "2026-12-22",
-          "time": "19:30",
-          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=80988",
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "17:30",
+          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81006",
           "luxx": false,
-          "screen": "3",
+          "screen": "6",
+          "threeD": false,
+          "tags": [
+            "released",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "18:20",
+          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=80971",
+          "luxx": false,
+          "screen": "5",
+          "threeD": false,
+          "tags": [
+            "released",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "19:15",
+          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=79791",
+          "luxx": false,
+          "screen": "4",
           "threeD": false,
           "tags": [
             "released",
@@ -82,8 +128,8 @@
           ]
         }
       ],
-      "slug": "dune-part-three",
-      "posterFile": "data/posters/dune-part-three.jpg",
+      "slug": "avengers-doomsday",
+      "posterFile": "data/posters/avengers-doomsday.jpg",
       "certIcon": "data/ratings/ifco-12A.svg",
       "certLogo": "data/ratings/ifco-IFCO.svg"
     },
@@ -93,7 +139,7 @@
       "title": "Dune: Part Three",
       "luxx": true,
       "sensory": false,
-      "status": "New Release",
+      "status": null,
       "poster": "https://media.imc.ie/wp-content/uploads/posters/115415.jpg",
       "cert": "12A",
       "runtime": 150,
@@ -102,22 +148,37 @@
       "director": "Denis Villeneuve",
       "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
       "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "times": [
+        "16:55",
         "20:10"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=80041",
+      "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=80042",
       "sessions": [
         {
-          "day": "Tue 22 December",
-          "date": "2026-12-22",
-          "time": "20:10",
-          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=80041",
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "16:55",
+          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=80042",
           "luxx": true,
           "screen": "1",
           "threeD": false,
           "tags": [
-            "new",
+            "released",
+            "matinee",
+            "seating-lux"
+          ]
+        },
+        {
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "20:10",
+          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=80043",
+          "luxx": true,
+          "screen": "1",
+          "threeD": false,
+          "tags": [
+            "released",
             "evening",
             "seating-lux"
           ]
@@ -143,17 +204,17 @@
       "director": "John Hamburg",
       "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
       "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "times": [
         "20:45"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81003",
+      "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81007",
       "sessions": [
         {
-          "day": "Tue 22 December",
-          "date": "2026-12-22",
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
           "time": "20:45",
-          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81003",
+          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81007",
           "luxx": false,
           "screen": "6",
           "threeD": false,
@@ -168,14 +229,270 @@
       "posterFile": "data/posters/focker-in-law.jpg",
       "certIcon": "data/ratings/ifco-12A.svg",
       "certLogo": "data/ratings/ifco-IFCO.svg"
+    },
+    {
+      "certSystem": "ifco",
+      "certFile": "12A",
+      "title": "Jumanji: Open World",
+      "luxx": false,
+      "sensory": false,
+      "status": "New Release",
+      "poster": "https://media.imc.ie/wp-content/uploads/posters/112571.jpg",
+      "cert": "12A",
+      "runtime": 130,
+      "release": "December 23, 2026",
+      "releaseDate": "2026-12-23",
+      "director": "Jake Kasdan",
+      "synopsis": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
+      "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
+      "date": "2026-12-23",
+      "times": [
+        "17:35",
+        "20:15"
+      ],
+      "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=80746",
+      "sessions": [
+        {
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "17:35",
+          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=80746",
+          "luxx": false,
+          "screen": "3",
+          "threeD": false,
+          "tags": [
+            "new",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "20:15",
+          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=80747",
+          "luxx": false,
+          "screen": "3",
+          "threeD": false,
+          "tags": [
+            "new",
+            "evening",
+            "seating-standard"
+          ]
+        }
+      ],
+      "slug": "jumanji-open-world",
+      "posterFile": "data/posters/jumanji-open-world.jpg",
+      "certIcon": "data/ratings/ifco-12A.svg",
+      "certLogo": "data/ratings/ifco-IFCO.svg"
     }
   ],
   "days": [
     {
-      "label": "Tue 22 Dec",
-      "url": "https://imc.ie/film-times/galway-oranmore/22-12-2026#dateD",
-      "date": "2026-12-22",
+      "label": "Wed 23 Dec",
+      "url": "https://imc.ie/film-times/galway-oranmore/23-12-2026#dateD",
+      "date": "2026-12-23",
       "films": [
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Avengers Doomsday Galactic",
+          "luxx": false,
+          "sensory": false,
+          "status": "New Release",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/115411.jpg",
+          "cert": "12A",
+          "runtime": 165,
+          "release": "December 16, 2026",
+          "releaseDate": "2026-12-16",
+          "director": "Joe Russo, Anthony Russo",
+          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+          "date": "2026-12-23",
+          "times": [
+            "16:30",
+            "20:00"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=79776",
+          "sessions": [
+            {
+              "day": "Wed 23 December",
+              "date": "2026-12-23",
+              "time": "16:30",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=79776",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard",
+                "screen-galactic"
+              ]
+            },
+            {
+              "day": "Wed 23 December",
+              "date": "2026-12-23",
+              "time": "20:00",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=79777",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard",
+                "screen-galactic"
+              ]
+            }
+          ],
+          "slug": "avengers-doomsday-galactic",
+          "posterFile": "data/posters/avengers-doomsday-galactic.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Avengers: Doomsday",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
+          "cert": "12A",
+          "runtime": 165,
+          "release": "December 16, 2026",
+          "releaseDate": "2026-12-16",
+          "director": "Joe Russo, Anthony Russo",
+          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+          "date": "2026-12-23",
+          "times": [
+            "15:45",
+            "17:30",
+            "18:20",
+            "19:15"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=79790",
+          "sessions": [
+            {
+              "day": "Wed 23 December",
+              "date": "2026-12-23",
+              "time": "15:45",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=79790",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 23 December",
+              "date": "2026-12-23",
+              "time": "17:30",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81006",
+              "luxx": false,
+              "screen": "6",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 23 December",
+              "date": "2026-12-23",
+              "time": "18:20",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=80971",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 23 December",
+              "date": "2026-12-23",
+              "time": "19:15",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=79791",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "avengers-doomsday",
+          "posterFile": "data/posters/avengers-doomsday.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Dune: Part Three",
+          "luxx": true,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/115415.jpg",
+          "cert": "12A",
+          "runtime": 150,
+          "release": "December 15, 2026",
+          "releaseDate": "2026-12-15",
+          "director": "Denis Villeneuve",
+          "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+          "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+          "date": "2026-12-23",
+          "times": [
+            "16:55",
+            "20:10"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=80042",
+          "sessions": [
+            {
+              "day": "Wed 23 December",
+              "date": "2026-12-23",
+              "time": "16:55",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=80042",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Wed 23 December",
+              "date": "2026-12-23",
+              "time": "20:10",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=80043",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-lux"
+              ]
+            }
+          ],
+          "slug": "dune-part-three",
+          "posterFile": "data/posters/dune-part-three.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
         {
           "certSystem": "ifco",
           "certFile": "12A",
@@ -191,17 +508,17 @@
           "director": "John Hamburg",
           "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
           "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "times": [
             "20:45"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81003",
+          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81007",
           "sessions": [
             {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
+              "day": "Wed 23 December",
+              "date": "2026-12-23",
               "time": "20:45",
-              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81003",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81007",
               "luxx": false,
               "screen": "6",
               "threeD": false,
@@ -216,6 +533,62 @@
           "posterFile": "data/posters/focker-in-law.jpg",
           "certIcon": "data/ratings/ifco-12A.svg",
           "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Jumanji: Open World",
+          "luxx": false,
+          "sensory": false,
+          "status": "New Release",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112571.jpg",
+          "cert": "12A",
+          "runtime": 130,
+          "release": "December 23, 2026",
+          "releaseDate": "2026-12-23",
+          "director": "Jake Kasdan",
+          "synopsis": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
+          "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
+          "date": "2026-12-23",
+          "times": [
+            "17:35",
+            "20:15"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=80746",
+          "sessions": [
+            {
+              "day": "Wed 23 December",
+              "date": "2026-12-23",
+              "time": "17:35",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=80746",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 23 December",
+              "date": "2026-12-23",
+              "time": "20:15",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=80747",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "jumanji-open-world",
+          "posterFile": "data/posters/jumanji-open-world.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
         }
       ]
     },
@@ -223,6 +596,12 @@
       "label": "Thu 24 Dec",
       "url": "https://imc.ie/film-times/galway-oranmore/24-12-2026#dateD",
       "date": "2026-12-24",
+      "films": []
+    },
+    {
+      "label": "Fri 25 Dec",
+      "url": "https://imc.ie/film-times/galway-oranmore/25-12-2026#dateD",
+      "date": "2026-12-25",
       "films": []
     },
     {
@@ -514,7 +893,7 @@
           "title": "Jumanji: Open World",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/112571.jpg",
           "cert": "12A",
           "runtime": 130,
@@ -542,6 +921,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -555,6 +935,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -568,6 +949,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -581,6 +963,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -594,6 +977,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -610,7 +994,7 @@
           "title": "THE ANGRY BIRDS MOVIE 3",
           "luxx": false,
           "sensory": false,
-          "status": "New Release",
+          "status": "Coming Soon",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/112582.jpg",
           "cert": "G",
           "runtime": 98,
@@ -636,7 +1020,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "new",
+                "advance",
                 "evening",
                 "seating-standard"
               ]
@@ -650,7 +1034,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "new",
+                "advance",
                 "evening",
                 "seating-standard"
               ]
@@ -664,7 +1048,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "new",
+                "advance",
                 "evening",
                 "seating-standard"
               ]
@@ -714,6 +1098,427 @@
           ],
           "slug": "the-cat-in-the-hat",
           "posterFile": "data/posters/the-cat-in-the-hat.jpg",
+          "certIcon": "data/ratings/ifco-G.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        }
+      ]
+    },
+    {
+      "label": "Mon 28 Dec",
+      "url": "https://imc.ie/film-times/galway-oranmore/28-12-2026#dateD",
+      "date": "2026-12-28",
+      "films": [
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Avengers Doomsday Galactic",
+          "luxx": false,
+          "sensory": false,
+          "status": "New Release",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/115411.jpg",
+          "cert": "12A",
+          "runtime": 165,
+          "release": "December 16, 2026",
+          "releaseDate": "2026-12-16",
+          "director": "Joe Russo, Anthony Russo",
+          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+          "date": "2026-12-28",
+          "times": [
+            "13:15",
+            "16:35",
+            "20:00"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81027",
+          "sessions": [
+            {
+              "day": "Mon 28 December",
+              "date": "2026-12-28",
+              "time": "13:15",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81027",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard",
+                "screen-galactic"
+              ]
+            },
+            {
+              "day": "Mon 28 December",
+              "date": "2026-12-28",
+              "time": "16:35",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81028",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard",
+                "screen-galactic"
+              ]
+            },
+            {
+              "day": "Mon 28 December",
+              "date": "2026-12-28",
+              "time": "20:00",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81029",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard",
+                "screen-galactic"
+              ]
+            }
+          ],
+          "slug": "avengers-doomsday-galactic",
+          "posterFile": "data/posters/avengers-doomsday-galactic.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Avengers: Doomsday",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
+          "cert": "12A",
+          "runtime": 165,
+          "release": "December 16, 2026",
+          "releaseDate": "2026-12-16",
+          "director": "Joe Russo, Anthony Russo",
+          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+          "date": "2026-12-28",
+          "times": [
+            "15:45",
+            "18:30",
+            "19:15"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81023",
+          "sessions": [
+            {
+              "day": "Mon 28 December",
+              "date": "2026-12-28",
+              "time": "15:45",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81023",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Mon 28 December",
+              "date": "2026-12-28",
+              "time": "18:30",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81068",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Mon 28 December",
+              "date": "2026-12-28",
+              "time": "19:15",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81022",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "avengers-doomsday",
+          "posterFile": "data/posters/avengers-doomsday.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Dune: Part Three",
+          "luxx": true,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/115415.jpg",
+          "cert": "12A",
+          "runtime": 150,
+          "release": "December 15, 2026",
+          "releaseDate": "2026-12-15",
+          "director": "Denis Villeneuve",
+          "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+          "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+          "date": "2026-12-28",
+          "times": [
+            "13:40",
+            "16:55",
+            "20:20"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81025",
+          "sessions": [
+            {
+              "day": "Mon 28 December",
+              "date": "2026-12-28",
+              "time": "13:40",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81025",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Mon 28 December",
+              "date": "2026-12-28",
+              "time": "16:55",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81026",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Mon 28 December",
+              "date": "2026-12-28",
+              "time": "20:20",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81024",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-lux"
+              ]
+            }
+          ],
+          "slug": "dune-part-three",
+          "posterFile": "data/posters/dune-part-three.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Focker-In-Law",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112607.jpg",
+          "cert": "12A",
+          "runtime": 106,
+          "release": "November 25, 2026",
+          "releaseDate": "2026-11-25",
+          "director": "John Hamburg",
+          "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
+          "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
+          "date": "2026-12-28",
+          "times": [
+            "19:45"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81074",
+          "sessions": [
+            {
+              "day": "Mon 28 December",
+              "date": "2026-12-28",
+              "time": "19:45",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81074",
+              "luxx": false,
+              "screen": "6",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "focker-in-law",
+          "posterFile": "data/posters/focker-in-law.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Jumanji: Open World",
+          "luxx": false,
+          "sensory": false,
+          "status": "New Release",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112571.jpg",
+          "cert": "12A",
+          "runtime": 130,
+          "release": "December 23, 2026",
+          "releaseDate": "2026-12-23",
+          "director": "Jake Kasdan",
+          "synopsis": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
+          "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
+          "date": "2026-12-28",
+          "times": [
+            "13:00",
+            "14:55",
+            "15:45",
+            "17:35",
+            "20:15"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81069",
+          "sessions": [
+            {
+              "day": "Mon 28 December",
+              "date": "2026-12-28",
+              "time": "13:00",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81069",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Mon 28 December",
+              "date": "2026-12-28",
+              "time": "14:55",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=80754",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Mon 28 December",
+              "date": "2026-12-28",
+              "time": "15:45",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81072",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Mon 28 December",
+              "date": "2026-12-28",
+              "time": "17:35",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=80755",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Mon 28 December",
+              "date": "2026-12-28",
+              "time": "20:15",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=80756",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "jumanji-open-world",
+          "posterFile": "data/posters/jumanji-open-world.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "G",
+          "title": "THE ANGRY BIRDS MOVIE 3",
+          "luxx": false,
+          "sensory": false,
+          "status": "Coming Soon",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112582.jpg",
+          "cert": "G",
+          "runtime": 98,
+          "release": "December 21, 2026",
+          "releaseDate": "2026-12-21",
+          "director": "John Rice",
+          "synopsis": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series.",
+          "trailer": "https://www.youtube.com/watch?v=a9DB_aUMzME",
+          "date": "2026-12-28",
+          "times": [
+            "14:45",
+            "17:15"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81070",
+          "sessions": [
+            {
+              "day": "Mon 28 December",
+              "date": "2026-12-28",
+              "time": "14:45",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81070",
+              "luxx": false,
+              "screen": "6",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Mon 28 December",
+              "date": "2026-12-28",
+              "time": "17:15",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81071",
+              "luxx": false,
+              "screen": "6",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "matinee",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "the-angry-birds-movie-3",
+          "posterFile": "data/posters/the-angry-birds-movie-3.jpg",
           "certIcon": "data/ratings/ifco-G.svg",
           "certLogo": "data/ratings/ifco-IFCO.svg"
         }
@@ -815,27 +1620,12 @@
           "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
           "date": "2026-12-29",
           "times": [
-            "12:15",
             "15:45",
             "18:30",
             "19:15"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81056",
+          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81031",
           "sessions": [
-            {
-              "day": "Tue 29 December",
-              "date": "2026-12-29",
-              "time": "12:15",
-              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81056",
-              "luxx": false,
-              "screen": "4",
-              "threeD": false,
-              "tags": [
-                "new",
-                "matinee",
-                "seating-standard"
-              ]
-            },
             {
               "day": "Tue 29 December",
               "date": "2026-12-29",
@@ -1002,7 +1792,7 @@
           "title": "Jumanji: Open World",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/112571.jpg",
           "cert": "12A",
           "runtime": 130,
@@ -1013,28 +1803,14 @@
           "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
           "date": "2026-12-29",
           "times": [
-            "12:15",
             "13:00",
             "14:55",
             "15:45",
             "17:35",
             "20:15"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=80757",
+          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81076",
           "sessions": [
-            {
-              "day": "Tue 29 December",
-              "date": "2026-12-29",
-              "time": "12:15",
-              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=80757",
-              "luxx": false,
-              "screen": "3",
-              "threeD": false,
-              "tags": [
-                "matinee",
-                "seating-standard"
-              ]
-            },
             {
               "day": "Tue 29 December",
               "date": "2026-12-29",
@@ -1044,6 +1820,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1057,6 +1834,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1070,6 +1848,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1083,6 +1862,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1096,6 +1876,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1112,7 +1893,7 @@
           "title": "THE ANGRY BIRDS MOVIE 3",
           "luxx": false,
           "sensory": false,
-          "status": "New Release",
+          "status": "Coming Soon",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/112582.jpg",
           "cert": "G",
           "runtime": 98,
@@ -1123,26 +1904,11 @@
           "trailer": "https://www.youtube.com/watch?v=a9DB_aUMzME",
           "date": "2026-12-29",
           "times": [
-            "12:25",
             "14:45",
             "17:15"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81080",
+          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81077",
           "sessions": [
-            {
-              "day": "Tue 29 December",
-              "date": "2026-12-29",
-              "time": "12:25",
-              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81080",
-              "luxx": false,
-              "screen": "6",
-              "threeD": false,
-              "tags": [
-                "new",
-                "matinee",
-                "seating-standard"
-              ]
-            },
             {
               "day": "Tue 29 December",
               "date": "2026-12-29",
@@ -1152,7 +1918,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "new",
+                "advance",
                 "matinee",
                 "seating-standard"
               ]
@@ -1166,7 +1932,428 @@
               "screen": "6",
               "threeD": false,
               "tags": [
+                "advance",
+                "matinee",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "the-angry-birds-movie-3",
+          "posterFile": "data/posters/the-angry-birds-movie-3.jpg",
+          "certIcon": "data/ratings/ifco-G.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        }
+      ]
+    },
+    {
+      "label": "Wed 30 Dec",
+      "url": "https://imc.ie/film-times/galway-oranmore/30-12-2026#dateD",
+      "date": "2026-12-30",
+      "films": [
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Avengers Doomsday Galactic",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/115411.jpg",
+          "cert": "12A",
+          "runtime": 165,
+          "release": "December 16, 2026",
+          "releaseDate": "2026-12-16",
+          "director": "Joe Russo, Anthony Russo",
+          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+          "date": "2026-12-30",
+          "times": [
+            "13:15",
+            "16:35",
+            "20:00"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81043",
+          "sessions": [
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "13:15",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81043",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard",
+                "screen-galactic"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "16:35",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81044",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard",
+                "screen-galactic"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "20:00",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81045",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard",
+                "screen-galactic"
+              ]
+            }
+          ],
+          "slug": "avengers-doomsday-galactic",
+          "posterFile": "data/posters/avengers-doomsday-galactic.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Avengers: Doomsday",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
+          "cert": "12A",
+          "runtime": 165,
+          "release": "December 16, 2026",
+          "releaseDate": "2026-12-16",
+          "director": "Joe Russo, Anthony Russo",
+          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+          "date": "2026-12-30",
+          "times": [
+            "15:45",
+            "18:30",
+            "19:15"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81039",
+          "sessions": [
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "15:45",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81039",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "18:30",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81082",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "19:15",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81038",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "avengers-doomsday",
+          "posterFile": "data/posters/avengers-doomsday.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Dune: Part Three",
+          "luxx": true,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/115415.jpg",
+          "cert": "12A",
+          "runtime": 150,
+          "release": "December 15, 2026",
+          "releaseDate": "2026-12-15",
+          "director": "Denis Villeneuve",
+          "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+          "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+          "date": "2026-12-30",
+          "times": [
+            "13:40",
+            "16:55",
+            "20:20"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81041",
+          "sessions": [
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "13:40",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81041",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "16:55",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81042",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "20:20",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81040",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-lux"
+              ]
+            }
+          ],
+          "slug": "dune-part-three",
+          "posterFile": "data/posters/dune-part-three.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Focker-In-Law",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112607.jpg",
+          "cert": "12A",
+          "runtime": 106,
+          "release": "November 25, 2026",
+          "releaseDate": "2026-11-25",
+          "director": "John Hamburg",
+          "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
+          "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
+          "date": "2026-12-30",
+          "times": [
+            "19:45"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81088",
+          "sessions": [
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "19:45",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81088",
+              "luxx": false,
+              "screen": "6",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "focker-in-law",
+          "posterFile": "data/posters/focker-in-law.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Jumanji: Open World",
+          "luxx": false,
+          "sensory": false,
+          "status": "New Release",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112571.jpg",
+          "cert": "12A",
+          "runtime": 130,
+          "release": "December 23, 2026",
+          "releaseDate": "2026-12-23",
+          "director": "Jake Kasdan",
+          "synopsis": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
+          "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
+          "date": "2026-12-30",
+          "times": [
+            "13:00",
+            "14:55",
+            "15:45",
+            "17:35",
+            "20:15"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81083",
+          "sessions": [
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "13:00",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81083",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
                 "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "14:55",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=80762",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "15:45",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81086",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "17:35",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=80763",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "20:15",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=80764",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "jumanji-open-world",
+          "posterFile": "data/posters/jumanji-open-world.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "G",
+          "title": "THE ANGRY BIRDS MOVIE 3",
+          "luxx": false,
+          "sensory": false,
+          "status": "Coming Soon",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112582.jpg",
+          "cert": "G",
+          "runtime": 98,
+          "release": "December 21, 2026",
+          "releaseDate": "2026-12-21",
+          "director": "John Rice",
+          "synopsis": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series.",
+          "trailer": "https://www.youtube.com/watch?v=a9DB_aUMzME",
+          "date": "2026-12-30",
+          "times": [
+            "14:45",
+            "17:15"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81084",
+          "sessions": [
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "14:45",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81084",
+              "luxx": false,
+              "screen": "6",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "17:15",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayoranmore&stage=tickets&perf=81085",
+              "luxx": false,
+              "screen": "6",
+              "threeD": false,
+              "tags": [
+                "advance",
                 "matinee",
                 "seating-standard"
               ]
@@ -2005,30 +3192,192 @@
     }
   ],
   "log": [
-    "galway-oranmore: no films on the film-times page",
-    "oranmore: 520 https://imc.ie/film-times/oranmore/today/",
     "page failed: home 520 https://imc.ie/galway-oranmore",
-    "today: 0 films parsed",
-    "day-22-12-2026-dated: 1 films parsed",
-    "day failed: https://imc.ie/film-times/galway-oranmore/23-12-2026#dateD 520 https://imc.ie/film-times/galway-oranmore/23-12-2026#dateD",
+    "today: 5 films parsed",
+    "day-23-12-2026-dated: 5 films parsed",
     "day-24-12-2026-dated: 0 films parsed",
-    "day failed: https://imc.ie/film-times/galway-oranmore/25-12-2026#dateD 520 https://imc.ie/film-times/galway-oranmore/25-12-2026#dateD",
+    "day-25-12-2026-dated: 0 films parsed",
     "day-26-12-2026-dated: 0 films parsed",
     "day-27-12-2026-dated: 7 films parsed",
-    "day failed: https://imc.ie/film-times/galway-oranmore/28-12-2026#dateD 520 https://imc.ie/film-times/galway-oranmore/28-12-2026#dateD",
+    "day-28-12-2026-dated: 6 films parsed",
     "day-29-12-2026-dated: 6 films parsed",
-    "advance: 1 films parsed",
+    "day-30-12-2026-dated: 6 films parsed",
+    "page failed: advance 520 https://imc.ie/advance-bookings/galway-oranmore/",
     "page failed: kids 520 https://imc.ie/kids-club/galway-oranmore/",
     "luxx: 2 films parsed",
-    "booking pages read: 5 (Sun, Tue)",
-    "prices: 17 ticket types, 3 bundles, 9 products",
-    "kept previous today",
+    "booking pages read: 8 (Wed, Sun, Mon, Tue)",
+    "prices: 18 ticket types, 3 bundles, 9 products",
+    "kept previous comingSoon",
     "kept previous kidsClub",
     "kept previous banners",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
   "prices": {
     "tickets": [
+      {
+        "name": "Wednesday Meal Deal",
+        "price": "€12.50",
+        "days": [
+          "Wed"
+        ],
+        "seenOn": [
+          "evening"
+        ]
+      },
+      {
+        "name": "Adult Matinee",
+        "price": "€10.50",
+        "days": [
+          "Wed",
+          "Mon",
+          "Tue"
+        ],
+        "seenOn": [
+          "evening"
+        ]
+      },
+      {
+        "name": "Teen",
+        "price": "€10.50",
+        "days": [
+          "Wed",
+          "Sun",
+          "Mon",
+          "Tue"
+        ],
+        "seenOn": [
+          "evening",
+          "matinee"
+        ]
+      },
+      {
+        "name": "Child Matinee",
+        "price": "€9.50",
+        "days": [
+          "Wed",
+          "Mon",
+          "Tue"
+        ],
+        "seenOn": [
+          "evening"
+        ]
+      },
+      {
+        "name": "Student",
+        "price": "€10.50",
+        "days": [
+          "Wed",
+          "Sun",
+          "Mon",
+          "Tue"
+        ],
+        "seenOn": [
+          "evening",
+          "matinee"
+        ]
+      },
+      {
+        "name": "Family",
+        "price": "€36.50",
+        "days": [
+          "Wed",
+          "Sun",
+          "Mon",
+          "Tue"
+        ],
+        "seenOn": [
+          "evening",
+          "matinee"
+        ]
+      },
+      {
+        "name": "OAP",
+        "price": "€10.50",
+        "days": [
+          "Wed",
+          "Sun",
+          "Mon",
+          "Tue"
+        ],
+        "seenOn": [
+          "evening",
+          "matinee"
+        ]
+      },
+      {
+        "name": "3 Plus 2 For 1Requires Voucher",
+        "price": "€10.00",
+        "days": [
+          "Wed",
+          "Mon",
+          "Tue"
+        ],
+        "seenOn": [
+          "evening"
+        ]
+      },
+      {
+        "name": "Adult Peak",
+        "price": "€12.50",
+        "days": [
+          "Sun"
+        ],
+        "seenOn": [
+          "evening",
+          "matinee"
+        ]
+      },
+      {
+        "name": "Child Peak",
+        "price": "€10.50",
+        "days": [
+          "Sun"
+        ],
+        "seenOn": [
+          "evening",
+          "matinee"
+        ]
+      },
+      {
+        "name": "Student Meal Deal",
+        "price": "€12.50",
+        "days": [
+          "Tue"
+        ],
+        "seenOn": [
+          "evening"
+        ]
+      },
+      {
+        "name": "Kids Club",
+        "price": "€5.00",
+        "days": [
+          "Sun"
+        ],
+        "seenOn": [
+          "kids"
+        ]
+      },
+      {
+        "name": "Kids Club Adult",
+        "price": "€5.00",
+        "days": [
+          "Sun"
+        ],
+        "seenOn": [
+          "kids"
+        ]
+      },
+      {
+        "name": "Kids Club Meal Deal",
+        "price": "€9.50",
+        "days": [
+          "Sun"
+        ],
+        "seenOn": [
+          "kids"
+        ]
+      },
       {
         "name": "Luxx Wednesday MDeal",
         "price": "€17.50",
@@ -2068,149 +3417,42 @@
         "seenOn": [
           "luxx"
         ]
-      },
-      {
-        "name": "Adult Peak",
-        "price": "€12.50",
-        "days": [
-          "Sun"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ]
-      },
-      {
-        "name": "Teen",
-        "price": "€10.50",
-        "days": [
-          "Sun",
-          "Tue"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ]
-      },
-      {
-        "name": "Child Peak",
-        "price": "€10.50",
-        "days": [
-          "Sun"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ]
-      },
-      {
-        "name": "Student",
-        "price": "€10.50",
-        "days": [
-          "Sun",
-          "Tue"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ]
-      },
-      {
-        "name": "Family",
-        "price": "€36.50",
-        "days": [
-          "Sun",
-          "Tue"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ]
-      },
-      {
-        "name": "OAP",
-        "price": "€10.50",
-        "days": [
-          "Sun",
-          "Tue"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ]
-      },
-      {
-        "name": "Student Meal Deal",
-        "price": "€12.50",
-        "days": [
-          "Tue"
-        ],
-        "seenOn": [
-          "evening"
-        ]
-      },
-      {
-        "name": "Adult Matinee",
-        "price": "€10.50",
-        "days": [
-          "Tue"
-        ],
-        "seenOn": [
-          "evening"
-        ]
-      },
-      {
-        "name": "Child Matinee",
-        "price": "€9.50",
-        "days": [
-          "Tue"
-        ],
-        "seenOn": [
-          "evening"
-        ]
-      },
-      {
-        "name": "3 Plus 2 For 1Requires Voucher",
-        "price": "€10.00",
-        "days": [
-          "Tue"
-        ],
-        "seenOn": [
-          "evening"
-        ]
-      },
-      {
-        "name": "Kids Club",
-        "price": "€5.00",
-        "days": [
-          "Sun"
-        ],
-        "seenOn": [
-          "kids"
-        ]
-      },
-      {
-        "name": "Kids Club Adult",
-        "price": "€5.00",
-        "days": [
-          "Sun"
-        ],
-        "seenOn": [
-          "kids"
-        ]
-      },
-      {
-        "name": "Kids Club Meal Deal",
-        "price": "€9.50",
-        "days": [
-          "Sun"
-        ],
-        "seenOn": [
-          "kids"
-        ]
       }
     ],
     "bundles": [
+      {
+        "name": "Share Combo",
+        "price": "€29.00",
+        "details": "2 Adult Tickets + a Share Combo",
+        "image": "https://booking.imc.ie/Booking/Images/tickets/T1SCB.jpg",
+        "days": [
+          "Wed",
+          "Sun",
+          "Mon",
+          "Tue"
+        ],
+        "seenOn": [
+          "evening",
+          "matinee"
+        ],
+        "file": "data/products/t1scb.jpg"
+      },
+      {
+        "name": "Medium Combo",
+        "price": "€18.00",
+        "details": "1 Adult Ticket + a Medium Combo",
+        "image": "https://booking.imc.ie/Booking/Images/tickets/T1MCB.jpg",
+        "days": [
+          "Sun",
+          "Mon",
+          "Tue"
+        ],
+        "seenOn": [
+          "evening",
+          "matinee"
+        ],
+        "file": "data/products/t1mcb.jpg"
+      },
       {
         "name": "Share Combo LUXX",
         "price": "€37.00",
@@ -2223,36 +3465,6 @@
           "luxx"
         ],
         "file": "data/products/t1scbluxx.jpg"
-      },
-      {
-        "name": "Medium Combo",
-        "price": "€18.00",
-        "details": "1 Adult Ticket + a Medium Combo",
-        "image": "https://booking.imc.ie/Booking/Images/tickets/T1MCB.jpg",
-        "days": [
-          "Sun",
-          "Tue"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ],
-        "file": "data/products/t1mcb.jpg"
-      },
-      {
-        "name": "Share Combo",
-        "price": "€29.00",
-        "details": "2 Adult Tickets + a Share Combo",
-        "image": "https://booking.imc.ie/Booking/Images/tickets/T1SCB.jpg",
-        "days": [
-          "Sun",
-          "Tue"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ],
-        "file": "data/products/t1scb.jpg"
       }
     ],
     "products": [
@@ -2263,13 +3475,14 @@
         "days": [
           "Wed",
           "Sun",
+          "Mon",
           "Tue"
         ],
         "seenOn": [
-          "luxx",
           "evening",
           "matinee",
-          "kids"
+          "kids",
+          "luxx"
         ],
         "file": "data/products/flexi.jpg"
       },
@@ -2280,13 +3493,14 @@
         "days": [
           "Wed",
           "Sun",
+          "Mon",
           "Tue"
         ],
         "seenOn": [
-          "luxx",
           "evening",
           "matinee",
-          "kids"
+          "kids",
+          "luxx"
         ],
         "file": "data/products/maltesers.jpg"
       },
@@ -2297,13 +3511,14 @@
         "days": [
           "Wed",
           "Sun",
+          "Mon",
           "Tue"
         ],
         "seenOn": [
-          "luxx",
           "evening",
           "matinee",
-          "kids"
+          "kids",
+          "luxx"
         ],
         "file": "data/products/minstrels.jpg"
       },
@@ -2314,13 +3529,14 @@
         "days": [
           "Wed",
           "Sun",
+          "Mon",
           "Tue"
         ],
         "seenOn": [
-          "luxx",
           "evening",
           "matinee",
-          "kids"
+          "kids",
+          "luxx"
         ],
         "file": "data/products/ttc.jpg"
       },
@@ -2331,13 +3547,14 @@
         "days": [
           "Wed",
           "Sun",
+          "Mon",
           "Tue"
         ],
         "seenOn": [
-          "luxx",
           "evening",
           "matinee",
-          "kids"
+          "kids",
+          "luxx"
         ],
         "file": "data/products/combotest.jpg"
       },
@@ -2348,13 +3565,14 @@
         "days": [
           "Wed",
           "Sun",
+          "Mon",
           "Tue"
         ],
         "seenOn": [
-          "luxx",
           "evening",
           "matinee",
-          "kids"
+          "kids",
+          "luxx"
         ],
         "file": "data/products/lccc.jpg"
       },
@@ -2365,13 +3583,14 @@
         "days": [
           "Wed",
           "Sun",
+          "Mon",
           "Tue"
         ],
         "seenOn": [
-          "luxx",
           "evening",
           "matinee",
-          "kids"
+          "kids",
+          "luxx"
         ],
         "file": "data/products/onkt.jpg"
       },
@@ -2382,13 +3601,14 @@
         "days": [
           "Wed",
           "Sun",
+          "Mon",
           "Tue"
         ],
         "seenOn": [
-          "luxx",
           "evening",
           "matinee",
-          "kids"
+          "kids",
+          "luxx"
         ],
         "file": "data/products/scon.jpg"
       },
@@ -2399,24 +3619,27 @@
         "days": [
           "Wed",
           "Sun",
+          "Mon",
           "Tue"
         ],
         "seenOn": [
-          "luxx",
           "evening",
           "matinee",
-          "kids"
+          "kids",
+          "luxx"
         ],
         "file": "data/products/nacholargchese.jpg"
       }
     ],
-    "checked": "2026-12-22T22:20:29.873Z",
+    "checked": "2026-12-23T17:06:39.200Z",
     "sampledDays": [
+      "Wed",
       "Sun",
+      "Mon",
       "Tue"
     ]
   },
-  "checked": "2026-12-22T22:20:36.911Z",
+  "checked": "2026-12-23T17:06:50.187Z",
   "blocked": false,
   "ratings": {
     "bbfc": {

@@ -2,7 +2,7 @@
   "id": "clonmel",
   "cinema": "IMC Clonmel",
   "source": "https://imc.ie/clonmel",
-  "updated": "2026-12-22T22:11:10.305Z",
+  "updated": "2026-12-23T16:58:13.430Z",
   "today": [
     {
       "certSystem": "ifco",
@@ -10,7 +10,7 @@
       "title": "Avengers: Doomsday",
       "luxx": false,
       "sensory": false,
-      "status": "New Release",
+      "status": null,
       "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
       "cert": "12A",
       "runtime": 165,
@@ -19,22 +19,52 @@
       "director": "Joe Russo, Anthony Russo",
       "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
       "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "times": [
+        "16:30",
+        "19:15",
         "20:00"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=74494",
+      "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=74495",
       "sessions": [
         {
-          "day": "Tue 22 December",
-          "date": "2026-12-22",
-          "time": "20:00",
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=74494",
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "16:30",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=74495",
           "luxx": true,
           "screen": "1",
           "threeD": false,
           "tags": [
-            "new",
+            "released",
+            "matinee",
+            "seating-lux"
+          ]
+        },
+        {
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "19:15",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75453",
+          "luxx": false,
+          "screen": "3",
+          "threeD": false,
+          "tags": [
+            "released",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "20:00",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=74496",
+          "luxx": true,
+          "screen": "1",
+          "threeD": false,
+          "tags": [
+            "released",
             "evening",
             "seating-lux"
           ]
@@ -60,17 +90,47 @@
       "director": "Denis Villeneuve",
       "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
       "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "times": [
+        "16:55",
+        "19:30",
         "20:10"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75442",
+      "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75451",
       "sessions": [
         {
-          "day": "Tue 22 December",
-          "date": "2026-12-22",
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "16:55",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75451",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "released",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "19:30",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75501",
+          "luxx": false,
+          "screen": "4",
+          "threeD": false,
+          "tags": [
+            "released",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
           "time": "20:10",
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75442",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75449",
           "luxx": false,
           "screen": "2",
           "threeD": false,
@@ -89,98 +149,124 @@
     {
       "certSystem": "ifco",
       "certFile": "12A",
-      "title": "Focker-In-Law",
+      "title": "Jumanji: Open World",
       "luxx": false,
       "sensory": false,
-      "status": null,
-      "poster": "https://media.imc.ie/wp-content/uploads/posters/112607.jpg",
+      "status": "New Release",
+      "poster": "https://media.imc.ie/wp-content/uploads/posters/112571.jpg",
       "cert": "12A",
-      "runtime": 106,
-      "release": "November 25, 2026",
-      "releaseDate": "2026-11-25",
-      "director": "John Hamburg",
-      "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
-      "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
-      "date": "2026-12-22",
+      "runtime": 130,
+      "release": "December 23, 2026",
+      "releaseDate": "2026-12-23",
+      "director": "Jake Kasdan",
+      "synopsis": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
+      "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
+      "date": "2026-12-23",
       "times": [
-        "20:45"
+        "17:35",
+        "20:15"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75498",
+      "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75457",
       "sessions": [
         {
-          "day": "Tue 22 December",
-          "date": "2026-12-22",
-          "time": "20:45",
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75498",
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "17:35",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75457",
           "luxx": false,
           "screen": "5",
           "threeD": false,
           "tags": [
-            "released",
+            "new",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "20:15",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75458",
+          "luxx": false,
+          "screen": "5",
+          "threeD": false,
+          "tags": [
+            "new",
             "evening",
             "seating-standard"
           ]
         }
       ],
-      "slug": "focker-in-law",
-      "posterFile": "data/posters/focker-in-law.jpg",
+      "slug": "jumanji-open-world",
+      "posterFile": "data/posters/jumanji-open-world.jpg",
       "certIcon": "data/ratings/ifco-12A.svg",
+      "certLogo": "data/ratings/ifco-IFCO.svg"
+    },
+    {
+      "certSystem": "ifco",
+      "certFile": "G",
+      "title": "THE ANGRY BIRDS MOVIE 3",
+      "luxx": false,
+      "sensory": false,
+      "status": "New Release",
+      "poster": "https://media.imc.ie/wp-content/uploads/posters/112582.jpg",
+      "cert": "G",
+      "runtime": 98,
+      "release": "December 21, 2026",
+      "releaseDate": "2026-12-21",
+      "director": "John Rice",
+      "synopsis": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series.",
+      "trailer": "https://www.youtube.com/watch?v=a9DB_aUMzME",
+      "date": "2026-12-23",
+      "times": [
+        "17:25"
+      ],
+      "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75502",
+      "sessions": [
+        {
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "17:25",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75502",
+          "luxx": false,
+          "screen": "4",
+          "threeD": false,
+          "tags": [
+            "new",
+            "matinee",
+            "seating-standard"
+          ]
+        }
+      ],
+      "slug": "the-angry-birds-movie-3",
+      "posterFile": "data/posters/the-angry-birds-movie-3.jpg",
+      "certIcon": "data/ratings/ifco-G.svg",
       "certLogo": "data/ratings/ifco-IFCO.svg"
     }
   ],
   "days": [
     {
-      "label": "Tue 22 Dec",
-      "url": "https://imc.ie/film-times/clonmel/22-12-2026#dateD",
-      "date": "2026-12-22",
-      "films": [
-        {
-          "certSystem": "ifco",
-          "certFile": "12A",
-          "title": "Focker-In-Law",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/112607.jpg",
-          "cert": "12A",
-          "runtime": 106,
-          "release": "November 25, 2026",
-          "releaseDate": "2026-11-25",
-          "director": "John Hamburg",
-          "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
-          "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
-          "date": "2026-12-22",
-          "times": [
-            "20:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75498",
-          "sessions": [
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "20:45",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75498",
-              "luxx": false,
-              "screen": "5",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "focker-in-law",
-          "posterFile": "data/posters/focker-in-law.jpg",
-          "certIcon": "data/ratings/ifco-12A.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        }
-      ]
+      "label": "Thu 24 Dec",
+      "url": "https://imc.ie/film-times/clonmel/24-12-2026#dateD",
+      "date": "2026-12-24",
+      "films": []
     },
     {
-      "label": "Wed 23 Dec",
-      "url": "https://imc.ie/film-times/clonmel/23-12-2026#dateD",
-      "date": "2026-12-23",
+      "label": "Fri 25 Dec",
+      "url": "https://imc.ie/film-times/clonmel/25-12-2026#dateD",
+      "date": "2026-12-25",
+      "films": []
+    },
+    {
+      "label": "Sat 26 Dec",
+      "url": "https://imc.ie/film-times/clonmel/26-12-2026#dateD",
+      "date": "2026-12-26",
+      "films": []
+    },
+    {
+      "label": "Sun 27 Dec",
+      "url": "https://imc.ie/film-times/clonmel/27-12-2026#dateD",
+      "date": "2026-12-27",
       "films": [
         {
           "certSystem": "ifco",
@@ -188,7 +274,7 @@
           "title": "Avengers: Doomsday",
           "luxx": false,
           "sensory": false,
-          "status": "New Release",
+          "status": null,
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -197,7 +283,7 @@
           "director": "Joe Russo, Anthony Russo",
           "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
           "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
-          "date": "2026-12-23",
+          "date": "2026-12-27",
           "times": [
             "12:15",
             "13:10",
@@ -206,88 +292,88 @@
             "19:15",
             "20:00"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75452",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75511",
           "sessions": [
             {
-              "day": "Wed 23 December",
-              "date": "2026-12-23",
+              "day": "Sun 27 December",
+              "date": "2026-12-27",
               "time": "12:15",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75452",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75511",
               "luxx": false,
               "screen": "3",
               "threeD": false,
               "tags": [
-                "new",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Wed 23 December",
-              "date": "2026-12-23",
-              "time": "13:10",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75448",
-              "luxx": true,
-              "screen": "1",
-              "threeD": false,
-              "tags": [
-                "new",
-                "matinee",
-                "seating-lux"
-              ]
-            },
-            {
-              "day": "Wed 23 December",
-              "date": "2026-12-23",
-              "time": "15:45",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75454",
-              "luxx": false,
-              "screen": "3",
-              "threeD": false,
-              "tags": [
-                "new",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Wed 23 December",
-              "date": "2026-12-23",
-              "time": "16:30",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=74495",
-              "luxx": true,
-              "screen": "1",
-              "threeD": false,
-              "tags": [
-                "new",
-                "matinee",
-                "seating-lux"
-              ]
-            },
-            {
-              "day": "Wed 23 December",
-              "date": "2026-12-23",
-              "time": "19:15",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75453",
-              "luxx": false,
-              "screen": "3",
-              "threeD": false,
-              "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
             },
             {
-              "day": "Wed 23 December",
-              "date": "2026-12-23",
-              "time": "20:00",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=74496",
+              "day": "Sun 27 December",
+              "date": "2026-12-27",
+              "time": "13:10",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75505",
               "luxx": true,
               "screen": "1",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
+                "evening",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Sun 27 December",
+              "date": "2026-12-27",
+              "time": "15:45",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75509",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 27 December",
+              "date": "2026-12-27",
+              "time": "16:30",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75503",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Sun 27 December",
+              "date": "2026-12-27",
+              "time": "19:15",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75510",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 27 December",
+              "date": "2026-12-27",
+              "time": "20:00",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75504",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "released",
                 "evening",
                 "seating-lux"
               ]
@@ -313,48 +399,33 @@
           "director": "Denis Villeneuve",
           "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
           "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
-          "date": "2026-12-23",
+          "date": "2026-12-27",
           "times": [
-            "13:40",
             "16:55",
-            "19:30",
+            "19:10",
             "20:10"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75450",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75508",
           "sessions": [
             {
-              "day": "Wed 23 December",
-              "date": "2026-12-23",
-              "time": "13:40",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75450",
-              "luxx": false,
-              "screen": "2",
-              "threeD": false,
-              "tags": [
-                "released",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Wed 23 December",
-              "date": "2026-12-23",
+              "day": "Sun 27 December",
+              "date": "2026-12-27",
               "time": "16:55",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75451",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75508",
               "luxx": false,
               "screen": "2",
               "threeD": false,
               "tags": [
                 "released",
-                "matinee",
+                "evening",
                 "seating-standard"
               ]
             },
             {
-              "day": "Wed 23 December",
-              "date": "2026-12-23",
-              "time": "19:30",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75501",
+              "day": "Sun 27 December",
+              "date": "2026-12-27",
+              "time": "19:10",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75598",
               "luxx": false,
               "screen": "4",
               "threeD": false,
@@ -365,10 +436,10 @@
               ]
             },
             {
-              "day": "Wed 23 December",
-              "date": "2026-12-23",
+              "day": "Sun 27 December",
+              "date": "2026-12-27",
               "time": "20:10",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75449",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75506",
               "luxx": false,
               "screen": "2",
               "threeD": false,
@@ -390,7 +461,7 @@
           "title": "Jumanji: Open World",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/112571.jpg",
           "cert": "12A",
           "runtime": 130,
@@ -399,63 +470,67 @@
           "director": "Jake Kasdan",
           "synopsis": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
           "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
-          "date": "2026-12-23",
+          "date": "2026-12-27",
           "times": [
             "12:15",
             "14:55",
             "17:35",
             "20:15"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75455",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75519",
           "sessions": [
             {
-              "day": "Wed 23 December",
-              "date": "2026-12-23",
+              "day": "Sun 27 December",
+              "date": "2026-12-27",
               "time": "12:15",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75455",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75519",
               "luxx": false,
               "screen": "5",
               "threeD": false,
               "tags": [
-                "matinee",
+                "new",
+                "evening",
                 "seating-standard"
               ]
             },
             {
-              "day": "Wed 23 December",
-              "date": "2026-12-23",
+              "day": "Sun 27 December",
+              "date": "2026-12-27",
               "time": "14:55",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75456",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75520",
               "luxx": false,
               "screen": "5",
               "threeD": false,
               "tags": [
-                "matinee",
+                "new",
+                "evening",
                 "seating-standard"
               ]
             },
             {
-              "day": "Wed 23 December",
-              "date": "2026-12-23",
+              "day": "Sun 27 December",
+              "date": "2026-12-27",
               "time": "17:35",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75457",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75521",
               "luxx": false,
               "screen": "5",
               "threeD": false,
               "tags": [
-                "matinee",
+                "new",
+                "evening",
                 "seating-standard"
               ]
             },
             {
-              "day": "Wed 23 December",
-              "date": "2026-12-23",
+              "day": "Sun 27 December",
+              "date": "2026-12-27",
               "time": "20:15",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75458",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75522",
               "luxx": false,
               "screen": "5",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -481,53 +556,56 @@
           "director": "John Rice",
           "synopsis": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series.",
           "trailer": "https://www.youtube.com/watch?v=a9DB_aUMzME",
-          "date": "2026-12-23",
+          "date": "2026-12-27",
           "times": [
-            "13:05",
-            "15:15",
-            "17:25"
+            "12:10",
+            "14:30",
+            "16:50"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75500",
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75595",
           "sessions": [
             {
-              "day": "Wed 23 December",
-              "date": "2026-12-23",
-              "time": "13:05",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75500",
+              "day": "Sun 27 December",
+              "date": "2026-12-27",
+              "time": "12:10",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75595",
               "luxx": false,
               "screen": "4",
               "threeD": false,
               "tags": [
                 "new",
-                "matinee",
+                "evening",
+                "kidsclub",
                 "seating-standard"
               ]
             },
             {
-              "day": "Wed 23 December",
-              "date": "2026-12-23",
-              "time": "15:15",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75499",
+              "day": "Sun 27 December",
+              "date": "2026-12-27",
+              "time": "14:30",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75596",
               "luxx": false,
               "screen": "4",
               "threeD": false,
               "tags": [
                 "new",
-                "matinee",
+                "evening",
+                "kidsclub",
                 "seating-standard"
               ]
             },
             {
-              "day": "Wed 23 December",
-              "date": "2026-12-23",
-              "time": "17:25",
-              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75502",
+              "day": "Sun 27 December",
+              "date": "2026-12-27",
+              "time": "16:50",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75597",
               "luxx": false,
               "screen": "4",
               "threeD": false,
               "tags": [
                 "new",
-                "matinee",
+                "evening",
+                "kidsclub",
                 "seating-standard"
               ]
             }
@@ -536,26 +614,66 @@
           "posterFile": "data/posters/the-angry-birds-movie-3.jpg",
           "certIcon": "data/ratings/ifco-G.svg",
           "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "G",
+          "title": "The Cat In The Hat",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/116901.jpg",
+          "cert": "G",
+          "runtime": 125,
+          "release": "December 4, 2026",
+          "releaseDate": "2026-12-04",
+          "director": "Erica Rivinoja, Alessandro Carloni",
+          "synopsis": "Meet the Cat In The Hat you don?t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme.",
+          "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
+          "date": "2026-12-27",
+          "times": [
+            "11:55",
+            "14:25"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75593",
+          "sessions": [
+            {
+              "day": "Sun 27 December",
+              "date": "2026-12-27",
+              "time": "11:55",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75593",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "kidsclub",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sun 27 December",
+              "date": "2026-12-27",
+              "time": "14:25",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75594",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "kidsclub",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "the-cat-in-the-hat",
+          "posterFile": "data/posters/the-cat-in-the-hat.jpg",
+          "certIcon": "data/ratings/ifco-G.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
         }
       ]
-    },
-    {
-      "label": "Thu 24 Dec",
-      "url": "https://imc.ie/film-times/clonmel/24-12-2026#dateD",
-      "date": "2026-12-24",
-      "films": []
-    },
-    {
-      "label": "Fri 25 Dec",
-      "url": "https://imc.ie/film-times/clonmel/25-12-2026#dateD",
-      "date": "2026-12-25",
-      "films": []
-    },
-    {
-      "label": "Sat 26 Dec",
-      "url": "https://imc.ie/film-times/clonmel/26-12-2026#dateD",
-      "date": "2026-12-26",
-      "films": []
     },
     {
       "label": "Mon 28 Dec",
@@ -568,7 +686,7 @@
           "title": "Avengers: Doomsday",
           "luxx": false,
           "sensory": false,
-          "status": "New Release",
+          "status": null,
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -597,7 +715,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "matinee",
                 "seating-standard"
               ]
@@ -611,7 +729,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "matinee",
                 "seating-lux"
               ]
@@ -625,7 +743,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "matinee",
                 "seating-standard"
               ]
@@ -639,7 +757,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "matinee",
                 "seating-lux"
               ]
@@ -653,7 +771,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
@@ -667,7 +785,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-lux"
               ]
@@ -755,7 +873,7 @@
           "title": "Jumanji: Open World",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/112571.jpg",
           "cert": "12A",
           "runtime": 130,
@@ -782,6 +900,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -795,6 +914,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -808,6 +928,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -821,6 +942,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -976,7 +1098,7 @@
           "title": "Avengers: Doomsday",
           "luxx": false,
           "sensory": false,
-          "status": "New Release",
+          "status": null,
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -1005,7 +1127,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "matinee",
                 "seating-standard"
               ]
@@ -1019,7 +1141,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "matinee",
                 "seating-lux"
               ]
@@ -1033,7 +1155,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "matinee",
                 "seating-standard"
               ]
@@ -1047,7 +1169,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "matinee",
                 "seating-lux"
               ]
@@ -1061,7 +1183,7 @@
               "screen": "3",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
@@ -1075,7 +1197,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-lux"
               ]
@@ -1163,7 +1285,7 @@
           "title": "Jumanji: Open World",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/112571.jpg",
           "cert": "12A",
           "runtime": 130,
@@ -1190,6 +1312,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1203,6 +1326,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1216,6 +1340,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1229,6 +1354,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1355,6 +1481,418 @@
               "date": "2026-12-29",
               "time": "14:25",
               "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75605",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "kidsclub",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "the-cat-in-the-hat",
+          "posterFile": "data/posters/the-cat-in-the-hat.jpg",
+          "certIcon": "data/ratings/ifco-G.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        }
+      ]
+    },
+    {
+      "label": "Wed 30 Dec",
+      "url": "https://imc.ie/film-times/clonmel/30-12-2026#dateD",
+      "date": "2026-12-30",
+      "films": [
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Avengers: Doomsday",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
+          "cert": "12A",
+          "runtime": 165,
+          "release": "December 16, 2026",
+          "releaseDate": "2026-12-16",
+          "director": "Joe Russo, Anthony Russo",
+          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+          "date": "2026-12-30",
+          "times": [
+            "12:15",
+            "13:10",
+            "15:45",
+            "16:30",
+            "19:15",
+            "20:00"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75553",
+          "sessions": [
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "12:15",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75553",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "13:10",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75559",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "15:45",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75562",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "16:30",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75558",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "19:15",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75551",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "20:00",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75554",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-lux"
+              ]
+            }
+          ],
+          "slug": "avengers-doomsday",
+          "posterFile": "data/posters/avengers-doomsday.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Dune: Part Three",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
+          "cert": "12A",
+          "runtime": 150,
+          "release": "December 15, 2026",
+          "releaseDate": "2026-12-15",
+          "director": "Denis Villeneuve",
+          "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+          "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+          "date": "2026-12-30",
+          "times": [
+            "16:55",
+            "19:10",
+            "20:10"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75561",
+          "sessions": [
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "16:55",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75561",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "19:10",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75616",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "20:10",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75550",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "dune-part-three",
+          "posterFile": "data/posters/dune-part-three.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Jumanji: Open World",
+          "luxx": false,
+          "sensory": false,
+          "status": "New Release",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112571.jpg",
+          "cert": "12A",
+          "runtime": 130,
+          "release": "December 23, 2026",
+          "releaseDate": "2026-12-23",
+          "director": "Jake Kasdan",
+          "synopsis": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
+          "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
+          "date": "2026-12-30",
+          "times": [
+            "12:15",
+            "14:55",
+            "17:35",
+            "20:15"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75557",
+          "sessions": [
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "12:15",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75557",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "14:55",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75555",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "17:35",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75556",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "20:15",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75552",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "jumanji-open-world",
+          "posterFile": "data/posters/jumanji-open-world.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "G",
+          "title": "THE ANGRY BIRDS MOVIE 3",
+          "luxx": false,
+          "sensory": false,
+          "status": "New Release",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112582.jpg",
+          "cert": "G",
+          "runtime": 98,
+          "release": "December 21, 2026",
+          "releaseDate": "2026-12-21",
+          "director": "John Rice",
+          "synopsis": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series.",
+          "trailer": "https://www.youtube.com/watch?v=a9DB_aUMzME",
+          "date": "2026-12-30",
+          "times": [
+            "12:10",
+            "14:30",
+            "16:50"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75614",
+          "sessions": [
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "12:10",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75614",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "kidsclub",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "14:30",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75613",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "kidsclub",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "16:50",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75615",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "kidsclub",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "the-angry-birds-movie-3",
+          "posterFile": "data/posters/the-angry-birds-movie-3.jpg",
+          "certIcon": "data/ratings/ifco-G.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "G",
+          "title": "The Cat In The Hat",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/116901.jpg",
+          "cert": "G",
+          "runtime": 125,
+          "release": "December 4, 2026",
+          "releaseDate": "2026-12-04",
+          "director": "Erica Rivinoja, Alessandro Carloni",
+          "synopsis": "Meet the Cat In The Hat you don?t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme.",
+          "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
+          "date": "2026-12-30",
+          "times": [
+            "11:55",
+            "14:25"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75611",
+          "sessions": [
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "11:55",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75611",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "kidsclub",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "14:25",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75612",
               "luxx": false,
               "screen": "2",
               "threeD": false,
@@ -2816,23 +3354,22 @@
     }
   ],
   "log": [
-    "clonmel: no films on the film-times page",
     "page failed: home 520 https://imc.ie/clonmel",
-    "today: 0 films parsed",
-    "day-22-12-2026-dated: 1 films parsed",
-    "day-23-12-2026-dated: 4 films parsed",
+    "today: 4 films parsed",
+    "day failed: https://imc.ie/film-times/clonmel/23-12-2026#dateD 520 https://imc.ie/film-times/clonmel/23-12-2026#dateD",
     "day-24-12-2026-dated: 0 films parsed",
     "day-25-12-2026-dated: 0 films parsed",
     "day-26-12-2026-dated: 0 films parsed",
-    "day failed: https://imc.ie/film-times/clonmel/27-12-2026#dateD 520 https://imc.ie/film-times/clonmel/27-12-2026#dateD",
+    "day-27-12-2026-dated: 5 films parsed",
     "day-28-12-2026-dated: 5 films parsed",
     "day-29-12-2026-dated: 5 films parsed",
+    "day-30-12-2026-dated: 5 films parsed",
     "advance: 1 films parsed",
-    "kids: 2 films parsed",
+    "page failed: kids 520 https://imc.ie/kids-club/clonmel/",
     "luxx: 2 films parsed",
-    "booking pages read: 9 (Wed, Mon, Tue)",
-    "prices: 15 ticket types, 3 bundles, 9 products",
-    "kept previous today",
+    "booking pages read: 9 (Wed, Sun, Mon, Tue)",
+    "prices: 19 ticket types, 4 bundles, 9 products",
+    "kept previous kidsClub",
     "kept previous banners",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
@@ -2845,8 +3382,7 @@
           "Wed"
         ],
         "seenOn": [
-          "evening",
-          "matinee"
+          "evening"
         ]
       },
       {
@@ -2858,8 +3394,7 @@
           "Tue"
         ],
         "seenOn": [
-          "evening",
-          "matinee"
+          "evening"
         ]
       },
       {
@@ -2867,6 +3402,7 @@
         "price": "€10.50",
         "days": [
           "Wed",
+          "Sun",
           "Mon",
           "Tue"
         ],
@@ -2884,8 +3420,7 @@
           "Tue"
         ],
         "seenOn": [
-          "evening",
-          "matinee"
+          "evening"
         ]
       },
       {
@@ -2893,19 +3428,25 @@
         "price": "€10.50",
         "days": [
           "Wed",
+          "Sun",
           "Mon",
           "Tue"
         ],
         "seenOn": [
           "evening",
           "matinee"
-        ]
+        ],
+        "prices": {
+          "Wed": "€10.50",
+          "Sun": "€11.00"
+        }
       },
       {
         "name": "Family",
         "price": "€36.50",
         "days": [
           "Wed",
+          "Sun",
           "Mon",
           "Tue"
         ],
@@ -2919,6 +3460,7 @@
         "price": "€10.50",
         "days": [
           "Wed",
+          "Sun",
           "Mon",
           "Tue"
         ],
@@ -2936,47 +3478,29 @@
           "Tue"
         ],
         "seenOn": [
+          "evening"
+        ]
+      },
+      {
+        "name": "Adult Peak",
+        "price": "€12.50",
+        "days": [
+          "Sun"
+        ],
+        "seenOn": [
           "evening",
           "matinee"
         ]
       },
       {
-        "name": "Kids Club",
-        "price": "€5.00",
+        "name": "Child Peak",
+        "price": "€10.50",
         "days": [
-          "Sun",
-          "Wed",
-          "Thu",
-          "Sat"
+          "Sun"
         ],
         "seenOn": [
-          "kids"
-        ]
-      },
-      {
-        "name": "Kids Club Adult",
-        "price": "€5.00",
-        "days": [
-          "Sun",
-          "Wed",
-          "Thu",
-          "Sat"
-        ],
-        "seenOn": [
-          "kids"
-        ]
-      },
-      {
-        "name": "Kids Club Meal Deal",
-        "price": "€9.50",
-        "days": [
-          "Sun",
-          "Wed",
-          "Thu",
-          "Sat"
-        ],
-        "seenOn": [
-          "kids"
+          "evening",
+          "matinee"
         ]
       },
       {
@@ -2987,6 +3511,46 @@
         ],
         "seenOn": [
           "evening"
+        ]
+      },
+      {
+        "name": "Crazy Thursday LUXX",
+        "price": "€9.00",
+        "days": [
+          "Thu"
+        ],
+        "seenOn": [
+          "luxx"
+        ]
+      },
+      {
+        "name": "Kids Club",
+        "price": "€5.00",
+        "days": [
+          "Sun"
+        ],
+        "seenOn": [
+          "kids"
+        ]
+      },
+      {
+        "name": "Kids Club Adult",
+        "price": "€5.00",
+        "days": [
+          "Sun"
+        ],
+        "seenOn": [
+          "kids"
+        ]
+      },
+      {
+        "name": "Kids Club Meal Deal",
+        "price": "€9.50",
+        "days": [
+          "Sun"
+        ],
+        "seenOn": [
+          "kids"
         ]
       },
       {
@@ -3018,6 +3582,16 @@
         "seenOn": [
           "luxx"
         ]
+      },
+      {
+        "name": "3 Plus 2 For 1 LUXXRequires Voucher",
+        "price": "€18.00",
+        "days": [
+          "Wed"
+        ],
+        "seenOn": [
+          "luxx"
+        ]
       }
     ],
     "bundles": [
@@ -3028,6 +3602,7 @@
         "image": "https://booking.imc.ie/Booking/Images/tickets/T1SCB.jpg",
         "days": [
           "Wed",
+          "Sun",
           "Mon",
           "Tue"
         ],
@@ -3043,13 +3618,28 @@
         "details": "1 Adult Ticket + a Medium Combo",
         "image": "https://booking.imc.ie/Booking/Images/tickets/T1MCB.jpg",
         "days": [
+          "Sun",
           "Mon",
           "Tue"
         ],
         "seenOn": [
-          "evening"
+          "evening",
+          "matinee"
         ],
         "file": "data/products/t1mcb.jpg"
+      },
+      {
+        "name": "Medium Combo LUXX",
+        "price": "€22.00",
+        "details": "1 Adult Ticket + a Medium Combo",
+        "image": "https://booking.imc.ie/Booking/Images/tickets/T1MCBLUXX.jpg",
+        "days": [
+          "Thu"
+        ],
+        "seenOn": [
+          "luxx"
+        ],
+        "file": "data/products/t1mcbluxx.jpg"
       },
       {
         "name": "Share Combo LUXX",
@@ -3057,6 +3647,7 @@
         "details": "2 Adult Tickets + a Share Combo",
         "image": "https://booking.imc.ie/Booking/Images/tickets/T1SCBLUXX.jpg",
         "days": [
+          "Thu",
           "Wed"
         ],
         "seenOn": [
@@ -3075,14 +3666,13 @@
           "Sun",
           "Mon",
           "Tue",
-          "Thu",
-          "Sat"
+          "Thu"
         ],
         "seenOn": [
           "evening",
-          "kids",
+          "luxx",
           "matinee",
-          "luxx"
+          "kids"
         ],
         "file": "data/products/flexi.jpg"
       },
@@ -3095,14 +3685,13 @@
           "Sun",
           "Mon",
           "Tue",
-          "Thu",
-          "Sat"
+          "Thu"
         ],
         "seenOn": [
           "evening",
-          "kids",
+          "luxx",
           "matinee",
-          "luxx"
+          "kids"
         ],
         "file": "data/products/maltesers.jpg"
       },
@@ -3115,14 +3704,13 @@
           "Sun",
           "Mon",
           "Tue",
-          "Thu",
-          "Sat"
+          "Thu"
         ],
         "seenOn": [
           "evening",
-          "kids",
+          "luxx",
           "matinee",
-          "luxx"
+          "kids"
         ],
         "file": "data/products/minstrels.jpg"
       },
@@ -3135,14 +3723,13 @@
           "Sun",
           "Mon",
           "Tue",
-          "Thu",
-          "Sat"
+          "Thu"
         ],
         "seenOn": [
           "evening",
-          "kids",
+          "luxx",
           "matinee",
-          "luxx"
+          "kids"
         ],
         "file": "data/products/ttc.jpg"
       },
@@ -3155,14 +3742,13 @@
           "Sun",
           "Mon",
           "Tue",
-          "Thu",
-          "Sat"
+          "Thu"
         ],
         "seenOn": [
           "evening",
-          "kids",
+          "luxx",
           "matinee",
-          "luxx"
+          "kids"
         ],
         "file": "data/products/combotest.jpg"
       },
@@ -3175,14 +3761,13 @@
           "Sun",
           "Mon",
           "Tue",
-          "Thu",
-          "Sat"
+          "Thu"
         ],
         "seenOn": [
           "evening",
-          "kids",
+          "luxx",
           "matinee",
-          "luxx"
+          "kids"
         ],
         "file": "data/products/lccc.jpg"
       },
@@ -3195,14 +3780,13 @@
           "Sun",
           "Mon",
           "Tue",
-          "Thu",
-          "Sat"
+          "Thu"
         ],
         "seenOn": [
           "evening",
-          "kids",
+          "luxx",
           "matinee",
-          "luxx"
+          "kids"
         ],
         "file": "data/products/onkt.jpg"
       },
@@ -3215,14 +3799,13 @@
           "Sun",
           "Mon",
           "Tue",
-          "Thu",
-          "Sat"
+          "Thu"
         ],
         "seenOn": [
           "evening",
-          "kids",
+          "luxx",
           "matinee",
-          "luxx"
+          "kids"
         ],
         "file": "data/products/scon.jpg"
       },
@@ -3235,26 +3818,26 @@
           "Sun",
           "Mon",
           "Tue",
-          "Thu",
-          "Sat"
+          "Thu"
         ],
         "seenOn": [
           "evening",
-          "kids",
+          "luxx",
           "matinee",
-          "luxx"
+          "kids"
         ],
         "file": "data/products/nacholargchese.jpg"
       }
     ],
-    "checked": "2026-12-22T22:12:26.213Z",
+    "checked": "2026-12-23T16:59:59.629Z",
     "sampledDays": [
       "Wed",
+      "Sun",
       "Mon",
       "Tue"
     ]
   },
-  "checked": "2026-12-22T22:12:38.609Z",
+  "checked": "2026-12-23T17:00:12.160Z",
   "blocked": false,
   "ratings": {
     "bbfc": {

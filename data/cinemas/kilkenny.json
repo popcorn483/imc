@@ -2,7 +2,7 @@
   "id": "kilkenny",
   "cinema": "IMC Kilkenny",
   "source": "https://imc.ie/kilkenny-barrack-street",
-  "updated": "2026-12-22T22:20:36.913Z",
+  "updated": "2026-12-23T17:06:50.191Z",
   "today": [
     {
       "certSystem": "ifco",
@@ -10,7 +10,7 @@
       "title": "Avengers: Doomsday",
       "luxx": false,
       "sensory": false,
-      "status": "New Release",
+      "status": null,
       "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
       "cert": "12A",
       "runtime": 165,
@@ -19,37 +19,67 @@
       "director": "Joe Russo, Anthony Russo",
       "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
       "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "times": [
-        "19:15",
-        "20:25"
+        "15:45",
+        "17:45",
+        "18:30",
+        "19:15"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=124345",
+      "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=124349",
       "sessions": [
         {
-          "day": "Tue 22 December",
-          "date": "2026-12-22",
-          "time": "19:15",
-          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=124345",
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "15:45",
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=124349",
           "luxx": false,
           "screen": "4",
           "threeD": false,
           "tags": [
-            "new",
+            "released",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "17:45",
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127061",
+          "luxx": false,
+          "screen": "10",
+          "threeD": false,
+          "tags": [
+            "released",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "18:30",
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127073",
+          "luxx": false,
+          "screen": "6",
+          "threeD": false,
+          "tags": [
+            "released",
             "evening",
             "seating-standard"
           ]
         },
         {
-          "day": "Tue 22 December",
-          "date": "2026-12-22",
-          "time": "20:25",
-          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127138",
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "19:15",
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=124348",
           "luxx": false,
-          "screen": "11",
+          "screen": "4",
           "threeD": false,
           "tags": [
-            "new",
+            "released",
             "evening",
             "seating-standard"
           ]
@@ -66,7 +96,7 @@
       "title": "Avengers: Doomsday",
       "luxx": true,
       "sensory": false,
-      "status": "New Release",
+      "status": null,
       "poster": "https://media.imc.ie/wp-content/uploads/posters/115392.jpg",
       "cert": "12A",
       "runtime": 165,
@@ -75,22 +105,37 @@
       "director": "Joe Russo, Anthony Russo",
       "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
       "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "times": [
+        "16:30",
         "20:00"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=124231",
+      "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=124233",
       "sessions": [
         {
-          "day": "Tue 22 December",
-          "date": "2026-12-22",
-          "time": "20:00",
-          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=124231",
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "16:30",
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=124233",
           "luxx": true,
           "screen": "1",
           "threeD": false,
           "tags": [
-            "new",
+            "released",
+            "matinee",
+            "seating-lux"
+          ]
+        },
+        {
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "20:00",
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=124234",
+          "luxx": true,
+          "screen": "1",
+          "threeD": false,
+          "tags": [
+            "released",
             "evening",
             "seating-lux"
           ]
@@ -116,18 +161,48 @@
       "director": "Denis Villeneuve",
       "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
       "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "times": [
+        "15:55",
+        "16:55",
         "19:10",
         "20:10"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127024",
+      "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127046",
       "sessions": [
         {
-          "day": "Tue 22 December",
-          "date": "2026-12-22",
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "15:55",
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127046",
+          "luxx": false,
+          "screen": "5",
+          "threeD": false,
+          "tags": [
+            "released",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "16:55",
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=124967",
+          "luxx": false,
+          "screen": "3",
+          "threeD": false,
+          "tags": [
+            "released",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
           "time": "19:10",
-          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127024",
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127047",
           "luxx": false,
           "screen": "5",
           "threeD": false,
@@ -138,10 +213,10 @@
           ]
         },
         {
-          "day": "Tue 22 December",
-          "date": "2026-12-22",
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
           "time": "20:10",
-          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=124966",
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=124968",
           "luxx": false,
           "screen": "3",
           "threeD": false,
@@ -172,18 +247,33 @@
       "director": "John Hamburg",
       "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
       "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "times": [
+        "17:15",
         "19:45",
         "20:00"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127033",
+      "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127055",
       "sessions": [
         {
-          "day": "Tue 22 December",
-          "date": "2026-12-22",
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "17:15",
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127055",
+          "luxx": false,
+          "screen": "8",
+          "threeD": false,
+          "tags": [
+            "released",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
           "time": "19:45",
-          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127033",
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127056",
           "luxx": false,
           "screen": "8",
           "threeD": false,
@@ -194,10 +284,10 @@
           ]
         },
         {
-          "day": "Tue 22 December",
-          "date": "2026-12-22",
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
           "time": "20:00",
-          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127034",
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127057",
           "luxx": false,
           "screen": "9",
           "threeD": false,
@@ -216,6 +306,189 @@
     {
       "certSystem": "ifco",
       "certFile": "12A",
+      "title": "Jumanji: Open World",
+      "luxx": false,
+      "sensory": false,
+      "status": "New Release",
+      "poster": "https://media.imc.ie/wp-content/uploads/posters/112571.jpg",
+      "cert": "12A",
+      "runtime": 130,
+      "release": "December 23, 2026",
+      "releaseDate": "2026-12-23",
+      "director": "Jake Kasdan",
+      "synopsis": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
+      "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
+      "date": "2026-12-23",
+      "times": [
+        "16:35",
+        "17:35",
+        "19:15",
+        "20:15"
+      ],
+      "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127068",
+      "sessions": [
+        {
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "16:35",
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127068",
+          "luxx": false,
+          "screen": "11",
+          "threeD": false,
+          "tags": [
+            "new",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "17:35",
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=126698",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "new",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "19:15",
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127071",
+          "luxx": false,
+          "screen": "11",
+          "threeD": false,
+          "tags": [
+            "new",
+            "evening",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "20:15",
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=126699",
+          "luxx": false,
+          "screen": "2",
+          "threeD": false,
+          "tags": [
+            "new",
+            "evening",
+            "seating-standard"
+          ]
+        }
+      ],
+      "slug": "jumanji-open-world",
+      "posterFile": "data/posters/jumanji-open-world.jpg",
+      "certIcon": "data/ratings/ifco-12A.svg",
+      "certLogo": "data/ratings/ifco-IFCO.svg"
+    },
+    {
+      "certSystem": "ifco",
+      "certFile": "G",
+      "title": "THE ANGRY BIRDS MOVIE 3",
+      "luxx": false,
+      "sensory": false,
+      "status": "New Release",
+      "poster": "https://media.imc.ie/wp-content/uploads/posters/112582.jpg",
+      "cert": "G",
+      "runtime": 98,
+      "release": "December 21, 2026",
+      "releaseDate": "2026-12-21",
+      "director": "John Rice",
+      "synopsis": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series.",
+      "trailer": "https://www.youtube.com/watch?v=a9DB_aUMzME",
+      "date": "2026-12-23",
+      "times": [
+        "17:25"
+      ],
+      "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127076",
+      "sessions": [
+        {
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "17:25",
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127076",
+          "luxx": false,
+          "screen": "9",
+          "threeD": false,
+          "tags": [
+            "new",
+            "matinee",
+            "seating-standard"
+          ]
+        }
+      ],
+      "slug": "the-angry-birds-movie-3",
+      "posterFile": "data/posters/the-angry-birds-movie-3.jpg",
+      "certIcon": "data/ratings/ifco-G.svg",
+      "certLogo": "data/ratings/ifco-IFCO.svg"
+    },
+    {
+      "certSystem": "ifco",
+      "certFile": "G",
+      "title": "The Cat In The Hat",
+      "luxx": false,
+      "sensory": false,
+      "status": null,
+      "poster": "https://media.imc.ie/wp-content/uploads/posters/116901.jpg",
+      "cert": "G",
+      "runtime": 125,
+      "release": "December 4, 2026",
+      "releaseDate": "2026-12-04",
+      "director": "Erica Rivinoja, Alessandro Carloni",
+      "synopsis": "Meet the Cat In The Hat you don?t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme.",
+      "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
+      "date": "2026-12-23",
+      "times": [
+        "16:30",
+        "17:15"
+      ],
+      "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127067",
+      "sessions": [
+        {
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "16:30",
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127067",
+          "luxx": false,
+          "screen": "12",
+          "threeD": false,
+          "tags": [
+            "released",
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
+          "time": "17:15",
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127141",
+          "luxx": false,
+          "screen": "7",
+          "threeD": false,
+          "tags": [
+            "released",
+            "matinee",
+            "seating-standard"
+          ]
+        }
+      ],
+      "slug": "the-cat-in-the-hat",
+      "posterFile": "data/posters/the-cat-in-the-hat.jpg",
+      "certIcon": "data/ratings/ifco-G.svg",
+      "certLogo": "data/ratings/ifco-IFCO.svg"
+    },
+    {
+      "certSystem": "ifco",
+      "certFile": "12A",
       "title": "The Hunger Games: Sunrise On The Reaping",
       "luxx": false,
       "sensory": false,
@@ -228,34 +501,19 @@
       "director": null,
       "synopsis": "THE HUNGER GAMES: SUNRISE ON THE REAPING revisits the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
       "trailer": "https://www.youtube.com/watch?v=MPjxijuBuSo",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "times": [
-        "19:45",
-        "20:00"
+        "19:45"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127042",
+      "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127065",
       "sessions": [
         {
-          "day": "Tue 22 December",
-          "date": "2026-12-22",
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
           "time": "19:45",
-          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127042",
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127065",
           "luxx": false,
           "screen": "12",
-          "threeD": false,
-          "tags": [
-            "released",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Tue 22 December",
-          "date": "2026-12-22",
-          "time": "20:00",
-          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127028",
-          "luxx": false,
-          "screen": "6",
           "threeD": false,
           "tags": [
             "released",
@@ -284,17 +542,17 @@
       "director": "Nathan Fielder",
       "synopsis": "Thirty-four days before she?s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
       "trailer": null,
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "times": [
         "19:45"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127025",
+      "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127048",
       "sessions": [
         {
-          "day": "Tue 22 December",
-          "date": "2026-12-22",
+          "day": "Wed 23 December",
+          "date": "2026-12-23",
           "time": "19:45",
-          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127025",
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127048",
           "luxx": false,
           "screen": "7",
           "threeD": false,
@@ -313,54 +571,6 @@
   ],
   "days": [
     {
-      "label": "Tue 22 Dec",
-      "url": "https://imc.ie/film-times/kilkenny-barrack-street/22-12-2026#dateD",
-      "date": "2026-12-22",
-      "films": [
-        {
-          "certSystem": "ifco",
-          "certFile": "12A",
-          "title": "Avengers: Doomsday",
-          "luxx": false,
-          "sensory": false,
-          "status": "New Release",
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
-          "cert": "12A",
-          "runtime": 165,
-          "release": "December 16, 2026",
-          "releaseDate": "2026-12-16",
-          "director": "Joe Russo, Anthony Russo",
-          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
-          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
-          "date": "2026-12-22",
-          "times": [
-            "20:25"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127138",
-          "sessions": [
-            {
-              "day": "Tue 22 December",
-              "date": "2026-12-22",
-              "time": "20:25",
-              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127138",
-              "luxx": false,
-              "screen": "11",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "avengers-doomsday",
-          "posterFile": "data/posters/avengers-doomsday.jpg",
-          "certIcon": "data/ratings/ifco-12A.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        }
-      ]
-    },
-    {
       "label": "Wed 23 Dec",
       "url": "https://imc.ie/film-times/kilkenny-barrack-street/23-12-2026#dateD",
       "date": "2026-12-23",
@@ -371,7 +581,7 @@
           "title": "Avengers: Doomsday",
           "luxx": false,
           "sensory": false,
-          "status": "New Release",
+          "status": null,
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -382,58 +592,13 @@
           "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
           "date": "2026-12-23",
           "times": [
-            "12:15",
-            "14:25",
-            "15:00",
             "15:45",
             "17:45",
             "18:30",
             "19:15"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127140",
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=124349",
           "sessions": [
-            {
-              "day": "Wed 23 December",
-              "date": "2026-12-23",
-              "time": "12:15",
-              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127140",
-              "luxx": false,
-              "screen": "4",
-              "threeD": false,
-              "tags": [
-                "new",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Wed 23 December",
-              "date": "2026-12-23",
-              "time": "14:25",
-              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127060",
-              "luxx": false,
-              "screen": "10",
-              "threeD": false,
-              "tags": [
-                "new",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Wed 23 December",
-              "date": "2026-12-23",
-              "time": "15:00",
-              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127072",
-              "luxx": false,
-              "screen": "6",
-              "threeD": false,
-              "tags": [
-                "new",
-                "matinee",
-                "seating-standard"
-              ]
-            },
             {
               "day": "Wed 23 December",
               "date": "2026-12-23",
@@ -443,7 +608,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "matinee",
                 "seating-standard"
               ]
@@ -457,7 +622,7 @@
               "screen": "10",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "matinee",
                 "seating-standard"
               ]
@@ -471,7 +636,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
@@ -485,7 +650,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
@@ -502,7 +667,7 @@
           "title": "Avengers: Doomsday",
           "luxx": true,
           "sensory": false,
-          "status": "New Release",
+          "status": null,
           "poster": "https://media.imc.ie/wp-content/uploads/posters/115392.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -513,26 +678,11 @@
           "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
           "date": "2026-12-23",
           "times": [
-            "13:00",
             "16:30",
             "20:00"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=124232",
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=124233",
           "sessions": [
-            {
-              "day": "Wed 23 December",
-              "date": "2026-12-23",
-              "time": "13:00",
-              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=124232",
-              "luxx": true,
-              "screen": "1",
-              "threeD": false,
-              "tags": [
-                "new",
-                "matinee",
-                "seating-lux"
-              ]
-            },
             {
               "day": "Wed 23 December",
               "date": "2026-12-23",
@@ -542,7 +692,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "matinee",
                 "seating-lux"
               ]
@@ -556,7 +706,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-lux"
               ]
@@ -584,43 +734,13 @@
           "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
           "date": "2026-12-23",
           "times": [
-            "12:40",
-            "13:40",
             "15:55",
             "16:55",
             "19:10",
             "20:10"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127045",
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127046",
           "sessions": [
-            {
-              "day": "Wed 23 December",
-              "date": "2026-12-23",
-              "time": "12:40",
-              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127045",
-              "luxx": false,
-              "screen": "5",
-              "threeD": false,
-              "tags": [
-                "released",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Wed 23 December",
-              "date": "2026-12-23",
-              "time": "13:40",
-              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127139",
-              "luxx": false,
-              "screen": "3",
-              "threeD": false,
-              "tags": [
-                "released",
-                "matinee",
-                "seating-standard"
-              ]
-            },
             {
               "day": "Wed 23 December",
               "date": "2026-12-23",
@@ -700,27 +820,12 @@
           "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
           "date": "2026-12-23",
           "times": [
-            "14:45",
             "17:15",
             "19:45",
             "20:00"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127054",
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127055",
           "sessions": [
-            {
-              "day": "Wed 23 December",
-              "date": "2026-12-23",
-              "time": "14:45",
-              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127054",
-              "luxx": false,
-              "screen": "8",
-              "threeD": false,
-              "tags": [
-                "released",
-                "matinee",
-                "seating-standard"
-              ]
-            },
             {
               "day": "Wed 23 December",
               "date": "2026-12-23",
@@ -775,7 +880,7 @@
           "title": "Jumanji: Open World",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/112571.jpg",
           "cert": "12A",
           "runtime": 130,
@@ -786,41 +891,13 @@
           "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
           "date": "2026-12-23",
           "times": [
-            "13:55",
-            "14:55",
             "16:35",
             "17:35",
             "19:15",
             "20:15"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127070",
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127068",
           "sessions": [
-            {
-              "day": "Wed 23 December",
-              "date": "2026-12-23",
-              "time": "13:55",
-              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127070",
-              "luxx": false,
-              "screen": "11",
-              "threeD": false,
-              "tags": [
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Wed 23 December",
-              "date": "2026-12-23",
-              "time": "14:55",
-              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=126697",
-              "luxx": false,
-              "screen": "2",
-              "threeD": false,
-              "tags": [
-                "matinee",
-                "seating-standard"
-              ]
-            },
             {
               "day": "Wed 23 December",
               "date": "2026-12-23",
@@ -830,6 +907,7 @@
               "screen": "11",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -843,6 +921,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -856,6 +935,7 @@
               "screen": "11",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -869,6 +949,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -896,40 +977,10 @@
           "trailer": "https://www.youtube.com/watch?v=a9DB_aUMzME",
           "date": "2026-12-23",
           "times": [
-            "12:15",
-            "14:45",
             "17:25"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127143",
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127076",
           "sessions": [
-            {
-              "day": "Wed 23 December",
-              "date": "2026-12-23",
-              "time": "12:15",
-              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127143",
-              "luxx": false,
-              "screen": "9",
-              "threeD": false,
-              "tags": [
-                "new",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Wed 23 December",
-              "date": "2026-12-23",
-              "time": "14:45",
-              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127075",
-              "luxx": false,
-              "screen": "9",
-              "threeD": false,
-              "tags": [
-                "new",
-                "matinee",
-                "seating-standard"
-              ]
-            },
             {
               "day": "Wed 23 December",
               "date": "2026-12-23",
@@ -967,57 +1018,11 @@
           "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
           "date": "2026-12-23",
           "times": [
-            "12:15",
-            "14:00",
-            "14:40",
             "16:30",
             "17:15"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127074",
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127067",
           "sessions": [
-            {
-              "day": "Wed 23 December",
-              "date": "2026-12-23",
-              "time": "12:15",
-              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127074",
-              "luxx": false,
-              "screen": "8",
-              "threeD": false,
-              "tags": [
-                "released",
-                "matinee",
-                "kidsclub",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Wed 23 December",
-              "date": "2026-12-23",
-              "time": "14:00",
-              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127066",
-              "luxx": false,
-              "screen": "12",
-              "threeD": false,
-              "tags": [
-                "released",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Wed 23 December",
-              "date": "2026-12-23",
-              "time": "14:40",
-              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127142",
-              "luxx": false,
-              "screen": "7",
-              "threeD": false,
-              "tags": [
-                "released",
-                "matinee",
-                "seating-standard"
-              ]
-            },
             {
               "day": "Wed 23 December",
               "date": "2026-12-23",
@@ -1206,7 +1211,7 @@
           "title": "Avengers: Doomsday",
           "luxx": false,
           "sensory": false,
-          "status": "New Release",
+          "status": null,
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -1235,7 +1240,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
@@ -1249,7 +1254,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
@@ -1263,7 +1268,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
@@ -1277,7 +1282,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
@@ -1291,7 +1296,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
@@ -1305,7 +1310,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
@@ -1322,7 +1327,7 @@
           "title": "Avengers: Doomsday",
           "luxx": true,
           "sensory": false,
-          "status": "New Release",
+          "status": null,
           "poster": "https://media.imc.ie/wp-content/uploads/posters/115392.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -1348,7 +1353,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-lux"
               ]
@@ -1362,7 +1367,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-lux"
               ]
@@ -1376,7 +1381,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-lux"
               ]
@@ -1595,7 +1600,7 @@
           "title": "Jumanji: Open World",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/112571.jpg",
           "cert": "12A",
           "runtime": 130,
@@ -1625,6 +1630,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1638,6 +1644,7 @@
               "screen": "10",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1651,6 +1658,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1664,6 +1672,7 @@
               "screen": "10",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1677,6 +1686,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1690,6 +1700,7 @@
               "screen": "10",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1703,6 +1714,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -2093,7 +2105,7 @@
           "title": "Avengers: Doomsday",
           "luxx": false,
           "sensory": false,
-          "status": "New Release",
+          "status": null,
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -2122,7 +2134,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "matinee",
                 "seating-standard"
               ]
@@ -2136,7 +2148,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "matinee",
                 "seating-standard"
               ]
@@ -2150,7 +2162,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "matinee",
                 "seating-standard"
               ]
@@ -2164,7 +2176,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "matinee",
                 "seating-standard"
               ]
@@ -2178,7 +2190,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
@@ -2192,7 +2204,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
@@ -2209,7 +2221,7 @@
           "title": "Avengers: Doomsday",
           "luxx": true,
           "sensory": false,
-          "status": "New Release",
+          "status": null,
           "poster": "https://media.imc.ie/wp-content/uploads/posters/115392.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -2235,7 +2247,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "matinee",
                 "seating-lux"
               ]
@@ -2249,7 +2261,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "matinee",
                 "seating-lux"
               ]
@@ -2263,7 +2275,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-lux"
               ]
@@ -2482,7 +2494,7 @@
           "title": "Jumanji: Open World",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/112571.jpg",
           "cert": "12A",
           "runtime": 130,
@@ -2512,6 +2524,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -2525,6 +2538,7 @@
               "screen": "10",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -2538,6 +2552,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -2551,6 +2566,7 @@
               "screen": "10",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -2564,6 +2580,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -2577,6 +2594,7 @@
               "screen": "10",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -2590,6 +2608,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -2980,7 +2999,7 @@
           "title": "Avengers: Doomsday",
           "luxx": false,
           "sensory": false,
-          "status": "New Release",
+          "status": null,
           "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -3009,7 +3028,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "matinee",
                 "seating-standard"
               ]
@@ -3023,7 +3042,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "matinee",
                 "seating-standard"
               ]
@@ -3037,7 +3056,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "matinee",
                 "seating-standard"
               ]
@@ -3051,7 +3070,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "matinee",
                 "seating-standard"
               ]
@@ -3065,7 +3084,7 @@
               "screen": "5",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
@@ -3079,7 +3098,7 @@
               "screen": "4",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-standard"
               ]
@@ -3096,7 +3115,7 @@
           "title": "Avengers: Doomsday",
           "luxx": true,
           "sensory": false,
-          "status": "New Release",
+          "status": null,
           "poster": "https://media.imc.ie/wp-content/uploads/posters/115392.jpg",
           "cert": "12A",
           "runtime": 165,
@@ -3122,7 +3141,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "matinee",
                 "seating-lux"
               ]
@@ -3136,7 +3155,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "matinee",
                 "seating-lux"
               ]
@@ -3150,7 +3169,7 @@
               "screen": "1",
               "threeD": false,
               "tags": [
-                "new",
+                "released",
                 "evening",
                 "seating-lux"
               ]
@@ -3369,7 +3388,7 @@
           "title": "Jumanji: Open World",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/112571.jpg",
           "cert": "12A",
           "runtime": 130,
@@ -3399,6 +3418,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -3412,6 +3432,7 @@
               "screen": "10",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -3425,6 +3446,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -3438,6 +3460,7 @@
               "screen": "10",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -3451,6 +3474,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -3464,6 +3488,7 @@
               "screen": "10",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -3477,6 +3502,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -3811,6 +3837,772 @@
           "slug": "you-can-see-everything",
           "posterFile": "data/posters/you-can-see-everything.jpg",
           "certIcon": "data/ratings/ifco-15A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        }
+      ]
+    },
+    {
+      "label": "Wed 30 Dec",
+      "url": "https://imc.ie/film-times/kilkenny-barrack-street/30-12-2026#dateD",
+      "date": "2026-12-30",
+      "films": [
+        {
+          "certSystem": "ifco",
+          "certFile": "TBC",
+          "title": "ATHIMANOHARAM",
+          "luxx": false,
+          "sensory": false,
+          "status": "Coming Soon",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/117918.jpg",
+          "cert": "TBC",
+          "runtime": 100,
+          "release": "December 27, 2026",
+          "releaseDate": "2026-12-27",
+          "director": "Tharun Moorthy",
+          "synopsis": "A police Sub-Inspector faces mounting pressures at work while struggling with personal difficulties, forcing him to balance the demands of his duty with challenges in his private life.",
+          "trailer": null,
+          "date": "2026-12-30",
+          "times": [
+            "19:45"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127236",
+          "sessions": [
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "19:45",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127236",
+              "luxx": false,
+              "screen": "7",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "athimanoharam",
+          "posterFile": "data/posters/athimanoharam.jpg",
+          "certIcon": "data/ratings/ifco-TBC.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Avengers: Doomsday",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
+          "cert": "12A",
+          "runtime": 165,
+          "release": "December 16, 2026",
+          "releaseDate": "2026-12-16",
+          "director": "Joe Russo, Anthony Russo",
+          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+          "date": "2026-12-30",
+          "times": [
+            "12:00",
+            "12:45",
+            "15:15",
+            "16:00",
+            "18:30",
+            "19:15"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127300",
+          "sessions": [
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "12:00",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127300",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "12:45",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127176",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "15:15",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127301",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "16:00",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127177",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "18:30",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127302",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "19:15",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127178",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "avengers-doomsday",
+          "posterFile": "data/posters/avengers-doomsday.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Avengers: Doomsday",
+          "luxx": true,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/115392.jpg",
+          "cert": "12A",
+          "runtime": 165,
+          "release": "December 16, 2026",
+          "releaseDate": "2026-12-16",
+          "director": "Joe Russo, Anthony Russo",
+          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+          "date": "2026-12-30",
+          "times": [
+            "13:30",
+            "16:45",
+            "20:00"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127164",
+          "sessions": [
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "13:30",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127164",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "16:45",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127165",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "20:00",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127166",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-lux"
+              ]
+            }
+          ],
+          "slug": "avengers-doomsday",
+          "posterFile": "data/posters/avengers-doomsday.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Dune: Part Three",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
+          "cert": "12A",
+          "runtime": 150,
+          "release": "December 15, 2026",
+          "releaseDate": "2026-12-15",
+          "director": "Denis Villeneuve",
+          "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+          "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+          "date": "2026-12-30",
+          "times": [
+            "12:40",
+            "13:40",
+            "15:55",
+            "16:55",
+            "19:10",
+            "20:10"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127212",
+          "sessions": [
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "12:40",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127212",
+              "luxx": false,
+              "screen": "11",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "13:40",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127197",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "15:55",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127213",
+              "luxx": false,
+              "screen": "11",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "16:55",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127198",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "19:10",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127214",
+              "luxx": false,
+              "screen": "11",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "20:10",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127199",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "dune-part-three",
+          "posterFile": "data/posters/dune-part-three.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Focker-In-Law",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112607.jpg",
+          "cert": "12A",
+          "runtime": 106,
+          "release": "November 25, 2026",
+          "releaseDate": "2026-11-25",
+          "director": "John Hamburg",
+          "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
+          "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
+          "date": "2026-12-30",
+          "times": [
+            "18:00",
+            "20:35"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127257",
+          "sessions": [
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "18:00",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127257",
+              "luxx": false,
+              "screen": "8",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "20:35",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127258",
+              "luxx": false,
+              "screen": "8",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "focker-in-law",
+          "posterFile": "data/posters/focker-in-law.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Jumanji: Open World",
+          "luxx": false,
+          "sensory": false,
+          "status": "New Release",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112571.jpg",
+          "cert": "12A",
+          "runtime": 130,
+          "release": "December 23, 2026",
+          "releaseDate": "2026-12-23",
+          "director": "Jake Kasdan",
+          "synopsis": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
+          "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
+          "date": "2026-12-30",
+          "times": [
+            "12:15",
+            "13:45",
+            "14:55",
+            "16:30",
+            "17:35",
+            "19:15",
+            "20:15"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=126712",
+          "sessions": [
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "12:15",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=126712",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "13:45",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127287",
+              "luxx": false,
+              "screen": "10",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "14:55",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=126713",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "16:30",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127288",
+              "luxx": false,
+              "screen": "10",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "17:35",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=126714",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "19:15",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127289",
+              "luxx": false,
+              "screen": "10",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "20:15",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=126715",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "jumanji-open-world",
+          "posterFile": "data/posters/jumanji-open-world.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "G",
+          "title": "THE ANGRY BIRDS MOVIE 3",
+          "luxx": false,
+          "sensory": false,
+          "status": "New Release",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112582.jpg",
+          "cert": "G",
+          "runtime": 98,
+          "release": "December 21, 2026",
+          "releaseDate": "2026-12-21",
+          "director": "John Rice",
+          "synopsis": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series.",
+          "trailer": "https://www.youtube.com/watch?v=a9DB_aUMzME",
+          "date": "2026-12-30",
+          "times": [
+            "12:15",
+            "12:45",
+            "14:35",
+            "15:05",
+            "17:25"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127323",
+          "sessions": [
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "12:15",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127323",
+              "luxx": false,
+              "screen": "6",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "12:45",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127233",
+              "luxx": false,
+              "screen": "7",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "14:35",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127322",
+              "luxx": false,
+              "screen": "6",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "15:05",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127234",
+              "luxx": false,
+              "screen": "7",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "17:25",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127321",
+              "luxx": false,
+              "screen": "6",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "the-angry-birds-movie-3",
+          "posterFile": "data/posters/the-angry-birds-movie-3.jpg",
+          "certIcon": "data/ratings/ifco-G.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "G",
+          "title": "The Cat In The Hat",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/116901.jpg",
+          "cert": "G",
+          "runtime": 125,
+          "release": "December 4, 2026",
+          "releaseDate": "2026-12-04",
+          "director": "Erica Rivinoja, Alessandro Carloni",
+          "synopsis": "Meet the Cat In The Hat you don?t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme.",
+          "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
+          "date": "2026-12-30",
+          "times": [
+            "12:45",
+            "15:20"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127255",
+          "sessions": [
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "12:45",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127255",
+              "luxx": false,
+              "screen": "8",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "15:20",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127256",
+              "luxx": false,
+              "screen": "8",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "the-cat-in-the-hat",
+          "posterFile": "data/posters/the-cat-in-the-hat.jpg",
+          "certIcon": "data/ratings/ifco-G.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "The Hunger Games: Sunrise On The Reaping",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105537.jpg",
+          "cert": "12A",
+          "runtime": 158,
+          "release": "November 18, 2026",
+          "releaseDate": "2026-11-18",
+          "director": null,
+          "synopsis": "THE HUNGER GAMES: SUNRISE ON THE REAPING revisits the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+          "trailer": "https://www.youtube.com/watch?v=MPjxijuBuSo",
+          "date": "2026-12-30",
+          "times": [
+            "13:20",
+            "16:40",
+            "20:00"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127272",
+          "sessions": [
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "13:20",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127272",
+              "luxx": false,
+              "screen": "9",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "16:40",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127273",
+              "luxx": false,
+              "screen": "9",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Wed 30 December",
+              "date": "2026-12-30",
+              "time": "20:00",
+              "book": "https://booking.imc.ie/booking/?cinema=kilkennybarrackstreet&stage=tickets&perf=127274",
+              "luxx": false,
+              "screen": "9",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "the-hunger-games-sunrise-on-the-reaping",
+          "posterFile": "data/posters/the-hunger-games-sunrise-on-the-reaping.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
           "certLogo": "data/ratings/ifco-IFCO.svg"
         }
       ]
@@ -4823,11 +5615,8 @@
     }
   ],
   "log": [
-    "kilkenny-barrack-street: no films on the film-times page",
-    "kilkenny: 520 https://imc.ie/film-times/kilkenny/today/",
     "page failed: home 520 https://imc.ie/kilkenny-barrack-street",
-    "today: 0 films parsed",
-    "day-22-12-2026-dated: 1 films parsed",
+    "today: 9 films parsed",
     "day-23-12-2026-dated: 9 films parsed",
     "day-24-12-2026-dated: 0 films parsed",
     "day-25-12-2026-dated: 0 films parsed",
@@ -4835,12 +5624,12 @@
     "day-27-12-2026-dated: 11 films parsed",
     "day-28-12-2026-dated: 11 films parsed",
     "day-29-12-2026-dated: 11 films parsed",
+    "day-30-12-2026-dated: 9 films parsed",
     "advance: 3 films parsed",
     "page failed: kids 520 https://imc.ie/kids-club/kilkenny-barrack-street/",
     "luxx: 2 films parsed",
-    "booking pages read: 7 (Wed, Sun, Mon, Tue)",
+    "booking pages read: 8 (Wed, Sun, Mon, Tue)",
     "prices: 18 ticket types, 3 bundles, 12 products",
-    "kept previous today",
     "kept previous kidsClub",
     "kept previous banners",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
@@ -4854,8 +5643,7 @@
           "Wed"
         ],
         "seenOn": [
-          "evening",
-          "matinee"
+          "evening"
         ]
       },
       {
@@ -4867,8 +5655,7 @@
           "Tue"
         ],
         "seenOn": [
-          "evening",
-          "matinee"
+          "evening"
         ]
       },
       {
@@ -4894,8 +5681,7 @@
           "Tue"
         ],
         "seenOn": [
-          "evening",
-          "matinee"
+          "evening"
         ]
       },
       {
@@ -4949,8 +5735,7 @@
           "Tue"
         ],
         "seenOn": [
-          "evening",
-          "matinee"
+          "evening"
         ]
       },
       {
@@ -4960,7 +5745,8 @@
           "Sun"
         ],
         "seenOn": [
-          "evening"
+          "evening",
+          "matinee"
         ]
       },
       {
@@ -4970,7 +5756,8 @@
           "Sun"
         ],
         "seenOn": [
-          "evening"
+          "evening",
+          "matinee"
         ]
       },
       {
@@ -4987,7 +5774,7 @@
         "name": "Kids Club",
         "price": "€5.00",
         "days": [
-          "Wed"
+          "Sun"
         ],
         "seenOn": [
           "kids"
@@ -4997,7 +5784,7 @@
         "name": "Kids Club Adult",
         "price": "€5.00",
         "days": [
-          "Wed"
+          "Sun"
         ],
         "seenOn": [
           "kids"
@@ -5007,7 +5794,7 @@
         "name": "Kids Club Meal Deal",
         "price": "€9.50",
         "days": [
-          "Wed"
+          "Sun"
         ],
         "seenOn": [
           "kids"
@@ -5017,6 +5804,7 @@
         "name": "LUXX Recliner",
         "price": "€15.50",
         "days": [
+          "Sun",
           "Wed"
         ],
         "seenOn": [
@@ -5084,7 +5872,8 @@
           "Tue"
         ],
         "seenOn": [
-          "evening"
+          "evening",
+          "matinee"
         ],
         "file": "data/products/t1mcb.jpg"
       },
@@ -5320,7 +6109,7 @@
         "file": "data/products/nacholargchese.jpg"
       }
     ],
-    "checked": "2026-12-22T22:22:12.849Z",
+    "checked": "2026-12-23T17:07:59.589Z",
     "sampledDays": [
       "Wed",
       "Sun",
@@ -5328,7 +6117,7 @@
       "Tue"
     ]
   },
-  "checked": "2026-12-22T22:22:22.745Z",
+  "checked": "2026-12-23T17:08:10.712Z",
   "blocked": false,
   "ratings": {
     "bbfc": {
