@@ -1,7 +1,7 @@
 {
   "id": "athlone",
   "cinema": "IMC Athlone",
-  "source": "https://imc.ie/athlone",
+  "source": null,
   "updated": "2026-12-24T14:01:58.956Z",
   "today": [
     {
@@ -3171,23 +3171,14 @@
     }
   ],
   "log": [
-    "athlone: no films on the film-times page",
-    "home: 1 films parsed",
-    "today: 0 films parsed",
-    "day-24-12-2026-dated: 0 films parsed",
-    "day-25-12-2026-dated: 0 films parsed",
-    "day failed: https://imc.ie/film-times/athlone/26-12-2026#dateD 520 https://imc.ie/film-times/athlone/26-12-2026#dateD",
-    "day-27-12-2026-dated: 5 films parsed",
-    "day-28-12-2026-dated: 5 films parsed",
-    "day-29-12-2026-dated: 5 films parsed",
-    "day-30-12-2026-dated: 5 films parsed",
-    "day-31-12-2026-dated: 4 films parsed",
-    "advance: 1 films parsed",
-    "kids: 2 films parsed",
-    "luxx: 3 films parsed",
-    "booking pages read: 9 (Sun, Mon, Tue, Wed, Thu)",
-    "prices: 17 ticket types, 4 bundles, 9 products",
+    "athlone: 520 https://imc.ie/film-times/athlone/today/",
+    "no working imc.ie address for athlone",
     "kept previous today",
+    "kept previous days",
+    "kept previous comingSoon",
+    "kept previous kidsClub",
+    "kept previous luxx",
+    "kept previous banners",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
   "prices": {
@@ -3646,7 +3637,7 @@
       "Thu"
     ]
   },
-  "checked": "2026-12-24T14:03:02.601Z",
+  "checked": "2026-12-24T22:05:53.546Z",
   "blocked": false,
   "ratings": {
     "bbfc": {

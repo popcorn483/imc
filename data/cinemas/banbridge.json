@@ -1,7 +1,7 @@
 {
   "id": "banbridge",
   "cinema": "IMC Banbridge",
-  "source": "https://imc.ie/banbridge",
+  "source": null,
   "updated": "2026-12-24T13:56:30.654Z",
   "today": [
     {
@@ -1962,23 +1962,10 @@
     }
   ],
   "log": [
-    "banbridge: no films on the film-times page",
-    "page failed: home 520 https://imc.ie/banbridge",
-    "today: 0 films parsed",
-    "day-24-12-2026-dated: 0 films parsed",
-    "day-25-12-2026-dated: 0 films parsed",
-    "day-26-12-2026-dated: 0 films parsed",
-    "day-27-12-2026-dated: 5 films parsed",
-    "day-28-12-2026-dated: 4 films parsed",
-    "day failed: https://imc.ie/film-times/banbridge/29-12-2026#dateD 520 https://imc.ie/film-times/banbridge/29-12-2026#dateD",
-    "day failed: https://imc.ie/film-times/banbridge/30-12-2026#dateD 520 https://imc.ie/film-times/banbridge/30-12-2026#dateD",
-    "day failed: https://imc.ie/film-times/banbridge/31-12-2026#dateD 520 https://imc.ie/film-times/banbridge/31-12-2026#dateD",
-    "page failed: advance 520 https://imc.ie/advance-bookings/banbridge/",
-    "page failed: kids 520 https://imc.ie/kids-club/banbridge/",
-    "luxx: 0 films parsed",
-    "booking pages read: 4 (Sun, Mon)",
-    "prices: 4 ticket types, 0 bundles, 8 products",
+    "banbridge: 520 https://imc.ie/film-times/banbridge/today/",
+    "no working imc.ie address for banbridge",
     "kept previous today",
+    "kept previous days",
     "kept previous comingSoon",
     "kept previous kidsClub",
     "kept previous banners",
@@ -2158,7 +2145,7 @@
       "Mon"
     ]
   },
-  "checked": "2026-12-24T13:59:25.803Z",
+  "checked": "2026-12-24T22:02:27.102Z",
   "blocked": false,
   "ratings": {
     "bbfc": {

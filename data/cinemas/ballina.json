@@ -2,7 +2,7 @@
   "id": "ballina",
   "cinema": "IMC Ballina",
   "source": "https://imc.ie/ballina",
-  "updated": "2026-12-24T14:03:02.604Z",
+  "updated": "2026-12-24T22:05:53.549Z",
   "today": [
     {
       "certSystem": "ifco",
@@ -290,12 +290,6 @@
     }
   ],
   "days": [
-    {
-      "label": "Thu 24 Dec",
-      "url": "https://imc.ie/film-times/ballina/24-12-2026#dateD",
-      "date": "2026-12-24",
-      "films": []
-    },
     {
       "label": "Fri 25 Dec",
       "url": "https://imc.ie/film-times/ballina/25-12-2026#dateD",
@@ -1984,6 +1978,297 @@
           "certLogo": "data/ratings/ifco-IFCO.svg"
         }
       ]
+    },
+    {
+      "label": "Thu 31 Dec",
+      "url": "https://imc.ie/film-times/ballina/31-12-2026#dateD",
+      "date": "2026-12-31",
+      "films": [
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Avengers: Doomsday",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
+          "cert": "12A",
+          "runtime": 165,
+          "release": "December 16, 2026",
+          "releaseDate": "2026-12-16",
+          "director": "Joe Russo, Anthony Russo",
+          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+          "date": "2026-12-31",
+          "times": [
+            "13:15",
+            "15:45",
+            "16:30"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=ballina&stage=tickets&perf=80583",
+          "sessions": [
+            {
+              "day": "Thu 31 December",
+              "date": "2026-12-31",
+              "time": "13:15",
+              "book": "https://booking.imc.ie/booking/?cinema=ballina&stage=tickets&perf=80583",
+              "luxx": false,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Thu 31 December",
+              "date": "2026-12-31",
+              "time": "15:45",
+              "book": "https://booking.imc.ie/booking/?cinema=ballina&stage=tickets&perf=80585",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Thu 31 December",
+              "date": "2026-12-31",
+              "time": "16:30",
+              "book": "https://booking.imc.ie/booking/?cinema=ballina&stage=tickets&perf=80584",
+              "luxx": false,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "avengers-doomsday",
+          "posterFile": "data/posters/avengers-doomsday.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Dune: Part Three",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
+          "cert": "12A",
+          "runtime": 150,
+          "release": "December 15, 2026",
+          "releaseDate": "2026-12-15",
+          "director": "Denis Villeneuve",
+          "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+          "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+          "date": "2026-12-31",
+          "times": [
+            "13:40",
+            "16:55"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=ballina&stage=tickets&perf=80581",
+          "sessions": [
+            {
+              "day": "Thu 31 December",
+              "date": "2026-12-31",
+              "time": "13:40",
+              "book": "https://booking.imc.ie/booking/?cinema=ballina&stage=tickets&perf=80581",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Thu 31 December",
+              "date": "2026-12-31",
+              "time": "16:55",
+              "book": "https://booking.imc.ie/booking/?cinema=ballina&stage=tickets&perf=80582",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "dune-part-three",
+          "posterFile": "data/posters/dune-part-three.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Jumanji: Open World",
+          "luxx": false,
+          "sensory": false,
+          "status": "New Release",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112571.jpg",
+          "cert": "12A",
+          "runtime": 130,
+          "release": "December 23, 2026",
+          "releaseDate": "2026-12-23",
+          "director": "Jake Kasdan",
+          "synopsis": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
+          "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
+          "date": "2026-12-31",
+          "times": [
+            "12:15",
+            "13:55",
+            "14:55",
+            "16:35",
+            "17:35"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=ballina&stage=tickets&perf=80429",
+          "sessions": [
+            {
+              "day": "Thu 31 December",
+              "date": "2026-12-31",
+              "time": "12:15",
+              "book": "https://booking.imc.ie/booking/?cinema=ballina&stage=tickets&perf=80429",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Thu 31 December",
+              "date": "2026-12-31",
+              "time": "13:55",
+              "book": "https://booking.imc.ie/booking/?cinema=ballina&stage=tickets&perf=80588",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Thu 31 December",
+              "date": "2026-12-31",
+              "time": "14:55",
+              "book": "https://booking.imc.ie/booking/?cinema=ballina&stage=tickets&perf=80430",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Thu 31 December",
+              "date": "2026-12-31",
+              "time": "16:35",
+              "book": "https://booking.imc.ie/booking/?cinema=ballina&stage=tickets&perf=80589",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Thu 31 December",
+              "date": "2026-12-31",
+              "time": "17:35",
+              "book": "https://booking.imc.ie/booking/?cinema=ballina&stage=tickets&perf=80431",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "jumanji-open-world",
+          "posterFile": "data/posters/jumanji-open-world.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "G",
+          "title": "THE ANGRY BIRDS MOVIE 3",
+          "luxx": false,
+          "sensory": false,
+          "status": "New Release",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112582.jpg",
+          "cert": "G",
+          "runtime": 98,
+          "release": "December 21, 2026",
+          "releaseDate": "2026-12-21",
+          "director": "John Rice",
+          "synopsis": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series.",
+          "trailer": "https://www.youtube.com/watch?v=a9DB_aUMzME",
+          "date": "2026-12-31",
+          "times": [
+            "13:40",
+            "16:00"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=ballina&stage=tickets&perf=80586",
+          "sessions": [
+            {
+              "day": "Thu 31 December",
+              "date": "2026-12-31",
+              "time": "13:40",
+              "book": "https://booking.imc.ie/booking/?cinema=ballina&stage=tickets&perf=80586",
+              "luxx": false,
+              "screen": "6",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Thu 31 December",
+              "date": "2026-12-31",
+              "time": "16:00",
+              "book": "https://booking.imc.ie/booking/?cinema=ballina&stage=tickets&perf=80587",
+              "luxx": false,
+              "screen": "6",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "the-angry-birds-movie-3",
+          "posterFile": "data/posters/the-angry-birds-movie-3.jpg",
+          "certIcon": "data/ratings/ifco-G.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        }
+      ]
     }
   ],
   "comingSoon": [
@@ -2787,22 +3072,21 @@
     "ballina: no films on the film-times page",
     "page failed: home 520 https://imc.ie/ballina",
     "today: 0 films parsed",
-    "day-24-12-2026-dated: 0 films parsed",
+    "day failed: https://imc.ie/film-times/ballina/24-12-2026#dateD 520 https://imc.ie/film-times/ballina/24-12-2026#dateD",
     "day-25-12-2026-dated: 0 films parsed",
     "day-26-12-2026-dated: 0 films parsed",
     "day-27-12-2026-dated: 5 films parsed",
     "day-28-12-2026-dated: 5 films parsed",
     "day-29-12-2026-dated: 5 films parsed",
     "day-30-12-2026-dated: 5 films parsed",
-    "day failed: https://imc.ie/film-times/ballina/31-12-2026#dateD 520 https://imc.ie/film-times/ballina/31-12-2026#dateD",
+    "day-31-12-2026-dated: 4 films parsed",
     "advance: 0 films parsed",
-    "page failed: kids 520 https://imc.ie/kids-club/ballina/",
+    "kids: 1 films parsed",
     "luxx: 0 films parsed",
-    "booking pages read: 6 (Sun, Mon, Tue, Wed)",
-    "prices: 14 ticket types, 2 bundles, 9 products",
+    "booking pages read: 7 (Sun, Mon, Tue, Wed, Thu)",
+    "prices: 15 ticket types, 2 bundles, 9 products",
     "kept previous today",
     "kept previous comingSoon",
-    "kept previous kidsClub",
     "kept previous banners",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
@@ -2916,7 +3200,8 @@
         "days": [
           "Mon",
           "Tue",
-          "Wed"
+          "Wed",
+          "Thu"
         ],
         "seenOn": [
           "evening"
@@ -2937,6 +3222,16 @@
         "price": "€12.50",
         "days": [
           "Wed"
+        ],
+        "seenOn": [
+          "evening"
+        ]
+      },
+      {
+        "name": "Crazy Thursday",
+        "price": "€7.50",
+        "days": [
+          "Thu"
         ],
         "seenOn": [
           "evening"
@@ -2982,7 +3277,8 @@
         "days": [
           "Sun",
           "Mon",
-          "Tue"
+          "Tue",
+          "Thu"
         ],
         "seenOn": [
           "evening",
@@ -2999,7 +3295,8 @@
           "Sun",
           "Mon",
           "Tue",
-          "Wed"
+          "Wed",
+          "Thu"
         ],
         "seenOn": [
           "evening",
@@ -3017,7 +3314,8 @@
           "Sun",
           "Mon",
           "Tue",
-          "Wed"
+          "Wed",
+          "Thu"
         ],
         "seenOn": [
           "evening",
@@ -3034,7 +3332,8 @@
           "Sun",
           "Mon",
           "Tue",
-          "Wed"
+          "Wed",
+          "Thu"
         ],
         "seenOn": [
           "evening",
@@ -3051,7 +3350,8 @@
           "Sun",
           "Mon",
           "Tue",
-          "Wed"
+          "Wed",
+          "Thu"
         ],
         "seenOn": [
           "evening",
@@ -3068,7 +3368,8 @@
           "Sun",
           "Mon",
           "Tue",
-          "Wed"
+          "Wed",
+          "Thu"
         ],
         "seenOn": [
           "evening",
@@ -3085,7 +3386,8 @@
           "Sun",
           "Mon",
           "Tue",
-          "Wed"
+          "Wed",
+          "Thu"
         ],
         "seenOn": [
           "evening",
@@ -3102,7 +3404,8 @@
           "Sun",
           "Mon",
           "Tue",
-          "Wed"
+          "Wed",
+          "Thu"
         ],
         "seenOn": [
           "evening",
@@ -3119,7 +3422,8 @@
           "Sun",
           "Mon",
           "Tue",
-          "Wed"
+          "Wed",
+          "Thu"
         ],
         "seenOn": [
           "evening",
@@ -3136,7 +3440,8 @@
           "Sun",
           "Mon",
           "Tue",
-          "Wed"
+          "Wed",
+          "Thu"
         ],
         "seenOn": [
           "evening",
@@ -3153,7 +3458,8 @@
           "Sun",
           "Mon",
           "Tue",
-          "Wed"
+          "Wed",
+          "Thu"
         ],
         "seenOn": [
           "evening",
@@ -3163,15 +3469,16 @@
         "file": "data/products/nacholargchese.jpg"
       }
     ],
-    "checked": "2026-12-24T14:04:38.320Z",
+    "checked": "2026-12-24T22:07:06.877Z",
     "sampledDays": [
       "Sun",
       "Mon",
       "Tue",
-      "Wed"
+      "Wed",
+      "Thu"
     ]
   },
-  "checked": "2026-12-24T14:04:47.894Z",
+  "checked": "2026-12-24T22:07:16.604Z",
   "blocked": false,
   "ratings": {
     "bbfc": {

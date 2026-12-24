@@ -2,7 +2,7 @@
   "id": "galway",
   "cinema": "IMC Galway",
   "source": "https://imc.ie/galway-headford-road",
-  "updated": "2026-12-24T14:14:35.306Z",
+  "updated": "2026-12-24T22:18:30.423Z",
   "today": [
     {
       "certSystem": "ifco",
@@ -88,6 +88,12 @@
     }
   ],
   "days": [
+    {
+      "label": "Thu 24 Dec",
+      "url": "https://imc.ie/film-times/galway-headford-road/24-12-2026#dateD",
+      "date": "2026-12-24",
+      "films": []
+    },
     {
       "label": "Fri 25 Dec",
       "url": "https://imc.ie/film-times/galway-headford-road/25-12-2026#dateD",
@@ -5239,7 +5245,7 @@
     "galway: 520 https://imc.ie/film-times/galway/today/",
     "page failed: home 520 https://imc.ie/galway-headford-road",
     "today: 0 films parsed",
-    "day failed: https://imc.ie/film-times/galway-headford-road/24-12-2026#dateD 520 https://imc.ie/film-times/galway-headford-road/24-12-2026#dateD",
+    "day-24-12-2026-dated: 0 films parsed",
     "day-25-12-2026-dated: 0 films parsed",
     "day-26-12-2026-dated: 0 films parsed",
     "day-27-12-2026-dated: 12 films parsed",
@@ -5693,7 +5699,7 @@
         "file": "data/products/nacholargchese.jpg"
       }
     ],
-    "checked": "2026-12-24T14:16:39.658Z",
+    "checked": "2026-12-24T22:19:43.879Z",
     "sampledDays": [
       "Sun",
       "Mon",
@@ -5702,7 +5708,7 @@
       "Thu"
     ]
   },
-  "checked": "2026-12-24T14:16:53.839Z",
+  "checked": "2026-12-24T22:19:58.095Z",
   "blocked": false,
   "ratings": {
     "bbfc": {

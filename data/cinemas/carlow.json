@@ -2,7 +2,7 @@
   "id": "carlow",
   "cinema": "IMC Carlow",
   "source": "https://imc.ie/carlow",
-  "updated": "2026-12-24T14:09:21.671Z",
+  "updated": "2026-12-24T22:12:14.972Z",
   "today": [
     {
       "certSystem": "ifco",
@@ -4558,12 +4558,11 @@
     "day-30-12-2026-dated: 10 films parsed",
     "day-31-12-2026-dated: 8 films parsed",
     "advance: 5 films parsed",
-    "page failed: kids 520 https://imc.ie/kids-club/carlow/",
+    "kids: 2 films parsed",
     "luxx: 0 films parsed",
-    "booking pages read: 7 (Sun, Mon, Tue, Wed, Thu)",
+    "booking pages read: 9 (Sun, Mon, Tue, Wed, Thu)",
     "prices: 15 ticket types, 2 bundles, 12 products",
     "kept previous today",
-    "kept previous kidsClub",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
   "prices": {
@@ -4717,6 +4716,8 @@
         "name": "Kids Club",
         "price": "€5.00",
         "days": [
+          "Fri",
+          "Sat",
           "Sun"
         ],
         "seenOn": [
@@ -4727,6 +4728,8 @@
         "name": "Kids Club Adult",
         "price": "€5.00",
         "days": [
+          "Fri",
+          "Sat",
           "Sun"
         ],
         "seenOn": [
@@ -4737,6 +4740,8 @@
         "name": "Kids Club Meal Deal",
         "price": "€9.50",
         "days": [
+          "Fri",
+          "Sat",
           "Sun"
         ],
         "seenOn": [
@@ -4791,12 +4796,14 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
-          "kids"
+          "kids",
+          "matinee"
         ],
         "file": "data/products/flexi.jpg"
       },
@@ -4809,12 +4816,14 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
-          "kids"
+          "kids",
+          "matinee"
         ],
         "file": "data/products/maltesers.jpg"
       },
@@ -4827,12 +4836,14 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
-          "kids"
+          "kids",
+          "matinee"
         ],
         "file": "data/products/minstrels.jpg"
       },
@@ -4845,12 +4856,14 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
-          "kids"
+          "kids",
+          "matinee"
         ],
         "file": "data/products/ttc.jpg"
       },
@@ -4863,12 +4876,14 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
-          "kids"
+          "kids",
+          "matinee"
         ],
         "file": "data/products/combotest.jpg"
       },
@@ -4881,12 +4896,14 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
-          "kids"
+          "kids",
+          "matinee"
         ],
         "file": "data/products/lccc.jpg"
       },
@@ -4899,12 +4916,14 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
-          "kids"
+          "kids",
+          "matinee"
         ],
         "file": "data/products/onkt.jpg"
       },
@@ -4917,12 +4936,14 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
-          "kids"
+          "kids",
+          "matinee"
         ],
         "file": "data/products/scon.jpg"
       },
@@ -4935,12 +4956,14 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
-          "kids"
+          "kids",
+          "matinee"
         ],
         "file": "data/products/softserve1.jpg"
       },
@@ -4953,12 +4976,14 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
-          "kids"
+          "kids",
+          "matinee"
         ],
         "file": "data/products/softserve2.jpg"
       },
@@ -4971,12 +4996,14 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
-          "kids"
+          "kids",
+          "matinee"
         ],
         "file": "data/products/softserve3.jpg"
       },
@@ -4989,17 +5016,19 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
-          "kids"
+          "kids",
+          "matinee"
         ],
         "file": "data/products/nacholargchese.jpg"
       }
     ],
-    "checked": "2026-12-24T14:10:09.627Z",
+    "checked": "2026-12-24T22:12:39.855Z",
     "sampledDays": [
       "Sun",
       "Mon",
@@ -5008,7 +5037,7 @@
       "Thu"
     ]
   },
-  "checked": "2026-12-24T14:10:20.206Z",
+  "checked": "2026-12-24T22:12:53.091Z",
   "blocked": false,
   "ratings": {
     "bbfc": {
