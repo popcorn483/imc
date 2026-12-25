@@ -2,7 +2,7 @@
   "id": "dunlaoghaire",
   "cinema": "IMC Dún Laoghaire",
   "source": "https://imc.ie/dun-laoghaire",
-  "updated": "2026-12-25T14:08:52.602Z",
+  "updated": "2026-12-25T22:16:29.460Z",
   "today": [
     {
       "certSystem": "ifco",
@@ -212,12 +212,6 @@
     }
   ],
   "days": [
-    {
-      "label": "Fri 25 Dec",
-      "url": "https://imc.ie/film-times/dun-laoghaire/25-12-2026#dateD",
-      "date": "2026-12-25",
-      "films": []
-    },
     {
       "label": "Sat 26 Dec",
       "url": "https://imc.ie/film-times/dun-laoghaire/26-12-2026#dateD",
@@ -6652,10 +6646,10 @@
   ],
   "log": [
     "dun-laoghaire: no films on the film-times page",
-    "dunlaoghaire: no films on the film-times page",
+    "dunlaoghaire: 520 https://imc.ie/film-times/dunlaoghaire/today/",
     "home: 1 films parsed",
     "today: 0 films parsed",
-    "day-25-12-2026-dated: 0 films parsed",
+    "day failed: https://imc.ie/film-times/dun-laoghaire/25-12-2026#dateD 520 https://imc.ie/film-times/dun-laoghaire/25-12-2026#dateD",
     "day-26-12-2026-dated: 0 films parsed",
     "day-27-12-2026-dated: 13 films parsed",
     "day-28-12-2026-dated: 13 films parsed",
@@ -6664,12 +6658,11 @@
     "day-31-12-2026-dated: 9 films parsed",
     "day failed: https://imc.ie/film-times/dun-laoghaire/01-01-2027#dateD 520 https://imc.ie/film-times/dun-laoghaire/01-01-2027#dateD",
     "advance: 7 films parsed",
-    "page failed: kids 520 https://imc.ie/kids-club/dun-laoghaire/",
+    "kids: 1 films parsed",
     "luxx: 4 films parsed",
-    "booking pages read: 8 (Sun, Mon, Tue, Wed, Thu)",
+    "booking pages read: 10 (Sun, Mon, Tue, Wed, Thu)",
     "prices: 17 ticket types, 4 bundles, 12 products",
     "kept previous today",
-    "kept previous kidsClub",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
   "prices": {
@@ -6823,6 +6816,7 @@
         "name": "Kids Club",
         "price": "€5.00",
         "days": [
+          "Sat",
           "Sun"
         ],
         "seenOn": [
@@ -6833,6 +6827,7 @@
         "name": "Kids Club Adult",
         "price": "€5.00",
         "days": [
+          "Sat",
           "Sun"
         ],
         "seenOn": [
@@ -6843,6 +6838,7 @@
         "name": "Kids Club Meal Deal",
         "price": "€9.50",
         "days": [
+          "Sat",
           "Sun"
         ],
         "seenOn": [
@@ -6943,12 +6939,13 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
           "kids",
+          "matinee",
           "luxx"
         ],
         "file": "data/products/flexi.jpg"
@@ -6962,12 +6959,13 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
           "kids",
+          "matinee",
           "luxx"
         ],
         "file": "data/products/maltesers.jpg"
@@ -6981,12 +6979,13 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
           "kids",
+          "matinee",
           "luxx"
         ],
         "file": "data/products/minstrels.jpg"
@@ -7000,12 +6999,13 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
           "kids",
+          "matinee",
           "luxx"
         ],
         "file": "data/products/ttc.jpg"
@@ -7019,12 +7019,13 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
           "kids",
+          "matinee",
           "luxx"
         ],
         "file": "data/products/combotest.jpg"
@@ -7038,12 +7039,13 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
           "kids",
+          "matinee",
           "luxx"
         ],
         "file": "data/products/lccc.jpg"
@@ -7057,12 +7059,13 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
           "kids",
+          "matinee",
           "luxx"
         ],
         "file": "data/products/onkt.jpg"
@@ -7076,12 +7079,13 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
           "kids",
+          "matinee",
           "luxx"
         ],
         "file": "data/products/scon.jpg"
@@ -7095,12 +7099,13 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
           "kids",
+          "matinee",
           "luxx"
         ],
         "file": "data/products/softserve1.jpg"
@@ -7114,12 +7119,13 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
           "kids",
+          "matinee",
           "luxx"
         ],
         "file": "data/products/softserve2.jpg"
@@ -7133,12 +7139,13 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
           "kids",
+          "matinee",
           "luxx"
         ],
         "file": "data/products/softserve3.jpg"
@@ -7152,18 +7159,19 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
           "kids",
+          "matinee",
           "luxx"
         ],
         "file": "data/products/nacholargchese.jpg"
       }
     ],
-    "checked": "2026-12-25T14:10:08.695Z",
+    "checked": "2026-12-25T22:18:08.923Z",
     "sampledDays": [
       "Sun",
       "Mon",
@@ -7172,7 +7180,7 @@
       "Thu"
     ]
   },
-  "checked": "2026-12-25T14:10:20.613Z",
+  "checked": "2026-12-25T22:18:22.756Z",
   "blocked": false,
   "ratings": {
     "bbfc": {

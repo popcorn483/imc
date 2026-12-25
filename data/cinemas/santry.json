@@ -2,7 +2,7 @@
   "id": "santry",
   "cinema": "IMC Santry",
   "source": "https://imc.ie/santry",
-  "updated": "2026-12-25T14:18:24.946Z",
+  "updated": "2026-12-25T22:27:36.825Z",
   "today": [
     {
       "certSystem": "ifco",
@@ -4065,6 +4065,12 @@
           "certLogo": "data/ratings/ifco-IFCO.svg"
         }
       ]
+    },
+    {
+      "label": "Fri 01 Jan",
+      "url": "https://imc.ie/film-times/santry/01-01-2027#dateD",
+      "date": "2027-01-01",
+      "films": []
     }
   ],
   "comingSoon": [
@@ -4378,15 +4384,14 @@
     "day-29-12-2026-dated: 10 films parsed",
     "day-30-12-2026-dated: 10 films parsed",
     "day-31-12-2026-dated: 7 films parsed",
-    "day failed: https://imc.ie/film-times/santry/01-01-2027#dateD 520 https://imc.ie/film-times/santry/01-01-2027#dateD",
+    "day-01-01-2027-dated: 0 films parsed",
     "advance: 0 films parsed",
-    "page failed: kids 520 https://imc.ie/kids-club/santry/",
+    "kids: 1 films parsed",
     "luxx: 0 films parsed",
     "booking pages read: 7 (Sun, Mon, Tue, Wed, Thu)",
     "prices: 15 ticket types, 2 bundles, 9 products",
     "kept previous today",
     "kept previous comingSoon",
-    "kept previous kidsClub",
     "kept previous banners",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
@@ -4769,7 +4774,7 @@
         "file": "data/products/nacholargchese.jpg"
       }
     ],
-    "checked": "2026-12-25T14:20:00.046Z",
+    "checked": "2026-12-25T22:28:23.453Z",
     "sampledDays": [
       "Sun",
       "Mon",
@@ -4778,7 +4783,7 @@
       "Thu"
     ]
   },
-  "checked": "2026-12-25T14:20:10.280Z",
+  "checked": "2026-12-25T22:28:33.170Z",
   "blocked": false,
   "ratings": {
     "bbfc": {
