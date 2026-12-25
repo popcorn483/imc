@@ -2,7 +2,7 @@
   "id": "ballina",
   "cinema": "IMC Ballina",
   "source": "https://imc.ie/ballina",
-  "updated": "2026-12-24T22:05:53.549Z",
+  "updated": "2026-12-25T13:57:32.181Z",
   "today": [
     {
       "certSystem": "ifco",
@@ -290,12 +290,6 @@
     }
   ],
   "days": [
-    {
-      "label": "Fri 25 Dec",
-      "url": "https://imc.ie/film-times/ballina/25-12-2026#dateD",
-      "date": "2026-12-25",
-      "films": []
-    },
     {
       "label": "Sat 26 Dec",
       "url": "https://imc.ie/film-times/ballina/26-12-2026#dateD",
@@ -2269,6 +2263,12 @@
           "certLogo": "data/ratings/ifco-IFCO.svg"
         }
       ]
+    },
+    {
+      "label": "Fri 01 Jan",
+      "url": "https://imc.ie/film-times/ballina/01-01-2027#dateD",
+      "date": "2027-01-01",
+      "films": []
     }
   ],
   "comingSoon": [
@@ -3072,21 +3072,22 @@
     "ballina: no films on the film-times page",
     "page failed: home 520 https://imc.ie/ballina",
     "today: 0 films parsed",
-    "day failed: https://imc.ie/film-times/ballina/24-12-2026#dateD 520 https://imc.ie/film-times/ballina/24-12-2026#dateD",
-    "day-25-12-2026-dated: 0 films parsed",
+    "day failed: https://imc.ie/film-times/ballina/25-12-2026#dateD 520 https://imc.ie/film-times/ballina/25-12-2026#dateD",
     "day-26-12-2026-dated: 0 films parsed",
     "day-27-12-2026-dated: 5 films parsed",
     "day-28-12-2026-dated: 5 films parsed",
     "day-29-12-2026-dated: 5 films parsed",
     "day-30-12-2026-dated: 5 films parsed",
     "day-31-12-2026-dated: 4 films parsed",
-    "advance: 0 films parsed",
-    "kids: 1 films parsed",
+    "day-01-01-2027-dated: 0 films parsed",
+    "page failed: advance 520 https://imc.ie/advance-bookings/ballina/",
+    "page failed: kids 520 https://imc.ie/kids-club/ballina/",
     "luxx: 0 films parsed",
     "booking pages read: 7 (Sun, Mon, Tue, Wed, Thu)",
     "prices: 15 ticket types, 2 bundles, 9 products",
     "kept previous today",
     "kept previous comingSoon",
+    "kept previous kidsClub",
     "kept previous banners",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
@@ -3469,7 +3470,7 @@
         "file": "data/products/nacholargchese.jpg"
       }
     ],
-    "checked": "2026-12-24T22:07:06.877Z",
+    "checked": "2026-12-25T13:59:31.067Z",
     "sampledDays": [
       "Sun",
       "Mon",
@@ -3478,7 +3479,7 @@
       "Thu"
     ]
   },
-  "checked": "2026-12-24T22:07:16.604Z",
+  "checked": "2026-12-25T13:59:41.537Z",
   "blocked": false,
   "ratings": {
     "bbfc": {

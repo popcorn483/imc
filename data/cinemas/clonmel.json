@@ -2,7 +2,7 @@
   "id": "clonmel",
   "cinema": "IMC Clonmel",
   "source": "https://imc.ie/clonmel",
-  "updated": "2026-12-24T22:12:53.095Z",
+  "updated": "2026-12-25T14:05:14.181Z",
   "today": [
     {
       "certSystem": "ifco",
@@ -245,12 +245,6 @@
     }
   ],
   "days": [
-    {
-      "label": "Thu 24 Dec",
-      "url": "https://imc.ie/film-times/clonmel/24-12-2026#dateD",
-      "date": "2026-12-24",
-      "films": []
-    },
     {
       "label": "Fri 25 Dec",
       "url": "https://imc.ie/film-times/clonmel/25-12-2026#dateD",
@@ -2247,6 +2241,267 @@
           "certLogo": "data/ratings/ifco-IFCO.svg"
         }
       ]
+    },
+    {
+      "label": "Fri 01 Jan",
+      "url": "https://imc.ie/film-times/clonmel/01-01-2027#dateD",
+      "date": "2027-01-01",
+      "films": [
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Avengers: Doomsday",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
+          "cert": "12A",
+          "runtime": 165,
+          "release": "December 16, 2026",
+          "releaseDate": "2026-12-16",
+          "director": "Joe Russo, Anthony Russo",
+          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+          "date": "2027-01-01",
+          "times": [
+            "16:05",
+            "16:45",
+            "19:15",
+            "20:00"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75623",
+          "sessions": [
+            {
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "16:05",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75623",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "16:45",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75622",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "19:15",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75629",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "20:00",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75626",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-lux"
+              ]
+            }
+          ],
+          "slug": "avengers-doomsday",
+          "posterFile": "data/posters/avengers-doomsday.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Dune: Part Three",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
+          "cert": "12A",
+          "runtime": 150,
+          "release": "December 15, 2026",
+          "releaseDate": "2026-12-15",
+          "director": "Denis Villeneuve",
+          "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+          "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+          "date": "2027-01-01",
+          "times": [
+            "16:55",
+            "20:10"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75628",
+          "sessions": [
+            {
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "16:55",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75628",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "20:10",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75627",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "dune-part-three",
+          "posterFile": "data/posters/dune-part-three.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Jumanji: Open World",
+          "luxx": false,
+          "sensory": false,
+          "status": "New Release",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112571.jpg",
+          "cert": "12A",
+          "runtime": 130,
+          "release": "December 23, 2026",
+          "releaseDate": "2026-12-23",
+          "director": "Jake Kasdan",
+          "synopsis": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
+          "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
+          "date": "2027-01-01",
+          "times": [
+            "17:35",
+            "20:15"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75630",
+          "sessions": [
+            {
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "17:35",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75630",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "20:15",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75631",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "jumanji-open-world",
+          "posterFile": "data/posters/jumanji-open-world.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "18",
+          "title": "Werwulf",
+          "luxx": false,
+          "sensory": false,
+          "status": "Coming Soon",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/129580.jpg",
+          "cert": "18",
+          "runtime": 120,
+          "release": "January 1, 2027",
+          "releaseDate": "2027-01-01",
+          "director": "Robert Eggers",
+          "synopsis": "Set in 13th century England, the story focuses on local villagers who are stalked by a mysterious creature. As the attacks continue, ancient folklore and superstition bleed into a terrifying reality.",
+          "trailer": "https://www.youtube.com/watch?v=cmjpadVj-Vk",
+          "date": "2027-01-01",
+          "times": [
+            "17:45",
+            "20:30"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75624",
+          "sessions": [
+            {
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "17:45",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75624",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "20:30",
+              "book": "https://booking.imc.ie/booking/?cinema=clonmel&stage=tickets&perf=75625",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "werwulf",
+          "posterFile": "data/posters/werwulf.jpg",
+          "certIcon": "data/ratings/ifco-18.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        }
+      ]
     }
   ],
   "comingSoon": [
@@ -3694,7 +3949,6 @@
     "clonmel: no films on the film-times page",
     "page failed: home 520 https://imc.ie/clonmel",
     "today: 0 films parsed",
-    "day-24-12-2026-dated: 0 films parsed",
     "day-25-12-2026-dated: 0 films parsed",
     "day-26-12-2026-dated: 0 films parsed",
     "day-27-12-2026-dated: 5 films parsed",
@@ -3702,13 +3956,13 @@
     "day-29-12-2026-dated: 5 films parsed",
     "day-30-12-2026-dated: 5 films parsed",
     "day-31-12-2026-dated: 5 films parsed",
+    "day-01-01-2027-dated: 4 films parsed",
     "advance: 1 films parsed",
-    "page failed: kids 520 https://imc.ie/kids-club/clonmel/",
+    "kids: 2 films parsed",
     "luxx: 2 films parsed",
-    "booking pages read: 8 (Sun, Mon, Tue, Wed, Thu)",
+    "booking pages read: 10 (Sun, Mon, Tue, Wed, Thu, Fri)",
     "prices: 17 ticket types, 4 bundles, 9 products",
     "kept previous today",
-    "kept previous kidsClub",
     "kept previous banners",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
@@ -3732,7 +3986,8 @@
           "Sun",
           "Mon",
           "Tue",
-          "Wed"
+          "Wed",
+          "Fri"
         ],
         "seenOn": [
           "evening",
@@ -3757,7 +4012,8 @@
           "Sun",
           "Mon",
           "Tue",
-          "Wed"
+          "Wed",
+          "Fri"
         ],
         "seenOn": [
           "evening",
@@ -3767,7 +4023,8 @@
           "Sun": "€10.50",
           "Mon": "€10.50",
           "Tue": "€10.50",
-          "Wed": "€10.50"
+          "Wed": "€10.50",
+          "Fri": "€10.50"
         }
       },
       {
@@ -3777,7 +4034,8 @@
           "Sun",
           "Mon",
           "Tue",
-          "Wed"
+          "Wed",
+          "Fri"
         ],
         "seenOn": [
           "evening",
@@ -3791,7 +4049,8 @@
           "Sun",
           "Mon",
           "Tue",
-          "Wed"
+          "Wed",
+          "Fri"
         ],
         "seenOn": [
           "evening",
@@ -3804,7 +4063,8 @@
         "days": [
           "Mon",
           "Tue",
-          "Wed"
+          "Wed",
+          "Fri"
         ],
         "seenOn": [
           "evening"
@@ -3816,7 +4076,8 @@
         "days": [
           "Mon",
           "Tue",
-          "Wed"
+          "Wed",
+          "Fri"
         ],
         "seenOn": [
           "evening"
@@ -3869,6 +4130,7 @@
         "name": "Kids Club",
         "price": "€5.00",
         "days": [
+          "Sat",
           "Sun"
         ],
         "seenOn": [
@@ -3879,6 +4141,7 @@
         "name": "Kids Club Adult",
         "price": "€5.00",
         "days": [
+          "Sat",
           "Sun"
         ],
         "seenOn": [
@@ -3889,6 +4152,7 @@
         "name": "Kids Club Meal Deal",
         "price": "€9.50",
         "days": [
+          "Sat",
           "Sun"
         ],
         "seenOn": [
@@ -3926,7 +4190,8 @@
           "Sun",
           "Mon",
           "Tue",
-          "Thu"
+          "Thu",
+          "Fri"
         ],
         "seenOn": [
           "evening",
@@ -3944,7 +4209,8 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri"
         ],
         "seenOn": [
           "evening",
@@ -3989,12 +4255,14 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
           "kids",
+          "matinee",
           "luxx"
         ],
         "file": "data/products/flexi.jpg"
@@ -4008,12 +4276,14 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
           "kids",
+          "matinee",
           "luxx"
         ],
         "file": "data/products/maltesers.jpg"
@@ -4027,12 +4297,14 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
           "kids",
+          "matinee",
           "luxx"
         ],
         "file": "data/products/minstrels.jpg"
@@ -4046,12 +4318,14 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
           "kids",
+          "matinee",
           "luxx"
         ],
         "file": "data/products/ttc.jpg"
@@ -4065,12 +4339,14 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
           "kids",
+          "matinee",
           "luxx"
         ],
         "file": "data/products/combotest.jpg"
@@ -4084,12 +4360,14 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
           "kids",
+          "matinee",
           "luxx"
         ],
         "file": "data/products/lccc.jpg"
@@ -4103,12 +4381,14 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
           "kids",
+          "matinee",
           "luxx"
         ],
         "file": "data/products/onkt.jpg"
@@ -4122,12 +4402,14 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
           "kids",
+          "matinee",
           "luxx"
         ],
         "file": "data/products/scon.jpg"
@@ -4141,27 +4423,30 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
-          "matinee",
           "kids",
+          "matinee",
           "luxx"
         ],
         "file": "data/products/nacholargchese.jpg"
       }
     ],
-    "checked": "2026-12-24T22:14:04.361Z",
+    "checked": "2026-12-25T14:06:02.031Z",
     "sampledDays": [
       "Sun",
       "Mon",
       "Tue",
       "Wed",
-      "Thu"
+      "Thu",
+      "Fri"
     ]
   },
-  "checked": "2026-12-24T22:14:15.903Z",
+  "checked": "2026-12-25T14:06:16.083Z",
   "blocked": false,
   "ratings": {
     "bbfc": {

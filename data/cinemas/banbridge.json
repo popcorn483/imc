@@ -1,8 +1,8 @@
 {
   "id": "banbridge",
   "cinema": "IMC Banbridge",
-  "source": null,
-  "updated": "2026-12-24T13:56:30.654Z",
+  "source": "https://imc.ie/banbridge",
+  "updated": "2026-12-25T13:50:06.692Z",
   "today": [
     {
       "certSystem": "bbfc",
@@ -215,12 +215,6 @@
     }
   ],
   "days": [
-    {
-      "label": "Thu 24 Dec",
-      "url": "https://imc.ie/film-times/banbridge/24-12-2026#dateD",
-      "date": "2026-12-24",
-      "films": []
-    },
     {
       "label": "Fri 25 Dec",
       "url": "https://imc.ie/film-times/banbridge/25-12-2026#dateD",
@@ -595,1159 +589,9 @@
           "certLogo": "data/ratings/bbfc-BBFC.svg"
         }
       ]
-    },
-    {
-      "label": "Mon 28 Dec",
-      "url": "https://imc.ie/film-times/banbridge/28-12-2026#dateD",
-      "date": "2026-12-28",
-      "films": [
-        {
-          "certSystem": "bbfc",
-          "certFile": "12A",
-          "title": "Avengers: Doomsday",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
-          "cert": "12A",
-          "runtime": 165,
-          "release": "December 16, 2026",
-          "releaseDate": "2026-12-16",
-          "director": "Joe Russo, Anthony Russo",
-          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
-          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
-          "date": "2026-12-28",
-          "times": [
-            "12:10",
-            "12:45",
-            "15:30",
-            "16:15",
-            "19:00",
-            "19:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=48970",
-          "sessions": [
-            {
-              "day": "Mon 28 December",
-              "date": "2026-12-28",
-              "time": "12:10",
-              "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=48970",
-              "luxx": false,
-              "screen": "3",
-              "threeD": false,
-              "tags": [
-                "released",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Mon 28 December",
-              "date": "2026-12-28",
-              "time": "12:45",
-              "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=48967",
-              "luxx": false,
-              "screen": "1",
-              "threeD": false,
-              "tags": [
-                "released",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Mon 28 December",
-              "date": "2026-12-28",
-              "time": "15:30",
-              "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=48971",
-              "luxx": false,
-              "screen": "3",
-              "threeD": false,
-              "tags": [
-                "released",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Mon 28 December",
-              "date": "2026-12-28",
-              "time": "16:15",
-              "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=48968",
-              "luxx": false,
-              "screen": "1",
-              "threeD": false,
-              "tags": [
-                "released",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Mon 28 December",
-              "date": "2026-12-28",
-              "time": "19:00",
-              "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=48972",
-              "luxx": false,
-              "screen": "3",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Mon 28 December",
-              "date": "2026-12-28",
-              "time": "19:45",
-              "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=48969",
-              "luxx": false,
-              "screen": "1",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "avengers-doomsday",
-          "posterFile": "data/posters/avengers-doomsday.jpg",
-          "certIcon": "data/ratings/bbfc-12A.svg",
-          "certLogo": "data/ratings/bbfc-BBFC.svg"
-        },
-        {
-          "certSystem": "bbfc",
-          "certFile": "12A",
-          "title": "Dune: Part Three",
-          "luxx": false,
-          "sensory": false,
-          "status": "New Release",
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
-          "cert": "12A",
-          "runtime": 150,
-          "release": "December 18, 2026",
-          "releaseDate": "2026-12-18",
-          "director": "Denis Villeneuve",
-          "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
-          "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
-          "date": "2026-12-28",
-          "times": [
-            "13:30",
-            "16:45",
-            "20:00"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=48973",
-          "sessions": [
-            {
-              "day": "Mon 28 December",
-              "date": "2026-12-28",
-              "time": "13:30",
-              "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=48973",
-              "luxx": false,
-              "screen": "2",
-              "threeD": false,
-              "tags": [
-                "new",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Mon 28 December",
-              "date": "2026-12-28",
-              "time": "16:45",
-              "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=48974",
-              "luxx": false,
-              "screen": "2",
-              "threeD": false,
-              "tags": [
-                "new",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Mon 28 December",
-              "date": "2026-12-28",
-              "time": "20:00",
-              "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=48975",
-              "luxx": false,
-              "screen": "2",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "dune-part-three",
-          "posterFile": "data/posters/dune-part-three.jpg",
-          "certIcon": "data/ratings/bbfc-12A.svg",
-          "certLogo": "data/ratings/bbfc-BBFC.svg"
-        },
-        {
-          "certSystem": "bbfc",
-          "certFile": "12A",
-          "title": "Jumanji: Open World",
-          "luxx": false,
-          "sensory": false,
-          "status": "New Release",
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/112571.jpg",
-          "cert": "12A",
-          "runtime": 130,
-          "release": "December 23, 2026",
-          "releaseDate": "2026-12-23",
-          "director": "Jake Kasdan",
-          "synopsis": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
-          "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
-          "date": "2026-12-28",
-          "times": [
-            "12:15",
-            "14:55",
-            "17:35",
-            "19:30",
-            "20:15"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=48976",
-          "sessions": [
-            {
-              "day": "Mon 28 December",
-              "date": "2026-12-28",
-              "time": "12:15",
-              "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=48976",
-              "luxx": false,
-              "screen": "4",
-              "threeD": false,
-              "tags": [
-                "new",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Mon 28 December",
-              "date": "2026-12-28",
-              "time": "14:55",
-              "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=48977",
-              "luxx": false,
-              "screen": "4",
-              "threeD": false,
-              "tags": [
-                "new",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Mon 28 December",
-              "date": "2026-12-28",
-              "time": "17:35",
-              "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=48978",
-              "luxx": false,
-              "screen": "4",
-              "threeD": false,
-              "tags": [
-                "new",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Mon 28 December",
-              "date": "2026-12-28",
-              "time": "19:30",
-              "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49039",
-              "luxx": false,
-              "screen": "5",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Mon 28 December",
-              "date": "2026-12-28",
-              "time": "20:15",
-              "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=48979",
-              "luxx": false,
-              "screen": "4",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "jumanji-open-world",
-          "posterFile": "data/posters/jumanji-open-world.jpg",
-          "certIcon": "data/ratings/bbfc-12A.svg",
-          "certLogo": "data/ratings/bbfc-BBFC.svg"
-        },
-        {
-          "certSystem": "bbfc",
-          "certFile": "U",
-          "title": "THE ANGRY BIRDS MOVIE 3",
-          "luxx": false,
-          "sensory": false,
-          "status": "New Release",
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/112582.jpg",
-          "cert": "U",
-          "runtime": 98,
-          "release": "December 21, 2026",
-          "releaseDate": "2026-12-21",
-          "director": "John Rice",
-          "synopsis": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series.",
-          "trailer": "https://www.youtube.com/watch?v=a9DB_aUMzME",
-          "date": "2026-12-28",
-          "times": [
-            "12:40",
-            "15:00",
-            "17:15"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49036",
-          "sessions": [
-            {
-              "day": "Mon 28 December",
-              "date": "2026-12-28",
-              "time": "12:40",
-              "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49036",
-              "luxx": false,
-              "screen": "5",
-              "threeD": false,
-              "tags": [
-                "new",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Mon 28 December",
-              "date": "2026-12-28",
-              "time": "15:00",
-              "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49037",
-              "luxx": false,
-              "screen": "5",
-              "threeD": false,
-              "tags": [
-                "new",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Mon 28 December",
-              "date": "2026-12-28",
-              "time": "17:15",
-              "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49038",
-              "luxx": false,
-              "screen": "5",
-              "threeD": false,
-              "tags": [
-                "new",
-                "matinee",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "the-angry-birds-movie-3",
-          "posterFile": "data/posters/the-angry-birds-movie-3.jpg",
-          "certIcon": "data/ratings/bbfc-U.svg",
-          "certLogo": "data/ratings/bbfc-BBFC.svg"
-        }
-      ]
     }
   ],
   "comingSoon": [
-    {
-      "certSystem": "bbfc",
-      "certFile": "12A",
-      "title": "Jumanji: Open World",
-      "luxx": false,
-      "sensory": false,
-      "status": "Coming Soon",
-      "poster": "https://media.imc.ie/wp-content/uploads/posters/112571.jpg",
-      "cert": "12A",
-      "runtime": 130,
-      "release": "December 23, 2026",
-      "releaseDate": "2026-12-23",
-      "director": "Jake Kasdan",
-      "synopsis": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
-      "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
-      "date": "2026-12-23",
-      "times": [
-        "20:15"
-      ],
-      "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=48939",
-      "sessions": [
-        {
-          "day": "Wed 23 December",
-          "date": "2026-12-23",
-          "time": "20:15",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=48939",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sun 27 December",
-          "date": "2026-12-27",
-          "time": "12:15",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49015",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sun 27 December",
-          "date": "2026-12-27",
-          "time": "14:55",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49016",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sun 27 December",
-          "date": "2026-12-27",
-          "time": "17:35",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49017",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sun 27 December",
-          "date": "2026-12-27",
-          "time": "19:30",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49030",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sun 27 December",
-          "date": "2026-12-27",
-          "time": "20:15",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49018",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Mon 28 December",
-          "date": "2026-12-28",
-          "time": "12:15",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=48976",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Mon 28 December",
-          "date": "2026-12-28",
-          "time": "14:55",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=48977",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Mon 28 December",
-          "date": "2026-12-28",
-          "time": "17:35",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=48978",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Mon 28 December",
-          "date": "2026-12-28",
-          "time": "19:30",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49039",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Mon 28 December",
-          "date": "2026-12-28",
-          "time": "20:15",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=48979",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Tue 29 December",
-          "date": "2026-12-29",
-          "time": "12:15",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=48989",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Tue 29 December",
-          "date": "2026-12-29",
-          "time": "14:55",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=48990",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Tue 29 December",
-          "date": "2026-12-29",
-          "time": "17:35",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=48991",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Tue 29 December",
-          "date": "2026-12-29",
-          "time": "19:30",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49033",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Tue 29 December",
-          "date": "2026-12-29",
-          "time": "20:15",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=48992",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Wed 30 December",
-          "date": "2026-12-30",
-          "time": "12:15",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49002",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Wed 30 December",
-          "date": "2026-12-30",
-          "time": "14:55",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49003",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Wed 30 December",
-          "date": "2026-12-30",
-          "time": "17:35",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49004",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Wed 30 December",
-          "date": "2026-12-30",
-          "time": "19:35",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49040",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Wed 30 December",
-          "date": "2026-12-30",
-          "time": "20:15",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49005",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Thu 31 December",
-          "date": "2026-12-31",
-          "time": "12:15",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49049",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Thu 31 December",
-          "date": "2026-12-31",
-          "time": "14:55",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49045",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Fri 1 January",
-          "date": "2027-01-01",
-          "time": "17:35",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49060",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Fri 1 January",
-          "date": "2027-01-01",
-          "time": "20:15",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49061",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sat 2 January",
-          "date": "2027-01-02",
-          "time": "12:10",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49067",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sat 2 January",
-          "date": "2027-01-02",
-          "time": "14:55",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49068",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sat 2 January",
-          "date": "2027-01-02",
-          "time": "17:35",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49069",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sat 2 January",
-          "date": "2027-01-02",
-          "time": "20:15",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49070",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sun 3 January",
-          "date": "2027-01-03",
-          "time": "12:10",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49086",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sun 3 January",
-          "date": "2027-01-03",
-          "time": "14:55",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49087",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sun 3 January",
-          "date": "2027-01-03",
-          "time": "17:35",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49088",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sun 3 January",
-          "date": "2027-01-03",
-          "time": "20:15",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49089",
-          "luxx": false,
-          "screen": "4",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        }
-      ],
-      "slug": "jumanji-open-world",
-      "posterFile": "data/posters/jumanji-open-world.jpg",
-      "certIcon": "data/ratings/bbfc-12A.svg",
-      "certLogo": "data/ratings/bbfc-BBFC.svg"
-    },
-    {
-      "certSystem": "bbfc",
-      "certFile": "U",
-      "title": "THE ANGRY BIRDS MOVIE 3",
-      "luxx": false,
-      "sensory": false,
-      "status": "Coming Soon",
-      "poster": "https://media.imc.ie/wp-content/uploads/posters/112582.jpg",
-      "cert": "U",
-      "runtime": 98,
-      "release": "December 21, 2026",
-      "releaseDate": "2026-12-21",
-      "director": "John Rice",
-      "synopsis": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series.",
-      "trailer": "https://www.youtube.com/watch?v=a9DB_aUMzME",
-      "date": "2026-12-27",
-      "times": [
-        "12:40",
-        "15:00",
-        "17:15"
-      ],
-      "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49027",
-      "sessions": [
-        {
-          "day": "Sun 27 December",
-          "date": "2026-12-27",
-          "time": "12:40",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49027",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sun 27 December",
-          "date": "2026-12-27",
-          "time": "15:00",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49028",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sun 27 December",
-          "date": "2026-12-27",
-          "time": "17:15",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49029",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Mon 28 December",
-          "date": "2026-12-28",
-          "time": "12:40",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49036",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Mon 28 December",
-          "date": "2026-12-28",
-          "time": "15:00",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49037",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Mon 28 December",
-          "date": "2026-12-28",
-          "time": "17:15",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49038",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Tue 29 December",
-          "date": "2026-12-29",
-          "time": "12:40",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49032",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Tue 29 December",
-          "date": "2026-12-29",
-          "time": "15:00",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49034",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Tue 29 December",
-          "date": "2026-12-29",
-          "time": "17:15",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49035",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Wed 30 December",
-          "date": "2026-12-30",
-          "time": "12:40",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49042",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Wed 30 December",
-          "date": "2026-12-30",
-          "time": "15:00",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49043",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Wed 30 December",
-          "date": "2026-12-30",
-          "time": "17:15",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49041",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Thu 31 December",
-          "date": "2026-12-31",
-          "time": "12:40",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49044",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Thu 31 December",
-          "date": "2026-12-31",
-          "time": "15:00",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49047",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Thu 31 December",
-          "date": "2026-12-31",
-          "time": "17:15",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49048",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Fri 1 January",
-          "date": "2027-01-01",
-          "time": "17:15",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49055",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sat 2 January",
-          "date": "2027-01-02",
-          "time": "12:25",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49066",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sat 2 January",
-          "date": "2027-01-02",
-          "time": "14:45",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49065",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Sat 2 January",
-          "date": "2027-01-02",
-          "time": "17:15",
-          "book": "https://booking.imc.ie/booking/?cinema=banbridge&stage=tickets&perf=49064",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "advance",
-            "evening",
-            "seating-standard"
-          ]
-        }
-      ],
-      "slug": "the-angry-birds-movie-3",
-      "posterFile": "data/posters/the-angry-birds-movie-3.jpg",
-      "certIcon": "data/ratings/bbfc-U.svg",
-      "certLogo": "data/ratings/bbfc-BBFC.svg"
-    },
     {
       "certSystem": "bbfc",
       "certFile": "15",
@@ -1962,11 +806,23 @@
     }
   ],
   "log": [
-    "banbridge: 520 https://imc.ie/film-times/banbridge/today/",
-    "no working imc.ie address for banbridge",
+    "banbridge: no films on the film-times page",
+    "page failed: home 520 https://imc.ie/banbridge",
+    "today: 0 films parsed",
+    "day-25-12-2026-dated: 0 films parsed",
+    "day-26-12-2026-dated: 0 films parsed",
+    "day-27-12-2026-dated: 5 films parsed",
+    "day failed: https://imc.ie/film-times/banbridge/28-12-2026#dateD 520 https://imc.ie/film-times/banbridge/28-12-2026#dateD",
+    "day failed: https://imc.ie/film-times/banbridge/29-12-2026#dateD 520 https://imc.ie/film-times/banbridge/29-12-2026#dateD",
+    "day failed: https://imc.ie/film-times/banbridge/30-12-2026#dateD 520 https://imc.ie/film-times/banbridge/30-12-2026#dateD",
+    "day failed: https://imc.ie/film-times/banbridge/31-12-2026#dateD 520 https://imc.ie/film-times/banbridge/31-12-2026#dateD",
+    "day failed: https://imc.ie/film-times/banbridge/01-01-2027#dateD 520 https://imc.ie/film-times/banbridge/01-01-2027#dateD",
+    "advance: 1 films parsed",
+    "page failed: kids 520 https://imc.ie/kids-club/banbridge/",
+    "luxx: 0 films parsed",
+    "booking pages read: 3 (Sun)",
+    "prices: 4 ticket types, 0 bundles, 8 products",
     "kept previous today",
-    "kept previous days",
-    "kept previous comingSoon",
     "kept previous kidsClub",
     "kept previous banners",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
@@ -1977,8 +833,7 @@
         "name": "Amazing August Standard",
         "price": "£4.00",
         "days": [
-          "Sun",
-          "Mon"
+          "Sun"
         ],
         "seenOn": [
           "evening",
@@ -2023,8 +878,7 @@
         "price": "£0.80",
         "image": "https://booking.imc.ie/Booking/Images/products/FLEXI.jpg",
         "days": [
-          "Sun",
-          "Mon"
+          "Sun"
         ],
         "seenOn": [
           "evening",
@@ -2038,8 +892,7 @@
         "price": "£4.00",
         "image": "https://booking.imc.ie/Booking/Images/products/MALTESERS.jpg",
         "days": [
-          "Sun",
-          "Mon"
+          "Sun"
         ],
         "seenOn": [
           "evening",
@@ -2053,8 +906,7 @@
         "price": "£4.00",
         "image": "https://booking.imc.ie/Booking/Images/products/MINSTRELS.jpg",
         "days": [
-          "Sun",
-          "Mon"
+          "Sun"
         ],
         "seenOn": [
           "evening",
@@ -2068,8 +920,7 @@
         "price": "£3.00",
         "image": "https://booking.imc.ie/Booking/Images/products/TTC.jpg",
         "days": [
-          "Sun",
-          "Mon"
+          "Sun"
         ],
         "seenOn": [
           "evening",
@@ -2083,8 +934,7 @@
         "price": "£8.50",
         "image": "https://booking.imc.ie/Booking/Images/products/COMBOTEST.jpg",
         "days": [
-          "Sun",
-          "Mon"
+          "Sun"
         ],
         "seenOn": [
           "evening",
@@ -2098,8 +948,7 @@
         "price": "£9.50",
         "image": "https://booking.imc.ie/Booking/Images/products/LCCC.jpg",
         "days": [
-          "Sun",
-          "Mon"
+          "Sun"
         ],
         "seenOn": [
           "evening",
@@ -2113,8 +962,7 @@
         "price": "£5.50",
         "image": "https://booking.imc.ie/Booking/Images/products/ONKT.jpg",
         "days": [
-          "Sun",
-          "Mon"
+          "Sun"
         ],
         "seenOn": [
           "evening",
@@ -2128,8 +976,7 @@
         "price": "£13.50",
         "image": "https://booking.imc.ie/Booking/Images/products/SCON.jpg",
         "days": [
-          "Sun",
-          "Mon"
+          "Sun"
         ],
         "seenOn": [
           "evening",
@@ -2139,13 +986,12 @@
         "file": "data/products/scon.jpg"
       }
     ],
-    "checked": "2026-12-24T13:59:19.713Z",
+    "checked": "2026-12-25T13:53:24.129Z",
     "sampledDays": [
-      "Sun",
-      "Mon"
+      "Sun"
     ]
   },
-  "checked": "2026-12-24T22:02:27.102Z",
+  "checked": "2026-12-25T13:53:28.937Z",
   "blocked": false,
   "ratings": {
     "bbfc": {

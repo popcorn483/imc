@@ -1,7 +1,7 @@
 {
   "id": "tullamore",
   "cinema": "IMC Tullamore",
-  "source": "https://imc.ie/tullamore",
+  "source": null,
   "updated": "2026-12-24T22:29:35.692Z",
   "today": [
     {
@@ -2306,24 +2306,13 @@
     }
   ],
   "log": [
-    "tullamore: no films on the film-times page",
-    "home: 1 films parsed",
-    "today: 0 films parsed",
-    "day-24-12-2026-dated: 0 films parsed",
-    "day-25-12-2026-dated: 0 films parsed",
-    "day-26-12-2026-dated: 0 films parsed",
-    "day-27-12-2026-dated: 6 films parsed",
-    "day-28-12-2026-dated: 7 films parsed",
-    "day-29-12-2026-dated: 7 films parsed",
-    "day failed: https://imc.ie/film-times/tullamore/30-12-2026#dateD 520 https://imc.ie/film-times/tullamore/30-12-2026#dateD",
-    "day-31-12-2026-dated: 5 films parsed",
-    "advance: 2 films parsed",
-    "page failed: kids 520 https://imc.ie/kids-club/tullamore/",
-    "luxx: 0 films parsed",
-    "booking pages read: 6 (Sun, Mon, Tue, Thu)",
-    "prices: 14 ticket types, 2 bundles, 9 products",
+    "tullamore: 520 https://imc.ie/film-times/tullamore/today/",
+    "no working imc.ie address for tullamore",
     "kept previous today",
+    "kept previous days",
+    "kept previous comingSoon",
     "kept previous kidsClub",
+    "kept previous banners",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
   "prices": {
@@ -2686,7 +2675,7 @@
       "Thu"
     ]
   },
-  "checked": "2026-12-24T22:30:57.964Z",
+  "checked": "2026-12-25T14:23:50.559Z",
   "blocked": false,
   "ratings": {
     "bbfc": {

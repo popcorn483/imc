@@ -2,7 +2,7 @@
   "id": "savoy",
   "cinema": "Savoy Cinema",
   "source": "https://imc.ie/savoy",
-  "updated": "2026-12-24T22:25:58.668Z",
+  "updated": "2026-12-25T14:20:10.284Z",
   "today": [
     {
       "certSystem": "ifco",
@@ -590,12 +590,6 @@
     }
   ],
   "days": [
-    {
-      "label": "Thu 24 Dec",
-      "url": "https://imc.ie/film-times/savoy/24-12-2026#dateD",
-      "date": "2026-12-24",
-      "films": []
-    },
     {
       "label": "Fri 25 Dec",
       "url": "https://imc.ie/film-times/savoy/25-12-2026#dateD",
@@ -4739,6 +4733,129 @@
           "certLogo": "data/ratings/ifco-IFCO.svg"
         }
       ]
+    },
+    {
+      "label": "Fri 01 Jan",
+      "url": "https://imc.ie/film-times/savoy/01-01-2027#dateD",
+      "date": "2027-01-01",
+      "films": [
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Avengers Doomsday Galactic",
+          "luxx": false,
+          "sensory": false,
+          "status": "%posterHeader%",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/115411.jpg",
+          "cert": "12A",
+          "runtime": 165,
+          "release": "December 27, 2026",
+          "releaseDate": "2026-12-27",
+          "director": "Joe Russo, Anthony Russo",
+          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+          "date": "2027-01-01",
+          "times": [
+            "16:20",
+            "19:40"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=savoy&stage=tickets&perf=169857",
+          "sessions": [
+            {
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "16:20",
+              "book": "https://booking.imc.ie/booking/?cinema=savoy&stage=tickets&perf=169857",
+              "luxx": false,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "matinee",
+                "unallocated",
+                "seating-standard",
+                "screen-galactic"
+              ]
+            },
+            {
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "19:40",
+              "book": "https://booking.imc.ie/booking/?cinema=savoy&stage=tickets&perf=169858",
+              "luxx": false,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "evening",
+                "unallocated",
+                "seating-standard",
+                "screen-galactic"
+              ]
+            }
+          ],
+          "slug": "avengers-doomsday-galactic",
+          "posterFile": "data/posters/avengers-doomsday-galactic.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "18",
+          "title": "Werwulf",
+          "luxx": false,
+          "sensory": false,
+          "status": "Coming Soon",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/129580.jpg",
+          "cert": "18",
+          "runtime": 120,
+          "release": "January 1, 2027",
+          "releaseDate": "2027-01-01",
+          "director": "Robert Eggers",
+          "synopsis": "Set in 13th century England, the story focuses on local villagers who are stalked by a mysterious creature. As the attacks continue, ancient folklore and superstition bleed into a terrifying reality.",
+          "trailer": "https://www.youtube.com/watch?v=cmjpadVj-Vk",
+          "date": "2027-01-01",
+          "times": [
+            "17:20",
+            "20:00"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=savoy&stage=tickets&perf=169817",
+          "sessions": [
+            {
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "17:20",
+              "book": "https://booking.imc.ie/booking/?cinema=savoy&stage=tickets&perf=169817",
+              "luxx": false,
+              "screen": "10",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "matinee",
+                "unallocated",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "20:00",
+              "book": "https://booking.imc.ie/booking/?cinema=savoy&stage=tickets&perf=169818",
+              "luxx": false,
+              "screen": "10",
+              "threeD": false,
+              "tags": [
+                "advance",
+                "evening",
+                "unallocated",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "werwulf",
+          "posterFile": "data/posters/werwulf.jpg",
+          "certIcon": "data/ratings/ifco-18.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        }
+      ]
     }
   ],
   "comingSoon": [
@@ -6355,9 +6472,8 @@
     "savoy: no films on the film-times page",
     "savoy-cinema: 520 https://imc.ie/film-times/savoy-cinema/today/",
     "dublin-savoy: 520 https://imc.ie/film-times/dublin-savoy/today/",
-    "home: 1 films parsed",
+    "page failed: home 520 https://imc.ie/savoy",
     "today: 0 films parsed",
-    "day-24-12-2026-dated: 0 films parsed",
     "day-25-12-2026-dated: 0 films parsed",
     "day-26-12-2026-dated: 0 films parsed",
     "day-27-12-2026-dated: 11 films parsed",
@@ -6365,13 +6481,15 @@
     "day-29-12-2026-dated: 11 films parsed",
     "day-30-12-2026-dated: 10 films parsed",
     "day-31-12-2026-dated: 9 films parsed",
+    "day-01-01-2027-dated: 2 films parsed",
     "advance: 2 films parsed",
     "page failed: kids 520 https://imc.ie/kids-club/savoy/",
     "luxx: 5 films parsed",
-    "booking pages read: 7 (Sun, Mon, Tue, Wed, Thu)",
+    "booking pages read: 8 (Sun, Mon, Tue, Wed, Thu, Fri)",
     "prices: 14 ticket types, 4 bundles, 9 products",
     "kept previous today",
     "kept previous kidsClub",
+    "kept previous banners",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
   "prices": {
@@ -6419,7 +6537,8 @@
           "Sun",
           "Mon",
           "Tue",
-          "Wed"
+          "Wed",
+          "Fri"
         ],
         "seenOn": [
           "evening",
@@ -6447,7 +6566,8 @@
           "Sun",
           "Mon",
           "Tue",
-          "Wed"
+          "Wed",
+          "Fri"
         ],
         "seenOn": [
           "evening",
@@ -6460,7 +6580,8 @@
         "days": [
           "Mon",
           "Tue",
-          "Wed"
+          "Wed",
+          "Fri"
         ],
         "seenOn": [
           "evening"
@@ -6552,7 +6673,8 @@
           "Sun",
           "Mon",
           "Tue",
-          "Thu"
+          "Thu",
+          "Fri"
         ],
         "seenOn": [
           "evening",
@@ -6570,7 +6692,8 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri"
         ],
         "seenOn": [
           "evening",
@@ -6615,7 +6738,8 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri"
         ],
         "seenOn": [
           "evening",
@@ -6633,7 +6757,8 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri"
         ],
         "seenOn": [
           "evening",
@@ -6651,7 +6776,8 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri"
         ],
         "seenOn": [
           "evening",
@@ -6669,7 +6795,8 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri"
         ],
         "seenOn": [
           "evening",
@@ -6687,7 +6814,8 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri"
         ],
         "seenOn": [
           "evening",
@@ -6705,7 +6833,8 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri"
         ],
         "seenOn": [
           "evening",
@@ -6723,7 +6852,8 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri"
         ],
         "seenOn": [
           "evening",
@@ -6741,7 +6871,8 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri"
         ],
         "seenOn": [
           "evening",
@@ -6759,7 +6890,8 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri"
         ],
         "seenOn": [
           "evening",
@@ -6769,16 +6901,17 @@
         "file": "data/products/nacholargchese.jpg"
       }
     ],
-    "checked": "2026-12-24T22:27:38.602Z",
+    "checked": "2026-12-25T14:22:13.076Z",
     "sampledDays": [
       "Sun",
       "Mon",
       "Tue",
       "Wed",
-      "Thu"
+      "Thu",
+      "Fri"
     ]
   },
-  "checked": "2026-12-24T22:27:48.925Z",
+  "checked": "2026-12-25T14:22:24.984Z",
   "blocked": false,
   "ratings": {
     "bbfc": {
