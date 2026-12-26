@@ -2,7 +2,7 @@
   "id": "newtownards",
   "cinema": "IMC Newtownards",
   "source": "https://imc.ie/newtownards",
-  "updated": "2026-12-25T22:02:30.266Z",
+  "updated": "2026-12-26T13:04:46.309Z",
   "today": [
     {
       "certSystem": "bbfc",
@@ -260,12 +260,6 @@
     }
   ],
   "days": [
-    {
-      "label": "Sat 26 Dec",
-      "url": "https://imc.ie/film-times/newtownards/26-12-2026#dateD",
-      "date": "2026-12-26",
-      "films": []
-    },
     {
       "label": "Sun 27 Dec",
       "url": "https://imc.ie/film-times/newtownards/27-12-2026#dateD",
@@ -1124,9 +1118,9 @@
       ]
     },
     {
-      "label": "Wed 30 Dec",
-      "url": "https://imc.ie/film-times/newtownards/30-12-2026#dateD",
-      "date": "2026-12-30",
+      "label": "Tue 29 Dec",
+      "url": "https://imc.ie/film-times/newtownards/29-12-2026#dateD",
+      "date": "2026-12-29",
       "films": [
         {
           "certSystem": "bbfc",
@@ -1143,50 +1137,24 @@
           "director": "Joe Russo, Anthony Russo",
           "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
           "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
-          "date": "2026-12-30",
+          "date": "2026-12-29",
           "times": [
-            "13:55",
+            "12:45",
+            "13:45",
             "15:30",
+            "16:00",
             "16:15",
-            "18:30",
             "19:00",
+            "19:30",
             "19:45"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54774",
+          "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54795",
           "sessions": [
             {
-              "day": "Wed 30 December",
-              "date": "2026-12-30",
-              "time": "13:55",
-              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54774",
-              "luxx": false,
-              "screen": "05",
-              "threeD": false,
-              "tags": [
-                "released",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Wed 30 December",
-              "date": "2026-12-30",
-              "time": "15:30",
-              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54730",
-              "luxx": false,
-              "screen": "03",
-              "threeD": false,
-              "tags": [
-                "released",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Wed 30 December",
-              "date": "2026-12-30",
-              "time": "16:15",
-              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54728",
+              "day": "Tue 29 December",
+              "date": "2026-12-29",
+              "time": "12:45",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54795",
               "luxx": false,
               "screen": "01",
               "threeD": false,
@@ -1197,24 +1165,66 @@
               ]
             },
             {
-              "day": "Wed 30 December",
-              "date": "2026-12-30",
-              "time": "18:30",
-              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54775",
+              "day": "Tue 29 December",
+              "date": "2026-12-29",
+              "time": "13:45",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54789",
+              "luxx": false,
+              "screen": "05",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Tue 29 December",
+              "date": "2026-12-29",
+              "time": "15:30",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54721",
+              "luxx": false,
+              "screen": "03",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Tue 29 December",
+              "date": "2026-12-29",
+              "time": "16:00",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54798",
               "luxx": false,
               "screen": "06",
               "threeD": false,
               "tags": [
                 "released",
-                "evening",
+                "matinee",
                 "seating-standard"
               ]
             },
             {
-              "day": "Wed 30 December",
-              "date": "2026-12-30",
+              "day": "Tue 29 December",
+              "date": "2026-12-29",
+              "time": "16:15",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54719",
+              "luxx": false,
+              "screen": "01",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Tue 29 December",
+              "date": "2026-12-29",
               "time": "19:00",
-              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54731",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54722",
               "luxx": false,
               "screen": "03",
               "threeD": false,
@@ -1225,10 +1235,24 @@
               ]
             },
             {
-              "day": "Wed 30 December",
-              "date": "2026-12-30",
+              "day": "Tue 29 December",
+              "date": "2026-12-29",
+              "time": "19:30",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54790",
+              "luxx": false,
+              "screen": "06",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Tue 29 December",
+              "date": "2026-12-29",
               "time": "19:45",
-              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54729",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54720",
               "luxx": false,
               "screen": "01",
               "threeD": false,
@@ -1259,18 +1283,18 @@
           "director": "Denis Villeneuve",
           "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
           "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
-          "date": "2026-12-30",
+          "date": "2026-12-29",
           "times": [
             "16:45",
             "20:00"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54732",
+          "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54723",
           "sessions": [
             {
-              "day": "Wed 30 December",
-              "date": "2026-12-30",
+              "day": "Tue 29 December",
+              "date": "2026-12-29",
               "time": "16:45",
-              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54732",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54723",
               "luxx": false,
               "screen": "02",
               "threeD": false,
@@ -1281,10 +1305,10 @@
               ]
             },
             {
-              "day": "Wed 30 December",
-              "date": "2026-12-30",
+              "day": "Tue 29 December",
+              "date": "2026-12-29",
               "time": "20:00",
-              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54733",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54724",
               "luxx": false,
               "screen": "02",
               "threeD": false,
@@ -1315,20 +1339,20 @@
           "director": "Jake Kasdan",
           "synopsis": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
           "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
-          "date": "2026-12-30",
+          "date": "2026-12-29",
           "times": [
             "14:55",
             "17:35",
             "19:45",
             "20:15"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54734",
+          "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54725",
           "sessions": [
             {
-              "day": "Wed 30 December",
-              "date": "2026-12-30",
+              "day": "Tue 29 December",
+              "date": "2026-12-29",
               "time": "14:55",
-              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54734",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54725",
               "luxx": false,
               "screen": "04",
               "threeD": false,
@@ -1339,10 +1363,10 @@
               ]
             },
             {
-              "day": "Wed 30 December",
-              "date": "2026-12-30",
+              "day": "Tue 29 December",
+              "date": "2026-12-29",
               "time": "17:35",
-              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54735",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54726",
               "luxx": false,
               "screen": "04",
               "threeD": false,
@@ -1353,10 +1377,10 @@
               ]
             },
             {
-              "day": "Wed 30 December",
-              "date": "2026-12-30",
+              "day": "Tue 29 December",
+              "date": "2026-12-29",
               "time": "19:45",
-              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54777",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54792",
               "luxx": false,
               "screen": "05",
               "threeD": false,
@@ -1367,10 +1391,10 @@
               ]
             },
             {
-              "day": "Wed 30 December",
-              "date": "2026-12-30",
+              "day": "Tue 29 December",
+              "date": "2026-12-29",
               "time": "20:15",
-              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54736",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54727",
               "luxx": false,
               "screen": "04",
               "threeD": false,
@@ -1401,20 +1425,20 @@
           "director": "John Rice",
           "synopsis": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series.",
           "trailer": "https://www.youtube.com/watch?v=a9DB_aUMzME",
-          "date": "2026-12-30",
+          "date": "2026-12-29",
           "times": [
-            "14:00",
-            "16:20"
+            "13:00",
+            "13:30"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54778",
+          "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54796",
           "sessions": [
             {
-              "day": "Wed 30 December",
-              "date": "2026-12-30",
-              "time": "14:00",
-              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54778",
+              "day": "Tue 29 December",
+              "date": "2026-12-29",
+              "time": "13:00",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54796",
               "luxx": false,
-              "screen": "06",
+              "screen": "03",
               "threeD": false,
               "tags": [
                 "new",
@@ -1423,10 +1447,10 @@
               ]
             },
             {
-              "day": "Wed 30 December",
-              "date": "2026-12-30",
-              "time": "16:20",
-              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54779",
+              "day": "Tue 29 December",
+              "date": "2026-12-29",
+              "time": "13:30",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54794",
               "luxx": false,
               "screen": "06",
               "threeD": false,
@@ -1457,18 +1481,18 @@
           "director": "Erica Rivinoja, Alessandro Carloni",
           "synopsis": "Meet the Cat In The Hat you don?t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme.",
           "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
-          "date": "2026-12-30",
+          "date": "2026-12-29",
           "times": [
             "14:10",
             "17:10"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54773",
+          "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54788",
           "sessions": [
             {
-              "day": "Wed 30 December",
-              "date": "2026-12-30",
+              "day": "Tue 29 December",
+              "date": "2026-12-29",
               "time": "14:10",
-              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54773",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54788",
               "luxx": false,
               "screen": "02",
               "threeD": false,
@@ -1479,10 +1503,10 @@
               ]
             },
             {
-              "day": "Wed 30 December",
-              "date": "2026-12-30",
+              "day": "Tue 29 December",
+              "date": "2026-12-29",
               "time": "17:10",
-              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54776",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54791",
               "luxx": false,
               "screen": "05",
               "threeD": false,
@@ -1843,6 +1867,799 @@
           "slug": "the-cat-in-the-hat",
           "posterFile": "data/posters/the-cat-in-the-hat.jpg",
           "certIcon": "data/ratings/bbfc-PG.svg",
+          "certLogo": "data/ratings/bbfc-BBFC.svg"
+        }
+      ]
+    },
+    {
+      "label": "Fri 01 Jan",
+      "url": "https://imc.ie/film-times/newtownards/01-01-2027#dateD",
+      "date": "2027-01-01",
+      "films": [
+        {
+          "certSystem": "bbfc",
+          "certFile": "12A",
+          "title": "Avengers: Doomsday",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
+          "cert": "12A",
+          "runtime": 165,
+          "release": "December 16, 2026",
+          "releaseDate": "2026-12-16",
+          "director": "Joe Russo, Anthony Russo",
+          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+          "date": "2027-01-01",
+          "times": [
+            "16:00",
+            "16:15",
+            "19:30",
+            "19:45"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54803",
+          "sessions": [
+            {
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "16:00",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54803",
+              "luxx": false,
+              "screen": "03",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "16:15",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54799",
+              "luxx": false,
+              "screen": "01",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "19:30",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54804",
+              "luxx": false,
+              "screen": "03",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "19:45",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54800",
+              "luxx": false,
+              "screen": "01",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "avengers-doomsday",
+          "posterFile": "data/posters/avengers-doomsday.jpg",
+          "certIcon": "data/ratings/bbfc-12A.svg",
+          "certLogo": "data/ratings/bbfc-BBFC.svg"
+        },
+        {
+          "certSystem": "bbfc",
+          "certFile": "12A",
+          "title": "Dune: Part Three",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
+          "cert": "12A",
+          "runtime": 150,
+          "release": "December 15, 2026",
+          "releaseDate": "2026-12-15",
+          "director": "Denis Villeneuve",
+          "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+          "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+          "date": "2027-01-01",
+          "times": [
+            "16:45",
+            "20:00"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54801",
+          "sessions": [
+            {
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "16:45",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54801",
+              "luxx": false,
+              "screen": "02",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "20:00",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54802",
+              "luxx": false,
+              "screen": "02",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "dune-part-three",
+          "posterFile": "data/posters/dune-part-three.jpg",
+          "certIcon": "data/ratings/bbfc-12A.svg",
+          "certLogo": "data/ratings/bbfc-BBFC.svg"
+        },
+        {
+          "certSystem": "bbfc",
+          "certFile": "12A",
+          "title": "Jumanji: Open World",
+          "luxx": false,
+          "sensory": false,
+          "status": "New Release",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112571.jpg",
+          "cert": "12A",
+          "runtime": 130,
+          "release": "December 23, 2026",
+          "releaseDate": "2026-12-23",
+          "director": "Jake Kasdan",
+          "synopsis": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
+          "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
+          "date": "2027-01-01",
+          "times": [
+            "17:20",
+            "19:00",
+            "20:15"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54805",
+          "sessions": [
+            {
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "17:20",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54805",
+              "luxx": false,
+              "screen": "04",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "19:00",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54809",
+              "luxx": false,
+              "screen": "06",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "20:15",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54806",
+              "luxx": false,
+              "screen": "04",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "jumanji-open-world",
+          "posterFile": "data/posters/jumanji-open-world.jpg",
+          "certIcon": "data/ratings/bbfc-12A.svg",
+          "certLogo": "data/ratings/bbfc-BBFC.svg"
+        },
+        {
+          "certSystem": "bbfc",
+          "certFile": "U",
+          "title": "THE ANGRY BIRDS MOVIE 3",
+          "luxx": false,
+          "sensory": false,
+          "status": "New Release",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112582.jpg",
+          "cert": "U",
+          "runtime": 98,
+          "release": "December 21, 2026",
+          "releaseDate": "2026-12-21",
+          "director": "John Rice",
+          "synopsis": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series.",
+          "trailer": "https://www.youtube.com/watch?v=a9DB_aUMzME",
+          "date": "2027-01-01",
+          "times": [
+            "16:30"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54810",
+          "sessions": [
+            {
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "16:30",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54810",
+              "luxx": false,
+              "screen": "06",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "the-angry-birds-movie-3",
+          "posterFile": "data/posters/the-angry-birds-movie-3.jpg",
+          "certIcon": "data/ratings/bbfc-U.svg",
+          "certLogo": "data/ratings/bbfc-BBFC.svg"
+        },
+        {
+          "certSystem": "bbfc",
+          "certFile": "15",
+          "title": "Werwulf",
+          "luxx": false,
+          "sensory": false,
+          "status": "%posterHeader%",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/129580.jpg",
+          "cert": "15",
+          "runtime": 120,
+          "release": "January 1, 2027",
+          "releaseDate": "2027-01-01",
+          "director": "Robert Eggers",
+          "synopsis": "Set in 13th century England, the story focuses on local villagers who are stalked by a mysterious creature. As the attacks continue, ancient folklore and superstition bleed into a terrifying reality.",
+          "trailer": "https://www.youtube.com/watch?v=cmjpadVj-Vk",
+          "date": "2027-01-01",
+          "times": [
+            "18:00",
+            "20:45"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54807",
+          "sessions": [
+            {
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "18:00",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54807",
+              "luxx": false,
+              "screen": "05",
+              "threeD": false,
+              "tags": [
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "20:45",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54808",
+              "luxx": false,
+              "screen": "05",
+              "threeD": false,
+              "tags": [
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "werwulf",
+          "posterFile": "data/posters/werwulf.jpg",
+          "certIcon": "data/ratings/bbfc-15.svg",
+          "certLogo": "data/ratings/bbfc-BBFC.svg"
+        }
+      ]
+    },
+    {
+      "label": "Sat 02 Jan",
+      "url": "https://imc.ie/film-times/newtownards/02-01-2027#dateD",
+      "date": "2027-01-02",
+      "films": [
+        {
+          "certSystem": "bbfc",
+          "certFile": "12A",
+          "title": "Avengers: Doomsday",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
+          "cert": "12A",
+          "runtime": 165,
+          "release": "December 16, 2026",
+          "releaseDate": "2026-12-16",
+          "director": "Joe Russo, Anthony Russo",
+          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+          "date": "2027-01-02",
+          "times": [
+            "13:00",
+            "14:30",
+            "16:30",
+            "18:00",
+            "19:30",
+            "20:00"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54811",
+          "sessions": [
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "13:00",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54811",
+              "luxx": false,
+              "screen": "01",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "14:30",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54817",
+              "luxx": false,
+              "screen": "03",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "16:30",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54812",
+              "luxx": false,
+              "screen": "01",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "18:00",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54819",
+              "luxx": false,
+              "screen": "03",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "19:30",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54828",
+              "luxx": false,
+              "screen": "06",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "20:00",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54813",
+              "luxx": false,
+              "screen": "01",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "avengers-doomsday",
+          "posterFile": "data/posters/avengers-doomsday.jpg",
+          "certIcon": "data/ratings/bbfc-12A.svg",
+          "certLogo": "data/ratings/bbfc-BBFC.svg"
+        },
+        {
+          "certSystem": "bbfc",
+          "certFile": "12A",
+          "title": "Dune: Part Three",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
+          "cert": "12A",
+          "runtime": 150,
+          "release": "December 15, 2026",
+          "releaseDate": "2026-12-15",
+          "director": "Denis Villeneuve",
+          "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+          "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+          "date": "2027-01-02",
+          "times": [
+            "13:30",
+            "16:45",
+            "20:00"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54814",
+          "sessions": [
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "13:30",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54814",
+              "luxx": false,
+              "screen": "02",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "16:45",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54815",
+              "luxx": false,
+              "screen": "02",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "20:00",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54816",
+              "luxx": false,
+              "screen": "02",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "dune-part-three",
+          "posterFile": "data/posters/dune-part-three.jpg",
+          "certIcon": "data/ratings/bbfc-12A.svg",
+          "certLogo": "data/ratings/bbfc-BBFC.svg"
+        },
+        {
+          "certSystem": "bbfc",
+          "certFile": "12A",
+          "title": "Jumanji: Open World",
+          "luxx": false,
+          "sensory": false,
+          "status": "New Release",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112571.jpg",
+          "cert": "12A",
+          "runtime": 130,
+          "release": "December 23, 2026",
+          "releaseDate": "2026-12-23",
+          "director": "Jake Kasdan",
+          "synopsis": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
+          "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
+          "date": "2027-01-02",
+          "times": [
+            "12:15",
+            "15:00",
+            "17:45",
+            "20:30"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54820",
+          "sessions": [
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "12:15",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54820",
+              "luxx": false,
+              "screen": "04",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "15:00",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54821",
+              "luxx": false,
+              "screen": "04",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "17:45",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54822",
+              "luxx": false,
+              "screen": "04",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "20:30",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54823",
+              "luxx": false,
+              "screen": "04",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "jumanji-open-world",
+          "posterFile": "data/posters/jumanji-open-world.jpg",
+          "certIcon": "data/ratings/bbfc-12A.svg",
+          "certLogo": "data/ratings/bbfc-BBFC.svg"
+        },
+        {
+          "certSystem": "bbfc",
+          "certFile": "U",
+          "title": "THE ANGRY BIRDS MOVIE 3",
+          "luxx": false,
+          "sensory": false,
+          "status": "New Release",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112582.jpg",
+          "cert": "U",
+          "runtime": 98,
+          "release": "December 21, 2026",
+          "releaseDate": "2026-12-21",
+          "director": "John Rice",
+          "synopsis": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series.",
+          "trailer": "https://www.youtube.com/watch?v=a9DB_aUMzME",
+          "date": "2027-01-02",
+          "times": [
+            "12:15",
+            "12:45",
+            "15:00",
+            "17:15"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54831",
+          "sessions": [
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "12:15",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54831",
+              "luxx": false,
+              "screen": "03",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "12:45",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54829",
+              "luxx": false,
+              "screen": "06",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "15:00",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54830",
+              "luxx": false,
+              "screen": "06",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "17:15",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54832",
+              "luxx": false,
+              "screen": "06",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "the-angry-birds-movie-3",
+          "posterFile": "data/posters/the-angry-birds-movie-3.jpg",
+          "certIcon": "data/ratings/bbfc-U.svg",
+          "certLogo": "data/ratings/bbfc-BBFC.svg"
+        },
+        {
+          "certSystem": "bbfc",
+          "certFile": "PG",
+          "title": "The Cat In The Hat",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/116901.jpg",
+          "cert": "PG",
+          "runtime": 125,
+          "release": "December 4, 2026",
+          "releaseDate": "2026-12-04",
+          "director": "Erica Rivinoja, Alessandro Carloni",
+          "synopsis": "Meet the Cat In The Hat you don?t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme.",
+          "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
+          "date": "2027-01-02",
+          "times": [
+            "12:30",
+            "15:15"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54824",
+          "sessions": [
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "12:30",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54824",
+              "luxx": false,
+              "screen": "05",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "kidsclub",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "15:15",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54825",
+              "luxx": false,
+              "screen": "05",
+              "threeD": false,
+              "tags": [
+                "released",
+                "matinee",
+                "kidsclub",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "the-cat-in-the-hat",
+          "posterFile": "data/posters/the-cat-in-the-hat.jpg",
+          "certIcon": "data/ratings/bbfc-PG.svg",
+          "certLogo": "data/ratings/bbfc-BBFC.svg"
+        },
+        {
+          "certSystem": "bbfc",
+          "certFile": "15",
+          "title": "Werwulf",
+          "luxx": false,
+          "sensory": false,
+          "status": "%posterHeader%",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/129580.jpg",
+          "cert": "15",
+          "runtime": 120,
+          "release": "January 1, 2027",
+          "releaseDate": "2027-01-01",
+          "director": "Robert Eggers",
+          "synopsis": "Set in 13th century England, the story focuses on local villagers who are stalked by a mysterious creature. As the attacks continue, ancient folklore and superstition bleed into a terrifying reality.",
+          "trailer": "https://www.youtube.com/watch?v=cmjpadVj-Vk",
+          "date": "2027-01-02",
+          "times": [
+            "18:00",
+            "20:45"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54826",
+          "sessions": [
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "18:00",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54826",
+              "luxx": false,
+              "screen": "05",
+              "threeD": false,
+              "tags": [
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "20:45",
+              "book": "https://booking.imc.ie/booking/?cinema=newtownards&stage=tickets&perf=54827",
+              "luxx": false,
+              "screen": "05",
+              "threeD": false,
+              "tags": [
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "werwulf",
+          "posterFile": "data/posters/werwulf.jpg",
+          "certIcon": "data/ratings/bbfc-15.svg",
           "certLogo": "data/ratings/bbfc-BBFC.svg"
         }
       ]
@@ -2265,20 +3082,21 @@
     "newtownards: no films on the film-times page",
     "home: 1 films parsed",
     "today: 0 films parsed",
-    "day failed: https://imc.ie/film-times/newtownards/25-12-2026#dateD 520 https://imc.ie/film-times/newtownards/25-12-2026#dateD",
-    "day-26-12-2026-dated: 0 films parsed",
+    "day failed: https://imc.ie/film-times/newtownards/26-12-2026#dateD 520 https://imc.ie/film-times/newtownards/26-12-2026#dateD",
     "day-27-12-2026-dated: 6 films parsed",
     "day-28-12-2026-dated: 5 films parsed",
-    "day failed: https://imc.ie/film-times/newtownards/29-12-2026#dateD 520 https://imc.ie/film-times/newtownards/29-12-2026#dateD",
-    "day-30-12-2026-dated: 5 films parsed",
+    "day-29-12-2026-dated: 5 films parsed",
+    "day failed: https://imc.ie/film-times/newtownards/30-12-2026#dateD 520 https://imc.ie/film-times/newtownards/30-12-2026#dateD",
     "day-31-12-2026-dated: 5 films parsed",
-    "day failed: https://imc.ie/film-times/newtownards/01-01-2027#dateD 520 https://imc.ie/film-times/newtownards/01-01-2027#dateD",
-    "advance: 1 films parsed",
+    "day-01-01-2027-dated: 5 films parsed",
+    "day-02-01-2027-dated: 6 films parsed",
+    "page failed: advance 520 https://imc.ie/advance-bookings/newtownards/",
     "kids: 2 films parsed",
-    "luxx: 0 films parsed",
-    "booking pages read: 8 (Sun, Mon, Wed, Thu)",
-    "prices: 10 ticket types, 2 bundles, 8 products",
+    "page failed: luxx 520 https://imc.ie/luxx/newtownards/",
+    "booking pages read: 9 (Sun, Mon, Tue, Thu, Fri, Sat)",
+    "prices: 12 ticket types, 2 bundles, 8 products",
     "kept previous today",
+    "kept previous comingSoon",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC,G · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
   "prices": {
@@ -2289,8 +3107,9 @@
         "days": [
           "Sun",
           "Mon",
-          "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
@@ -2303,8 +3122,9 @@
         "days": [
           "Sun",
           "Mon",
-          "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
@@ -2317,8 +3137,9 @@
         "days": [
           "Sun",
           "Mon",
-          "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
@@ -2331,8 +3152,9 @@
         "days": [
           "Sun",
           "Mon",
-          "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
@@ -2345,8 +3167,9 @@
         "days": [
           "Sun",
           "Mon",
-          "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
@@ -2359,8 +3182,9 @@
         "days": [
           "Sun",
           "Mon",
-          "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
@@ -2368,10 +3192,30 @@
         ]
       },
       {
-        "name": "Meal Deal Wednesday",
-        "price": "£10.50",
+        "name": "Crazy Tuesday Adult",
+        "price": "£4.00",
         "days": [
-          "Wed"
+          "Tue"
+        ],
+        "seenOn": [
+          "evening"
+        ]
+      },
+      {
+        "name": "Online Adult Crazy Tuesday",
+        "price": "£4.00",
+        "days": [
+          "Tue"
+        ],
+        "seenOn": [
+          "evening"
+        ]
+      },
+      {
+        "name": "Online Child Crazy Tuesday",
+        "price": "£4.00",
+        "days": [
+          "Tue"
         ],
         "seenOn": [
           "evening"
@@ -2381,7 +3225,6 @@
         "name": "Kids Club",
         "price": "£3.40",
         "days": [
-          "Sat",
           "Sun"
         ],
         "seenOn": [
@@ -2392,7 +3235,6 @@
         "name": "Kids Club Adult",
         "price": "£3.40",
         "days": [
-          "Sat",
           "Sun"
         ],
         "seenOn": [
@@ -2403,7 +3245,6 @@
         "name": "Kids Club Meal Deal",
         "price": "£7.50",
         "days": [
-          "Sat",
           "Sun"
         ],
         "seenOn": [
@@ -2420,7 +3261,10 @@
         "days": [
           "Sun",
           "Mon",
-          "Thu"
+          "Tue",
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
@@ -2436,8 +3280,10 @@
         "days": [
           "Sun",
           "Mon",
-          "Wed",
-          "Thu"
+          "Tue",
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
@@ -2454,8 +3300,9 @@
         "days": [
           "Sun",
           "Mon",
-          "Wed",
+          "Tue",
           "Thu",
+          "Fri",
           "Sat"
         ],
         "seenOn": [
@@ -2472,8 +3319,9 @@
         "days": [
           "Sun",
           "Mon",
-          "Wed",
+          "Tue",
           "Thu",
+          "Fri",
           "Sat"
         ],
         "seenOn": [
@@ -2490,8 +3338,9 @@
         "days": [
           "Sun",
           "Mon",
-          "Wed",
+          "Tue",
           "Thu",
+          "Fri",
           "Sat"
         ],
         "seenOn": [
@@ -2508,8 +3357,9 @@
         "days": [
           "Sun",
           "Mon",
-          "Wed",
+          "Tue",
           "Thu",
+          "Fri",
           "Sat"
         ],
         "seenOn": [
@@ -2526,8 +3376,9 @@
         "days": [
           "Sun",
           "Mon",
-          "Wed",
+          "Tue",
           "Thu",
+          "Fri",
           "Sat"
         ],
         "seenOn": [
@@ -2544,8 +3395,9 @@
         "days": [
           "Sun",
           "Mon",
-          "Wed",
+          "Tue",
           "Thu",
+          "Fri",
           "Sat"
         ],
         "seenOn": [
@@ -2562,8 +3414,9 @@
         "days": [
           "Sun",
           "Mon",
-          "Wed",
+          "Tue",
           "Thu",
+          "Fri",
           "Sat"
         ],
         "seenOn": [
@@ -2580,8 +3433,9 @@
         "days": [
           "Sun",
           "Mon",
-          "Wed",
+          "Tue",
           "Thu",
+          "Fri",
           "Sat"
         ],
         "seenOn": [
@@ -2592,15 +3446,17 @@
         "file": "data/products/scon.jpg"
       }
     ],
-    "checked": "2026-12-25T22:04:08.421Z",
+    "checked": "2026-12-26T13:06:47.461Z",
     "sampledDays": [
       "Sun",
       "Mon",
-      "Wed",
-      "Thu"
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat"
     ]
   },
-  "checked": "2026-12-25T22:04:19.560Z",
+  "checked": "2026-12-26T13:07:00.266Z",
   "blocked": false,
   "ratings": {
     "bbfc": {

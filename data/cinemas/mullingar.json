@@ -2,7 +2,7 @@
   "id": "mullingar",
   "cinema": "IMC Mullingar",
   "source": "https://imc.ie/mullingar",
-  "updated": "2026-12-25T22:25:29.275Z",
+  "updated": "2026-12-26T13:21:40.987Z",
   "today": [
     {
       "certSystem": "ifco",
@@ -383,12 +383,6 @@
     }
   ],
   "days": [
-    {
-      "label": "Fri 25 Dec",
-      "url": "https://imc.ie/film-times/mullingar/25-12-2026#dateD",
-      "date": "2026-12-25",
-      "films": []
-    },
     {
       "label": "Sat 26 Dec",
       "url": "https://imc.ie/film-times/mullingar/26-12-2026#dateD",
@@ -2818,9 +2812,9 @@
       ]
     },
     {
-      "label": "Thu 31 Dec",
-      "url": "https://imc.ie/film-times/mullingar/31-12-2026#dateD",
-      "date": "2026-12-31",
+      "label": "Fri 01 Jan",
+      "url": "https://imc.ie/film-times/mullingar/01-01-2027#dateD",
+      "date": "2027-01-01",
       "films": [
         {
           "certSystem": "ifco",
@@ -2837,18 +2831,19 @@
           "director": "Joe Russo, Anthony Russo",
           "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
           "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "times": [
-            "12:15",
-            "15:45"
+            "16:10",
+            "18:30",
+            "19:30"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105864",
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105991",
           "sessions": [
             {
-              "day": "Thu 31 December",
-              "date": "2026-12-31",
-              "time": "12:15",
-              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105864",
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "16:10",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105991",
               "luxx": false,
               "screen": "3",
               "threeD": false,
@@ -2859,16 +2854,30 @@
               ]
             },
             {
-              "day": "Thu 31 December",
-              "date": "2026-12-31",
-              "time": "15:45",
-              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105863",
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "18:30",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105995",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "19:30",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105994",
               "luxx": false,
               "screen": "3",
               "threeD": false,
               "tags": [
                 "released",
-                "matinee",
+                "evening",
                 "seating-standard"
               ]
             }
@@ -2893,18 +2902,18 @@
           "director": "Joe Russo, Anthony Russo",
           "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
           "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "times": [
-            "13:15",
-            "16:30"
+            "16:45",
+            "20:15"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105860",
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105992",
           "sessions": [
             {
-              "day": "Thu 31 December",
-              "date": "2026-12-31",
-              "time": "13:15",
-              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105860",
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "16:45",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105992",
               "luxx": true,
               "screen": "1",
               "threeD": false,
@@ -2915,16 +2924,16 @@
               ]
             },
             {
-              "day": "Thu 31 December",
-              "date": "2026-12-31",
-              "time": "16:30",
-              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105859",
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "20:15",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105993",
               "luxx": true,
               "screen": "1",
               "threeD": false,
               "tags": [
                 "released",
-                "matinee",
+                "evening",
                 "seating-lux"
               ]
             }
@@ -2949,18 +2958,18 @@
           "director": "Denis Villeneuve",
           "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
           "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "times": [
-            "13:40",
-            "16:55"
+            "16:55",
+            "20:10"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105861",
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106000",
           "sessions": [
             {
-              "day": "Thu 31 December",
-              "date": "2026-12-31",
-              "time": "13:40",
-              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105861",
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "16:55",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106000",
               "luxx": true,
               "screen": "2",
               "threeD": false,
@@ -2971,63 +2980,22 @@
               ]
             },
             {
-              "day": "Thu 31 December",
-              "date": "2026-12-31",
-              "time": "16:55",
-              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105862",
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "20:10",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105999",
               "luxx": true,
               "screen": "2",
               "threeD": false,
               "tags": [
                 "released",
-                "matinee",
+                "evening",
                 "seating-lux"
               ]
             }
           ],
           "slug": "dune-part-three",
           "posterFile": "data/posters/dune-part-three.jpg",
-          "certIcon": "data/ratings/ifco-12A.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "12A",
-          "title": "Focker-In-Law",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/112607.jpg",
-          "cert": "12A",
-          "runtime": 106,
-          "release": "November 25, 2026",
-          "releaseDate": "2026-11-25",
-          "director": "John Hamburg",
-          "synopsis": "This November, comedy icon Ben Stiller and two-time Oscar-winner Robert De Niro reunite, joined by Grammy winner and Oscar-nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet The Parents franchise.",
-          "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
-          "date": "2026-12-31",
-          "times": [
-            "17:10"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105990",
-          "sessions": [
-            {
-              "day": "Thu 31 December",
-              "date": "2026-12-31",
-              "time": "17:10",
-              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105990",
-              "luxx": true,
-              "screen": "7",
-              "threeD": false,
-              "tags": [
-                "released",
-                "matinee",
-                "seating-lux"
-              ]
-            }
-          ],
-          "slug": "focker-in-law",
-          "posterFile": "data/posters/focker-in-law.jpg",
           "certIcon": "data/ratings/ifco-12A.svg",
           "certLogo": "data/ratings/ifco-IFCO.svg"
         },
@@ -3046,83 +3014,38 @@
           "director": "Jake Kasdan",
           "synopsis": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
           "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "times": [
-            "12:15",
-            "13:00",
-            "14:55",
-            "15:45",
-            "17:35"
+            "17:35",
+            "20:15"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105865",
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106002",
           "sessions": [
             {
-              "day": "Thu 31 December",
-              "date": "2026-12-31",
-              "time": "12:15",
-              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105865",
-              "luxx": false,
-              "screen": "4",
-              "threeD": false,
-              "tags": [
-                "new",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Thu 31 December",
-              "date": "2026-12-31",
-              "time": "13:00",
-              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105983",
-              "luxx": false,
-              "screen": "5",
-              "threeD": false,
-              "tags": [
-                "new",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Thu 31 December",
-              "date": "2026-12-31",
-              "time": "14:55",
-              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105867",
-              "luxx": false,
-              "screen": "4",
-              "threeD": false,
-              "tags": [
-                "new",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Thu 31 December",
-              "date": "2026-12-31",
-              "time": "15:45",
-              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105984",
-              "luxx": false,
-              "screen": "5",
-              "threeD": false,
-              "tags": [
-                "new",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Thu 31 December",
-              "date": "2026-12-31",
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
               "time": "17:35",
-              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105866",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106002",
               "luxx": false,
               "screen": "4",
               "threeD": false,
               "tags": [
                 "new",
                 "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "20:15",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106001",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
                 "seating-standard"
               ]
             }
@@ -3147,53 +3070,498 @@
           "director": "John Rice",
           "synopsis": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series.",
           "trailer": "https://www.youtube.com/watch?v=a9DB_aUMzME",
-          "date": "2026-12-31",
+          "date": "2027-01-01",
+          "times": [
+            "17:00"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106027",
+          "sessions": [
+            {
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "17:00",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106027",
+              "luxx": false,
+              "screen": "6",
+              "threeD": false,
+              "tags": [
+                "new",
+                "matinee",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "the-angry-birds-movie-3",
+          "posterFile": "data/posters/the-angry-birds-movie-3.jpg",
+          "certIcon": "data/ratings/ifco-G.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "18",
+          "title": "Werwulf",
+          "luxx": false,
+          "sensory": false,
+          "status": "%posterHeader%",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/129580.jpg",
+          "cert": "18",
+          "runtime": 120,
+          "release": "January 1, 2027",
+          "releaseDate": "2027-01-01",
+          "director": "Robert Eggers",
+          "synopsis": "Set in 13th century England, the story focuses on local villagers who are stalked by a mysterious creature. As the attacks continue, ancient folklore and superstition bleed into a terrifying reality.",
+          "trailer": "https://www.youtube.com/watch?v=cmjpadVj-Vk",
+          "date": "2027-01-01",
+          "times": [
+            "17:45",
+            "19:15",
+            "20:30"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105997",
+          "sessions": [
+            {
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "17:45",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105997",
+              "luxx": false,
+              "screen": "7",
+              "threeD": false,
+              "tags": [
+                "matinee",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "19:15",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105996",
+              "luxx": false,
+              "screen": "6",
+              "threeD": false,
+              "tags": [
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Fri 1 January",
+              "date": "2027-01-01",
+              "time": "20:30",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105998",
+              "luxx": false,
+              "screen": "7",
+              "threeD": false,
+              "tags": [
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "werwulf",
+          "posterFile": "data/posters/werwulf.jpg",
+          "certIcon": "data/ratings/ifco-18.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        }
+      ]
+    },
+    {
+      "label": "Sat 02 Jan",
+      "url": "https://imc.ie/film-times/mullingar/02-01-2027#dateD",
+      "date": "2027-01-02",
+      "films": [
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Avengers: Doomsday",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
+          "cert": "12A",
+          "runtime": 165,
+          "release": "December 16, 2026",
+          "releaseDate": "2026-12-16",
+          "director": "Joe Russo, Anthony Russo",
+          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+          "date": "2027-01-02",
+          "times": [
+            "12:15",
+            "15:00",
+            "15:45",
+            "18:30",
+            "19:15"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106013",
+          "sessions": [
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "12:15",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106013",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "15:00",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106004",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "15:45",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106012",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "18:30",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106005",
+              "luxx": false,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "19:15",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106014",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "avengers-doomsday",
+          "posterFile": "data/posters/avengers-doomsday.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Avengers: Doomsday",
+          "luxx": true,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/115392.jpg",
+          "cert": "12A",
+          "runtime": 165,
+          "release": "December 16, 2026",
+          "releaseDate": "2026-12-16",
+          "director": "Joe Russo, Anthony Russo",
+          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+          "date": "2027-01-02",
+          "times": [
+            "13:00",
+            "16:30",
+            "20:00"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106006",
+          "sessions": [
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "13:00",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106006",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "16:30",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106008",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "20:00",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106007",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-lux"
+              ]
+            }
+          ],
+          "slug": "avengers-doomsday",
+          "posterFile": "data/posters/avengers-doomsday.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Dune: Part Three",
+          "luxx": true,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/115415.jpg",
+          "cert": "12A",
+          "runtime": 150,
+          "release": "December 15, 2026",
+          "releaseDate": "2026-12-15",
+          "director": "Denis Villeneuve",
+          "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+          "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+          "date": "2027-01-02",
+          "times": [
+            "13:40",
+            "16:55",
+            "20:10"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106009",
+          "sessions": [
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "13:40",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106009",
+              "luxx": true,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "16:55",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106011",
+              "luxx": true,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "20:10",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106010",
+              "luxx": true,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-lux"
+              ]
+            }
+          ],
+          "slug": "dune-part-three",
+          "posterFile": "data/posters/dune-part-three.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Jumanji: Open World",
+          "luxx": false,
+          "sensory": false,
+          "status": "New Release",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112571.jpg",
+          "cert": "12A",
+          "runtime": 130,
+          "release": "December 23, 2026",
+          "releaseDate": "2026-12-23",
+          "director": "Jake Kasdan",
+          "synopsis": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
+          "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
+          "date": "2027-01-02",
+          "times": [
+            "12:15",
+            "14:55",
+            "17:35",
+            "20:15"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106017",
+          "sessions": [
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "12:15",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106017",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "14:55",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106016",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "17:35",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106018",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "20:15",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106015",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "jumanji-open-world",
+          "posterFile": "data/posters/jumanji-open-world.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "G",
+          "title": "THE ANGRY BIRDS MOVIE 3",
+          "luxx": false,
+          "sensory": false,
+          "status": "New Release",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112582.jpg",
+          "cert": "G",
+          "runtime": 98,
+          "release": "December 21, 2026",
+          "releaseDate": "2026-12-21",
+          "director": "John Rice",
+          "synopsis": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series.",
+          "trailer": "https://www.youtube.com/watch?v=a9DB_aUMzME",
+          "date": "2027-01-02",
           "times": [
             "12:20",
             "14:40",
             "17:00"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105986",
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106020",
           "sessions": [
             {
-              "day": "Thu 31 December",
-              "date": "2026-12-31",
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
               "time": "12:20",
-              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105986",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106020",
               "luxx": false,
               "screen": "6",
               "threeD": false,
               "tags": [
                 "new",
-                "matinee",
+                "evening",
                 "seating-standard"
               ]
             },
             {
-              "day": "Thu 31 December",
-              "date": "2026-12-31",
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
               "time": "14:40",
-              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105987",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106021",
               "luxx": false,
               "screen": "6",
               "threeD": false,
               "tags": [
                 "new",
-                "matinee",
+                "evening",
                 "seating-standard"
               ]
             },
             {
-              "day": "Thu 31 December",
-              "date": "2026-12-31",
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
               "time": "17:00",
-              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105985",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106019",
               "luxx": false,
               "screen": "6",
               "threeD": false,
               "tags": [
                 "new",
-                "matinee",
+                "evening",
                 "seating-standard"
               ]
             }
@@ -3218,38 +3586,39 @@
           "director": "Erica Rivinoja, Alessandro Carloni",
           "synopsis": "Meet the Cat In The Hat you don?t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme.",
           "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
-          "date": "2026-12-31",
+          "date": "2027-01-02",
           "times": [
             "12:10",
             "14:35"
           ],
-          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105988",
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106022",
           "sessions": [
             {
-              "day": "Thu 31 December",
-              "date": "2026-12-31",
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
               "time": "12:10",
-              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105988",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106022",
               "luxx": false,
               "screen": "7",
               "threeD": false,
               "tags": [
                 "released",
-                "matinee",
+                "evening",
+                "kidsclub",
                 "seating-standard"
               ]
             },
             {
-              "day": "Thu 31 December",
-              "date": "2026-12-31",
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
               "time": "14:35",
-              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=105989",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106023",
               "luxx": false,
               "screen": "7",
               "threeD": false,
               "tags": [
                 "released",
-                "matinee",
+                "evening",
                 "seating-standard"
               ]
             }
@@ -3257,6 +3626,74 @@
           "slug": "the-cat-in-the-hat",
           "posterFile": "data/posters/the-cat-in-the-hat.jpg",
           "certIcon": "data/ratings/ifco-G.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "18",
+          "title": "Werwulf",
+          "luxx": false,
+          "sensory": false,
+          "status": "%posterHeader%",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/129580.jpg",
+          "cert": "18",
+          "runtime": 120,
+          "release": "January 1, 2027",
+          "releaseDate": "2027-01-01",
+          "director": "Robert Eggers",
+          "synopsis": "Set in 13th century England, the story focuses on local villagers who are stalked by a mysterious creature. As the attacks continue, ancient folklore and superstition bleed into a terrifying reality.",
+          "trailer": "https://www.youtube.com/watch?v=cmjpadVj-Vk",
+          "date": "2027-01-02",
+          "times": [
+            "17:45",
+            "19:15",
+            "20:30"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106026",
+          "sessions": [
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "17:45",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106026",
+              "luxx": false,
+              "screen": "7",
+              "threeD": false,
+              "tags": [
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "19:15",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106024",
+              "luxx": false,
+              "screen": "6",
+              "threeD": false,
+              "tags": [
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "20:30",
+              "book": "https://booking.imc.ie/booking/?cinema=mullingar&stage=tickets&perf=106025",
+              "luxx": false,
+              "screen": "7",
+              "threeD": false,
+              "tags": [
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "werwulf",
+          "posterFile": "data/posters/werwulf.jpg",
+          "certIcon": "data/ratings/ifco-18.svg",
           "certLogo": "data/ratings/ifco-IFCO.svg"
         }
       ]
@@ -4538,59 +4975,62 @@
   ],
   "banners": [
     {
-      "url": "https://imc.ie/wp-content/uploads/2026/11/IMG_6998.jpeg",
-      "file": "data/banners/56cfe3b417.jpg"
+      "url": "https://media.imc.ie/wp-content/uploads/2026/11/IMG_6998.jpeg",
+      "file": "data/banners/bafbb0081b.jpg"
     },
     {
-      "url": "https://imc.ie/wp-content/uploads/2026/10/IMG_5821.jpeg",
-      "file": "data/banners/5ccda3445a.jpg"
+      "url": "https://media.imc.ie/wp-content/uploads/2026/11/IMG_6999.png",
+      "file": "data/banners/966aea2c24.png"
     },
     {
-      "url": "https://imc.ie/wp-content/uploads/2026/11/IMG_6140.jpeg",
-      "file": "data/banners/3148a9e072.jpg"
+      "url": "https://media.imc.ie/wp-content/uploads/2026/12/IMG_8910-1179x720.jpeg",
+      "file": "data/banners/f15c564cc6.jpg"
     },
     {
-      "url": "https://imc.ie/wp-content/uploads/2026/11/IMG_6362.webp",
-      "file": "data/banners/b87d971e09.webp"
+      "url": "https://media.imc.ie/wp-content/uploads/2026/12/IMG_8911.jpeg",
+      "file": "data/banners/7d96cc86af.jpg"
     },
     {
-      "url": "https://imc.ie/wp-content/uploads/2026/11/IMG_6999.png",
-      "file": "data/banners/947349bc81.png"
+      "url": "https://media.imc.ie/wp-content/uploads/2026/11/YCSE_DATED_UK_WebBanner_1920x1080-1920x720.jpg",
+      "file": "data/banners/3123b09145.jpg"
     },
     {
-      "url": "https://imc.ie/wp-content/uploads/2026/06/imc-infinity.webp",
-      "file": "data/banners/bb4c56904b.webp"
+      "url": "https://media.imc.ie/wp-content/uploads/2026/11/IMG_8264.webp",
+      "file": "data/banners/b996576c6a.webp"
     },
     {
-      "url": "https://imc.ie/wp-content/uploads/2026/06/giftcard-banner3.webp",
-      "file": "data/banners/6629cc93d5.webp"
+      "url": "https://media.imc.ie/wp-content/uploads/2026/06/imc-infinity.webp",
+      "file": "data/banners/df30d4b003.webp"
     },
     {
-      "url": "https://imc.ie/wp-content/uploads/2026/06/Mullingar-0526.webp",
-      "file": "data/banners/a4901db117.webp"
+      "url": "https://media.imc.ie/wp-content/uploads/2026/06/giftcard-banner3.webp",
+      "file": "data/banners/0990b4c03d.webp"
+    },
+    {
+      "url": "https://media.imc.ie/wp-content/uploads/2026/06/Mullingar-0526.webp",
+      "file": "data/banners/6c513c118d.webp"
     }
   ],
   "log": [
     "mullingar: no films on the film-times page",
-    "page failed: home 520 https://imc.ie/mullingar",
+    "home: 1 films parsed",
     "today: 0 films parsed",
-    "day-25-12-2026-dated: 0 films parsed",
     "day-26-12-2026-dated: 0 films parsed",
     "day-27-12-2026-dated: 10 films parsed",
     "day-28-12-2026-dated: 9 films parsed",
     "day-29-12-2026-dated: 9 films parsed",
     "day-30-12-2026-dated: 9 films parsed",
-    "day-31-12-2026-dated: 7 films parsed",
-    "day failed: https://imc.ie/film-times/mullingar/01-01-2027#dateD 520 https://imc.ie/film-times/mullingar/01-01-2027#dateD",
-    "page failed: advance 520 https://imc.ie/advance-bookings/mullingar/",
+    "day failed: https://imc.ie/film-times/mullingar/31-12-2026#dateD 520 https://imc.ie/film-times/mullingar/31-12-2026#dateD",
+    "day-01-01-2027-dated: 6 films parsed",
+    "day-02-01-2027-dated: 7 films parsed",
+    "advance: 0 films parsed",
     "page failed: kids 520 https://imc.ie/kids-club/mullingar/",
     "luxx: 2 films parsed",
-    "booking pages read: 7 (Sun, Mon, Tue, Wed, Thu)",
-    "prices: 15 ticket types, 4 bundles, 9 products",
+    "booking pages read: 10 (Sun, Mon, Tue, Wed, Fri, Sat)",
+    "prices: 19 ticket types, 4 bundles, 9 products",
     "kept previous today",
     "kept previous comingSoon",
     "kept previous kidsClub",
-    "kept previous banners",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
   "prices": {
@@ -4599,7 +5039,8 @@
         "name": "Adult Peak",
         "price": "€12.50",
         "days": [
-          "Sun"
+          "Sun",
+          "Sat"
         ],
         "seenOn": [
           "evening",
@@ -4613,7 +5054,9 @@
           "Sun",
           "Mon",
           "Tue",
-          "Wed"
+          "Wed",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
@@ -4624,7 +5067,8 @@
         "name": "Child Peak",
         "price": "€10.50",
         "days": [
-          "Sun"
+          "Sun",
+          "Sat"
         ],
         "seenOn": [
           "evening",
@@ -4638,7 +5082,9 @@
           "Sun",
           "Mon",
           "Tue",
-          "Wed"
+          "Wed",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
@@ -4652,7 +5098,9 @@
           "Sun",
           "Mon",
           "Tue",
-          "Wed"
+          "Wed",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
@@ -4666,7 +5114,9 @@
           "Sun",
           "Mon",
           "Tue",
-          "Wed"
+          "Wed",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
@@ -4679,7 +5129,8 @@
         "days": [
           "Mon",
           "Tue",
-          "Wed"
+          "Wed",
+          "Fri"
         ],
         "seenOn": [
           "evening"
@@ -4691,7 +5142,8 @@
         "days": [
           "Mon",
           "Tue",
-          "Wed"
+          "Wed",
+          "Fri"
         ],
         "seenOn": [
           "evening"
@@ -4703,8 +5155,7 @@
         "days": [
           "Mon",
           "Tue",
-          "Wed",
-          "Thu"
+          "Wed"
         ],
         "seenOn": [
           "evening"
@@ -4731,13 +5182,53 @@
         ]
       },
       {
-        "name": "Crazy Thursday",
-        "price": "€7.50",
+        "name": "Crazy Thursday LUXX",
+        "price": "€9.00",
         "days": [
           "Thu"
         ],
         "seenOn": [
-          "evening"
+          "luxx"
+        ]
+      },
+      {
+        "name": "3 Plus 2 For 1 LUXXRequires Voucher",
+        "price": "€18.00",
+        "days": [
+          "Thu"
+        ],
+        "seenOn": [
+          "luxx"
+        ]
+      },
+      {
+        "name": "Kids Club",
+        "price": "€5.00",
+        "days": [
+          "Sat"
+        ],
+        "seenOn": [
+          "kids"
+        ]
+      },
+      {
+        "name": "Kids Club Adult",
+        "price": "€5.00",
+        "days": [
+          "Sat"
+        ],
+        "seenOn": [
+          "kids"
+        ]
+      },
+      {
+        "name": "Kids Club Meal Deal",
+        "price": "€9.50",
+        "days": [
+          "Sat"
+        ],
+        "seenOn": [
+          "kids"
         ]
       },
       {
@@ -4781,7 +5272,8 @@
           "Sun",
           "Mon",
           "Tue",
-          "Thu"
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
@@ -4799,7 +5291,8 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
@@ -4813,6 +5306,7 @@
         "details": "1 Adult Ticket + a Medium Combo",
         "image": "https://booking.imc.ie/Booking/Images/tickets/T1MCBLUXX.jpg",
         "days": [
+          "Thu",
           "Sun"
         ],
         "seenOn": [
@@ -4826,6 +5320,7 @@
         "details": "2 Adult Tickets + a Share Combo",
         "image": "https://booking.imc.ie/Booking/Images/tickets/T1SCBLUXX.jpg",
         "days": [
+          "Thu",
           "Sun"
         ],
         "seenOn": [
@@ -4844,12 +5339,15 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
+          "luxx",
           "matinee",
-          "luxx"
+          "kids"
         ],
         "file": "data/products/flexi.jpg"
       },
@@ -4862,12 +5360,15 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
+          "luxx",
           "matinee",
-          "luxx"
+          "kids"
         ],
         "file": "data/products/maltesers.jpg"
       },
@@ -4880,12 +5381,15 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
+          "luxx",
           "matinee",
-          "luxx"
+          "kids"
         ],
         "file": "data/products/minstrels.jpg"
       },
@@ -4898,12 +5402,15 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
+          "luxx",
           "matinee",
-          "luxx"
+          "kids"
         ],
         "file": "data/products/ttc.jpg"
       },
@@ -4916,12 +5423,15 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
+          "luxx",
           "matinee",
-          "luxx"
+          "kids"
         ],
         "file": "data/products/combotest.jpg"
       },
@@ -4934,12 +5444,15 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
+          "luxx",
           "matinee",
-          "luxx"
+          "kids"
         ],
         "file": "data/products/lccc.jpg"
       },
@@ -4952,12 +5465,15 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
+          "luxx",
           "matinee",
-          "luxx"
+          "kids"
         ],
         "file": "data/products/onkt.jpg"
       },
@@ -4970,12 +5486,15 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
+          "luxx",
           "matinee",
-          "luxx"
+          "kids"
         ],
         "file": "data/products/scon.jpg"
       },
@@ -4988,26 +5507,30 @@
           "Mon",
           "Tue",
           "Wed",
-          "Thu"
+          "Thu",
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
+          "luxx",
           "matinee",
-          "luxx"
+          "kids"
         ],
         "file": "data/products/nacholargchese.jpg"
       }
     ],
-    "checked": "2026-12-25T22:27:26.735Z",
+    "checked": "2026-12-26T13:22:53.304Z",
     "sampledDays": [
       "Sun",
       "Mon",
       "Tue",
       "Wed",
-      "Thu"
+      "Fri",
+      "Sat"
     ]
   },
-  "checked": "2026-12-25T22:27:36.821Z",
+  "checked": "2026-12-26T13:23:07.200Z",
   "blocked": false,
   "ratings": {
     "bbfc": {

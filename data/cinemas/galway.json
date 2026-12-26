@@ -2,7 +2,7 @@
   "id": "galway",
   "cinema": "IMC Galway",
   "source": "https://imc.ie/galway-headford-road",
-  "updated": "2026-12-25T22:18:22.761Z",
+  "updated": "2026-12-26T13:17:20.516Z",
   "today": [
     {
       "certSystem": "ifco",
@@ -88,12 +88,6 @@
     }
   ],
   "days": [
-    {
-      "label": "Fri 25 Dec",
-      "url": "https://imc.ie/film-times/galway-headford-road/25-12-2026#dateD",
-      "date": "2026-12-25",
-      "films": []
-    },
     {
       "label": "Sat 26 Dec",
       "url": "https://imc.ie/film-times/galway-headford-road/26-12-2026#dateD",
@@ -4297,7 +4291,7 @@
           "title": "Werwulf",
           "luxx": false,
           "sensory": false,
-          "status": "Coming Soon",
+          "status": "%posterHeader%",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/129580.jpg",
           "cert": "18",
           "runtime": 120,
@@ -4321,7 +4315,6 @@
               "screen": "6",
               "threeD": false,
               "tags": [
-                "advance",
                 "evening",
                 "seating-standard"
               ]
@@ -4371,6 +4364,383 @@
           "slug": "you-can-see-everything",
           "posterFile": "data/posters/you-can-see-everything.jpg",
           "certIcon": "data/ratings/ifco-15A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        }
+      ]
+    },
+    {
+      "label": "Sat 02 Jan",
+      "url": "https://imc.ie/film-times/galway-headford-road/02-01-2027#dateD",
+      "date": "2027-01-02",
+      "films": [
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Avengers: Doomsday",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
+          "cert": "12A",
+          "runtime": 165,
+          "release": "December 16, 2026",
+          "releaseDate": "2026-12-16",
+          "director": "Joe Russo, Anthony Russo",
+          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+          "date": "2027-01-02",
+          "times": [
+            "12:15",
+            "15:30",
+            "19:00"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=galwayheadfordroad&stage=tickets&perf=180309",
+          "sessions": [
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "12:15",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayheadfordroad&stage=tickets&perf=180309",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "15:30",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayheadfordroad&stage=tickets&perf=179883",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "19:00",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayheadfordroad&stage=tickets&perf=179884",
+              "luxx": false,
+              "screen": "3",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "avengers-doomsday",
+          "posterFile": "data/posters/avengers-doomsday.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Avengers: Doomsday",
+          "luxx": true,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/115392.jpg",
+          "cert": "12A",
+          "runtime": 165,
+          "release": "December 16, 2026",
+          "releaseDate": "2026-12-16",
+          "director": "Joe Russo, Anthony Russo",
+          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+          "date": "2027-01-02",
+          "times": [
+            "13:00",
+            "16:30",
+            "20:00"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=galwayheadfordroad&stage=tickets&perf=179803",
+          "sessions": [
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "13:00",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayheadfordroad&stage=tickets&perf=179803",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "16:30",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayheadfordroad&stage=tickets&perf=179802",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "20:00",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayheadfordroad&stage=tickets&perf=179801",
+              "luxx": true,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-lux"
+              ]
+            }
+          ],
+          "slug": "avengers-doomsday",
+          "posterFile": "data/posters/avengers-doomsday.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Dune: Part Three",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
+          "cert": "12A",
+          "runtime": 150,
+          "release": "December 15, 2026",
+          "releaseDate": "2026-12-15",
+          "director": "Denis Villeneuve",
+          "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+          "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+          "date": "2027-01-02",
+          "times": [
+            "19:25"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=galwayheadfordroad&stage=tickets&perf=179992",
+          "sessions": [
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "19:25",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayheadfordroad&stage=tickets&perf=179992",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "dune-part-three",
+          "posterFile": "data/posters/dune-part-three.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Dune: Part Three",
+          "luxx": true,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/115415.jpg",
+          "cert": "12A",
+          "runtime": 150,
+          "release": "December 15, 2026",
+          "releaseDate": "2026-12-15",
+          "director": "Denis Villeneuve",
+          "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+          "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+          "date": "2027-01-02",
+          "times": [
+            "13:40",
+            "16:55",
+            "20:10"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=galwayheadfordroad&stage=tickets&perf=179979",
+          "sessions": [
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "13:40",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayheadfordroad&stage=tickets&perf=179979",
+              "luxx": true,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "16:55",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayheadfordroad&stage=tickets&perf=179978",
+              "luxx": true,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-lux"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "20:10",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayheadfordroad&stage=tickets&perf=179977",
+              "luxx": true,
+              "screen": "5",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-lux"
+              ]
+            }
+          ],
+          "slug": "dune-part-three",
+          "posterFile": "data/posters/dune-part-three.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Jumanji: Open World",
+          "luxx": false,
+          "sensory": false,
+          "status": "New Release",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112571.jpg",
+          "cert": "12A",
+          "runtime": 130,
+          "release": "December 23, 2026",
+          "releaseDate": "2026-12-23",
+          "director": "Jake Kasdan",
+          "synopsis": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
+          "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
+          "date": "2027-01-02",
+          "times": [
+            "12:10",
+            "13:45",
+            "14:55",
+            "16:35",
+            "17:40",
+            "20:25"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=galwayheadfordroad&stage=tickets&perf=180112",
+          "sessions": [
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "12:10",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayheadfordroad&stage=tickets&perf=180112",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "13:45",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayheadfordroad&stage=tickets&perf=179993",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "14:55",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayheadfordroad&stage=tickets&perf=180109",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "16:35",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayheadfordroad&stage=tickets&perf=179994",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "17:40",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayheadfordroad&stage=tickets&perf=180111",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            },
+            {
+              "day": "Sat 2 January",
+              "date": "2027-01-02",
+              "time": "20:25",
+              "book": "https://booking.imc.ie/booking/?cinema=galwayheadfordroad&stage=tickets&perf=180110",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "jumanji-open-world",
+          "posterFile": "data/posters/jumanji-open-world.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
           "certLogo": "data/ratings/ifco-IFCO.svg"
         }
       ]
@@ -5797,7 +6167,6 @@
     "galway: no films on the film-times page",
     "page failed: home 520 https://imc.ie/galway-headford-road",
     "today: 0 films parsed",
-    "day-25-12-2026-dated: 0 films parsed",
     "day-26-12-2026-dated: 0 films parsed",
     "day-27-12-2026-dated: 12 films parsed",
     "day-28-12-2026-dated: 12 films parsed",
@@ -5805,14 +6174,14 @@
     "day-30-12-2026-dated: 11 films parsed",
     "day-31-12-2026-dated: 9 films parsed",
     "day-01-01-2027-dated: 10 films parsed",
-    "page failed: advance 520 https://imc.ie/advance-bookings/galway-headford-road/",
-    "page failed: kids 520 https://imc.ie/kids-club/galway-headford-road/",
+    "day-02-01-2027-dated: 5 films parsed",
+    "advance: 0 films parsed",
+    "kids: 1 films parsed",
     "luxx: 6 films parsed",
-    "booking pages read: 9 (Sun, Mon, Tue, Wed, Thu, Fri)",
+    "booking pages read: 10 (Sun, Mon, Tue, Wed, Thu, Fri, Sat)",
     "prices: 17 ticket types, 4 bundles, 9 products",
     "kept previous today",
     "kept previous comingSoon",
-    "kept previous kidsClub",
     "kept previous banners",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
@@ -5822,7 +6191,8 @@
         "name": "Adult Evening",
         "price": "€13.00",
         "days": [
-          "Sun"
+          "Sun",
+          "Sat"
         ],
         "seenOn": [
           "evening",
@@ -5837,7 +6207,8 @@
           "Mon",
           "Tue",
           "Wed",
-          "Fri"
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
@@ -5848,7 +6219,8 @@
         "name": "Child Evening",
         "price": "€10.50",
         "days": [
-          "Sun"
+          "Sun",
+          "Sat"
         ],
         "seenOn": [
           "evening",
@@ -5863,7 +6235,8 @@
           "Mon",
           "Tue",
           "Wed",
-          "Fri"
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
@@ -5878,7 +6251,8 @@
           "Mon",
           "Tue",
           "Wed",
-          "Fri"
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
@@ -5893,7 +6267,8 @@
           "Mon",
           "Tue",
           "Wed",
-          "Fri"
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
@@ -6031,7 +6406,8 @@
           "Mon",
           "Tue",
           "Thu",
-          "Fri"
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
@@ -6050,7 +6426,8 @@
           "Tue",
           "Wed",
           "Thu",
-          "Fri"
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
@@ -6096,7 +6473,8 @@
           "Tue",
           "Wed",
           "Thu",
-          "Fri"
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
@@ -6116,7 +6494,8 @@
           "Tue",
           "Wed",
           "Thu",
-          "Fri"
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
@@ -6136,7 +6515,8 @@
           "Tue",
           "Wed",
           "Thu",
-          "Fri"
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
@@ -6156,7 +6536,8 @@
           "Tue",
           "Wed",
           "Thu",
-          "Fri"
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
@@ -6176,7 +6557,8 @@
           "Tue",
           "Wed",
           "Thu",
-          "Fri"
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
@@ -6196,7 +6578,8 @@
           "Tue",
           "Wed",
           "Thu",
-          "Fri"
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
@@ -6216,7 +6599,8 @@
           "Tue",
           "Wed",
           "Thu",
-          "Fri"
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
@@ -6236,7 +6620,8 @@
           "Tue",
           "Wed",
           "Thu",
-          "Fri"
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
@@ -6256,7 +6641,8 @@
           "Tue",
           "Wed",
           "Thu",
-          "Fri"
+          "Fri",
+          "Sat"
         ],
         "seenOn": [
           "evening",
@@ -6267,17 +6653,18 @@
         "file": "data/products/nacholargchese.jpg"
       }
     ],
-    "checked": "2026-12-25T22:19:57.037Z",
+    "checked": "2026-12-26T13:18:09.506Z",
     "sampledDays": [
       "Sun",
       "Mon",
       "Tue",
       "Wed",
       "Thu",
-      "Fri"
+      "Fri",
+      "Sat"
     ]
   },
-  "checked": "2026-12-25T22:20:09.513Z",
+  "checked": "2026-12-26T13:18:23.753Z",
   "blocked": false,
   "ratings": {
     "bbfc": {
