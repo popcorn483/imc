@@ -2,7 +2,7 @@
   "id": "tullamore",
   "cinema": "IMC Tullamore",
   "source": "https://imc.ie/tullamore",
-  "updated": "2026-12-27T13:40:57.859Z",
+  "updated": "2026-12-27T21:54:51.180Z",
   "today": [
     {
       "certSystem": "ifco",
@@ -406,6 +406,136 @@
   ],
   "days": [
     {
+      "label": "Sun 27 Dec",
+      "url": "https://imc.ie/film-times/tullamore/27-12-2026#dateD",
+      "date": "2026-12-27",
+      "films": [
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Avengers: Doomsday",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
+          "cert": "12A",
+          "runtime": 165,
+          "release": "December 16, 2026",
+          "releaseDate": "2026-12-16",
+          "director": "Joe Russo, Anthony Russo",
+          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
+          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+          "date": "2026-12-27",
+          "times": [
+            "20:00"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91584",
+          "sessions": [
+            {
+              "day": "Sun 27 December",
+              "date": "2026-12-27",
+              "time": "20:00",
+              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91584",
+              "luxx": false,
+              "screen": "1",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "avengers-doomsday",
+          "posterFile": "data/posters/avengers-doomsday.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Dune: Part Three",
+          "luxx": false,
+          "sensory": false,
+          "status": null,
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
+          "cert": "12A",
+          "runtime": 150,
+          "release": "December 15, 2026",
+          "releaseDate": "2026-12-15",
+          "director": "Denis Villeneuve",
+          "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+          "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+          "date": "2026-12-27",
+          "times": [
+            "20:15"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91594",
+          "sessions": [
+            {
+              "day": "Sun 27 December",
+              "date": "2026-12-27",
+              "time": "20:15",
+              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91594",
+              "luxx": false,
+              "screen": "2",
+              "threeD": false,
+              "tags": [
+                "released",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "dune-part-three",
+          "posterFile": "data/posters/dune-part-three.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        },
+        {
+          "certSystem": "ifco",
+          "certFile": "12A",
+          "title": "Jumanji: Open World",
+          "luxx": false,
+          "sensory": false,
+          "status": "New Release",
+          "poster": "https://media.imc.ie/wp-content/uploads/posters/112571.jpg",
+          "cert": "12A",
+          "runtime": 130,
+          "release": "December 23, 2026",
+          "releaseDate": "2026-12-23",
+          "director": "Jake Kasdan",
+          "synopsis": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
+          "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
+          "date": "2026-12-27",
+          "times": [
+            "20:15"
+          ],
+          "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91571",
+          "sessions": [
+            {
+              "day": "Sun 27 December",
+              "date": "2026-12-27",
+              "time": "20:15",
+              "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91571",
+              "luxx": false,
+              "screen": "4",
+              "threeD": false,
+              "tags": [
+                "new",
+                "evening",
+                "seating-standard"
+              ]
+            }
+          ],
+          "slug": "jumanji-open-world",
+          "posterFile": "data/posters/jumanji-open-world.jpg",
+          "certIcon": "data/ratings/ifco-12A.svg",
+          "certLogo": "data/ratings/ifco-IFCO.svg"
+        }
+      ]
+    },
+    {
       "label": "Mon 28 Dec",
       "url": "https://imc.ie/film-times/tullamore/28-12-2026#dateD",
       "date": "2026-12-28",
@@ -416,7 +546,7 @@
           "title": "ATHIMANOHARAM",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/117918.jpg",
           "cert": "TBC",
           "runtime": 100,
@@ -440,6 +570,7 @@
               "screen": "7",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -789,7 +920,7 @@
           "title": "King Hindi",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/129566.jpg",
           "cert": "15A",
           "runtime": 100,
@@ -813,6 +944,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -949,7 +1081,7 @@
           "title": "ATHIMANOHARAM",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/117918.jpg",
           "cert": "TBC",
           "runtime": 100,
@@ -973,6 +1105,7 @@
               "screen": "7",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1322,7 +1455,7 @@
           "title": "King Hindi",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/129566.jpg",
           "cert": "15A",
           "runtime": 100,
@@ -1346,6 +1479,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1482,7 +1616,7 @@
           "title": "ATHIMANOHARAM",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/117918.jpg",
           "cert": "TBC",
           "runtime": 100,
@@ -1506,6 +1640,7 @@
               "screen": "7",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1855,7 +1990,7 @@
           "title": "King Hindi",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/129566.jpg",
           "cert": "15A",
           "runtime": 100,
@@ -1879,6 +2014,7 @@
               "screen": "6",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -2393,6 +2529,12 @@
       "url": "https://imc.ie/film-times/tullamore/02-01-2027#dateD",
       "date": "2027-01-02",
       "films": []
+    },
+    {
+      "label": "Sun 03 Jan",
+      "url": "https://imc.ie/film-times/tullamore/03-01-2027#dateD",
+      "date": "2027-01-03",
+      "films": []
     }
   ],
   "comingSoon": [
@@ -2565,27 +2707,12 @@
       "director": "Erica Rivinoja, Alessandro Carloni",
       "synopsis": "Meet the Cat In The Hat you don?t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme.",
       "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "times": [
         "12:30"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91972",
+      "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91982",
       "sessions": [
-        {
-          "day": "Sun 27 December",
-          "date": "2026-12-27",
-          "time": "12:30",
-          "book": "https://booking.imc.ie/booking/?cinema=tullamore&stage=tickets&perf=91972",
-          "luxx": false,
-          "screen": "5",
-          "threeD": false,
-          "tags": [
-            "released",
-            "evening",
-            "kidsclub",
-            "seating-standard"
-          ]
-        },
         {
           "day": "Mon 28 December",
           "date": "2026-12-28",
@@ -2693,43 +2820,32 @@
     }
   ],
   "log": [
+    "tullamore: no films on the film-times page",
     "home: 1 films parsed",
-    "today: 5 films parsed",
-    "day failed: https://imc.ie/film-times/tullamore/27-12-2026#dateD 520 https://imc.ie/film-times/tullamore/27-12-2026#dateD",
+    "today: 0 films parsed",
+    "day-27-12-2026-dated: 3 films parsed",
     "day-28-12-2026-dated: 7 films parsed",
     "day-29-12-2026-dated: 7 films parsed",
     "day-30-12-2026-dated: 7 films parsed",
     "day-31-12-2026-dated: 5 films parsed",
     "day-01-01-2027-dated: 0 films parsed",
     "day-02-01-2027-dated: 0 films parsed",
-    "day failed: https://imc.ie/film-times/tullamore/03-01-2027#dateD 520 https://imc.ie/film-times/tullamore/03-01-2027#dateD",
+    "day-03-01-2027-dated: 0 films parsed",
     "advance: 0 films parsed",
-    "page failed: kids 520 https://imc.ie/kids-club/tullamore/",
+    "kids: 1 films parsed",
     "luxx: 0 films parsed",
-    "booking pages read: 7 (Sun, Mon, Tue, Wed, Thu)",
-    "prices: 15 ticket types, 2 bundles, 9 products",
+    "booking pages read: 6 (Mon, Tue, Wed, Thu)",
+    "prices: 13 ticket types, 2 bundles, 9 products",
+    "kept previous today",
     "kept previous comingSoon",
-    "kept previous kidsClub",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
   "prices": {
     "tickets": [
       {
-        "name": "Adult Peak",
-        "price": "€12.50",
-        "days": [
-          "Sun"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ]
-      },
-      {
-        "name": "Teen",
+        "name": "Adult Matinee",
         "price": "€10.50",
         "days": [
-          "Sun",
           "Mon",
           "Tue",
           "Wed"
@@ -2740,10 +2856,25 @@
         ]
       },
       {
-        "name": "Child Peak",
+        "name": "Teen",
         "price": "€10.50",
         "days": [
-          "Sun"
+          "Mon",
+          "Tue",
+          "Wed"
+        ],
+        "seenOn": [
+          "evening",
+          "matinee"
+        ]
+      },
+      {
+        "name": "Child Matinee",
+        "price": "€9.50",
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed"
         ],
         "seenOn": [
           "evening",
@@ -2754,7 +2885,6 @@
         "name": "Student",
         "price": "€10.50",
         "days": [
-          "Sun",
           "Mon",
           "Tue",
           "Wed"
@@ -2768,7 +2898,6 @@
         "name": "Family",
         "price": "€36.50",
         "days": [
-          "Sun",
           "Mon",
           "Tue",
           "Wed"
@@ -2782,7 +2911,6 @@
         "name": "OAP",
         "price": "€10.50",
         "days": [
-          "Sun",
           "Mon",
           "Tue",
           "Wed"
@@ -2790,30 +2918,6 @@
         "seenOn": [
           "evening",
           "matinee"
-        ]
-      },
-      {
-        "name": "Adult Matinee",
-        "price": "€10.50",
-        "days": [
-          "Mon",
-          "Tue",
-          "Wed"
-        ],
-        "seenOn": [
-          "evening"
-        ]
-      },
-      {
-        "name": "Child Matinee",
-        "price": "€9.50",
-        "days": [
-          "Mon",
-          "Tue",
-          "Wed"
-        ],
-        "seenOn": [
-          "evening"
         ]
       },
       {
@@ -2826,7 +2930,8 @@
           "Thu"
         ],
         "seenOn": [
-          "evening"
+          "evening",
+          "matinee"
         ]
       },
       {
@@ -2897,7 +3002,6 @@
         "details": "1 Adult Ticket + a Medium Combo",
         "image": "https://booking.imc.ie/Booking/Images/tickets/T1MCB.jpg",
         "days": [
-          "Sun",
           "Mon",
           "Tue",
           "Thu"
@@ -2914,7 +3018,6 @@
         "details": "2 Adult Tickets + a Share Combo",
         "image": "https://booking.imc.ie/Booking/Images/tickets/T1SCB.jpg",
         "days": [
-          "Sun",
           "Mon",
           "Tue",
           "Wed",
@@ -2933,7 +3036,6 @@
         "price": "€1.00",
         "image": "https://booking.imc.ie/Booking/Images/products/FLEXI.jpg",
         "days": [
-          "Sun",
           "Mon",
           "Tue",
           "Wed",
@@ -2951,7 +3053,6 @@
         "price": "€4.50",
         "image": "https://booking.imc.ie/Booking/Images/products/MALTESERS.jpg",
         "days": [
-          "Sun",
           "Mon",
           "Tue",
           "Wed",
@@ -2969,7 +3070,6 @@
         "price": "€4.50",
         "image": "https://booking.imc.ie/Booking/Images/products/MINSTRELS.jpg",
         "days": [
-          "Sun",
           "Mon",
           "Tue",
           "Wed",
@@ -2987,7 +3087,6 @@
         "price": "€3.00",
         "image": "https://booking.imc.ie/Booking/Images/products/TTC.jpg",
         "days": [
-          "Sun",
           "Mon",
           "Tue",
           "Wed",
@@ -3005,7 +3104,6 @@
         "price": "€9.50",
         "image": "https://booking.imc.ie/Booking/Images/products/COMBOTEST.jpg",
         "days": [
-          "Sun",
           "Mon",
           "Tue",
           "Wed",
@@ -3023,7 +3121,6 @@
         "price": "€11.50",
         "image": "https://booking.imc.ie/Booking/Images/products/LCCC.jpg",
         "days": [
-          "Sun",
           "Mon",
           "Tue",
           "Wed",
@@ -3041,7 +3138,6 @@
         "price": "€6.00",
         "image": "https://booking.imc.ie/Booking/Images/products/ONKT.jpg",
         "days": [
-          "Sun",
           "Mon",
           "Tue",
           "Wed",
@@ -3059,7 +3155,6 @@
         "price": "€14.00",
         "image": "https://booking.imc.ie/Booking/Images/products/SCON.jpg",
         "days": [
-          "Sun",
           "Mon",
           "Tue",
           "Wed",
@@ -3077,7 +3172,6 @@
         "price": "€8.50",
         "image": "https://booking.imc.ie/Booking/Images/products/NACHOLARGCHESE.jpg",
         "days": [
-          "Sun",
           "Mon",
           "Tue",
           "Wed",
@@ -3091,16 +3185,15 @@
         "file": "data/products/nacholargchese.jpg"
       }
     ],
-    "checked": "2026-12-27T13:42:36.099Z",
+    "checked": "2026-12-27T21:55:16.252Z",
     "sampledDays": [
-      "Sun",
       "Mon",
       "Tue",
       "Wed",
       "Thu"
     ]
   },
-  "checked": "2026-12-27T13:42:46.301Z",
+  "checked": "2026-12-27T21:55:25.290Z",
   "blocked": false,
   "ratings": {
     "bbfc": {
