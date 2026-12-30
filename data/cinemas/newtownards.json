@@ -2,7 +2,7 @@
   "id": "newtownards",
   "cinema": "IMC Newtownards",
   "source": "https://imc.ie/newtownards",
-  "updated": "2026-12-30T14:22:37.777Z",
+  "updated": "2026-12-30T22:52:39.344Z",
   "today": [
     {
       "certSystem": "bbfc",
@@ -3118,155 +3118,35 @@
     }
   ],
   "log": [
+    "newtownards: no films on the film-times page",
     "home: 1 films parsed",
-    "today: 5 films parsed",
-    "day failed: https://imc.ie/film-times/newtownards/30-12-2026#dateD 520 https://imc.ie/film-times/newtownards/30-12-2026#dateD",
-    "day-31-12-2026-dated: 5 films parsed",
-    "day-01-01-2027-dated: 5 films parsed",
-    "day-02-01-2027-dated: 6 films parsed",
-    "day-03-01-2027-dated: 6 films parsed",
-    "day-04-01-2027-dated: 4 films parsed",
-    "day-05-01-2027-dated: 4 films parsed",
-    "day-06-01-2027-dated: 4 films parsed",
+    "today: 0 films parsed",
+    "day-30-12-2026-dated: 0 films parsed",
+    "day failed: https://imc.ie/film-times/newtownards/31-12-2026#dateD 520 https://imc.ie/film-times/newtownards/31-12-2026#dateD",
+    "day failed: https://imc.ie/film-times/newtownards/01-01-2027#dateD 520 https://imc.ie/film-times/newtownards/01-01-2027#dateD",
+    "day failed: https://imc.ie/film-times/newtownards/02-01-2027#dateD 520 https://imc.ie/film-times/newtownards/02-01-2027#dateD",
+    "day failed: https://imc.ie/film-times/newtownards/03-01-2027#dateD 520 https://imc.ie/film-times/newtownards/03-01-2027#dateD",
+    "day failed: https://imc.ie/film-times/newtownards/04-01-2027#dateD 520 https://imc.ie/film-times/newtownards/04-01-2027#dateD",
+    "day failed: https://imc.ie/film-times/newtownards/05-01-2027#dateD 520 https://imc.ie/film-times/newtownards/05-01-2027#dateD",
+    "day failed: https://imc.ie/film-times/newtownards/06-01-2027#dateD 520 https://imc.ie/film-times/newtownards/06-01-2027#dateD",
     "advance: 2 films parsed",
     "kids: 1 films parsed",
     "luxx: 0 films parsed",
-    "booking pages read: 9 (Wed, Thu, Fri, Sat, Sun, Mon, Tue)",
-    "prices: 12 ticket types, 2 bundles, 8 products",
+    "schedules failed: 520 schedules newtownards",
+    "booking pages read: 2 ()",
+    "prices: 3 ticket types, 0 bundles, 8 products",
+    "kept previous today",
+    "kept previous days",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
   "prices": {
     "tickets": [
       {
-        "name": "Meal Deal Wednesday",
-        "price": "£10.50",
-        "days": [
-          "Wed"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ]
-      },
-      {
-        "name": "Adult",
-        "price": "£6.99",
-        "days": [
-          "Wed",
-          "Thu",
-          "Fri",
-          "Sat",
-          "Sun",
-          "Mon"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ]
-      },
-      {
-        "name": "Teen",
-        "price": "£6.50",
-        "days": [
-          "Wed",
-          "Thu",
-          "Fri",
-          "Sat",
-          "Sun",
-          "Mon"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ]
-      },
-      {
-        "name": "Child",
-        "price": "£5.50",
-        "days": [
-          "Wed",
-          "Thu",
-          "Fri",
-          "Sat",
-          "Sun"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ]
-      },
-      {
-        "name": "Student",
-        "price": "£6.50",
-        "days": [
-          "Wed",
-          "Thu",
-          "Fri",
-          "Sat",
-          "Sun",
-          "Mon"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ]
-      },
-      {
-        "name": "Family",
-        "price": "£25.00",
-        "days": [
-          "Wed",
-          "Thu",
-          "Fri",
-          "Sat",
-          "Sun"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ]
-      },
-      {
-        "name": "Senior",
-        "price": "£6.50",
-        "days": [
-          "Wed",
-          "Thu",
-          "Fri",
-          "Sat",
-          "Sun",
-          "Mon"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ]
-      },
-      {
-        "name": "Crazy Tuesday Adult",
-        "price": "£4.00",
-        "days": [
-          "Tue"
-        ],
-        "seenOn": [
-          "evening"
-        ]
-      },
-      {
-        "name": "Online Adult Crazy Tuesday",
-        "price": "£4.00",
-        "days": [
-          "Tue"
-        ],
-        "seenOn": [
-          "evening"
-        ]
-      },
-      {
         "name": "Kids Club",
         "price": "£3.40",
         "days": [
-          "Sat"
+          "Sat",
+          "Sun"
         ],
         "seenOn": [
           "kids"
@@ -3276,7 +3156,8 @@
         "name": "Kids Club Adult",
         "price": "£3.40",
         "days": [
-          "Sat"
+          "Sat",
+          "Sun"
         ],
         "seenOn": [
           "kids"
@@ -3286,70 +3167,25 @@
         "name": "Kids Club Meal Deal",
         "price": "£7.50",
         "days": [
-          "Sat"
+          "Sat",
+          "Sun"
         ],
         "seenOn": [
           "kids"
         ]
       }
     ],
-    "bundles": [
-      {
-        "name": "Share Combo",
-        "price": "£23.00",
-        "details": "2 Adult Tickets + a Share Combo",
-        "image": "https://booking.imc.ie/Booking/Images/tickets/T2SCB.jpg",
-        "days": [
-          "Wed",
-          "Thu",
-          "Fri",
-          "Sat",
-          "Sun",
-          "Mon",
-          "Tue"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ],
-        "file": "data/products/t2scb.jpg"
-      },
-      {
-        "name": "Medium Combo",
-        "price": "£14.00",
-        "details": "1 Adult Ticket + a Medium Combo",
-        "image": "https://booking.imc.ie/Booking/Images/tickets/T2MCB.jpg",
-        "days": [
-          "Thu",
-          "Fri",
-          "Sat",
-          "Sun",
-          "Mon",
-          "Tue"
-        ],
-        "seenOn": [
-          "evening"
-        ],
-        "file": "data/products/t2mcb.jpg"
-      }
-    ],
+    "bundles": [],
     "products": [
       {
         "name": "Flexi Ticket",
         "price": "£0.80",
         "image": "https://booking.imc.ie/Booking/Images/products/FLEXI.jpg",
         "days": [
-          "Wed",
-          "Thu",
-          "Fri",
           "Sat",
-          "Sun",
-          "Mon",
-          "Tue"
+          "Sun"
         ],
         "seenOn": [
-          "evening",
-          "matinee",
           "kids"
         ],
         "file": "data/products/flexi.jpg"
@@ -3359,17 +3195,10 @@
         "price": "£4.00",
         "image": "https://booking.imc.ie/Booking/Images/products/MALTESERS.jpg",
         "days": [
-          "Wed",
-          "Thu",
-          "Fri",
           "Sat",
-          "Sun",
-          "Mon",
-          "Tue"
+          "Sun"
         ],
         "seenOn": [
-          "evening",
-          "matinee",
           "kids"
         ],
         "file": "data/products/maltesers.jpg"
@@ -3379,17 +3208,10 @@
         "price": "£4.00",
         "image": "https://booking.imc.ie/Booking/Images/products/MINSTRELS.jpg",
         "days": [
-          "Wed",
-          "Thu",
-          "Fri",
           "Sat",
-          "Sun",
-          "Mon",
-          "Tue"
+          "Sun"
         ],
         "seenOn": [
-          "evening",
-          "matinee",
           "kids"
         ],
         "file": "data/products/minstrels.jpg"
@@ -3399,17 +3221,10 @@
         "price": "£3.00",
         "image": "https://booking.imc.ie/Booking/Images/products/TTC.jpg",
         "days": [
-          "Wed",
-          "Thu",
-          "Fri",
           "Sat",
-          "Sun",
-          "Mon",
-          "Tue"
+          "Sun"
         ],
         "seenOn": [
-          "evening",
-          "matinee",
           "kids"
         ],
         "file": "data/products/ttc.jpg"
@@ -3419,17 +3234,10 @@
         "price": "£8.50",
         "image": "https://booking.imc.ie/Booking/Images/products/COMBOTEST.jpg",
         "days": [
-          "Wed",
-          "Thu",
-          "Fri",
           "Sat",
-          "Sun",
-          "Mon",
-          "Tue"
+          "Sun"
         ],
         "seenOn": [
-          "evening",
-          "matinee",
           "kids"
         ],
         "file": "data/products/combotest.jpg"
@@ -3439,17 +3247,10 @@
         "price": "£9.50",
         "image": "https://booking.imc.ie/Booking/Images/products/LCCC.jpg",
         "days": [
-          "Wed",
-          "Thu",
-          "Fri",
           "Sat",
-          "Sun",
-          "Mon",
-          "Tue"
+          "Sun"
         ],
         "seenOn": [
-          "evening",
-          "matinee",
           "kids"
         ],
         "file": "data/products/lccc.jpg"
@@ -3459,17 +3260,10 @@
         "price": "£5.50",
         "image": "https://booking.imc.ie/Booking/Images/products/ONKT.jpg",
         "days": [
-          "Wed",
-          "Thu",
-          "Fri",
           "Sat",
-          "Sun",
-          "Mon",
-          "Tue"
+          "Sun"
         ],
         "seenOn": [
-          "evening",
-          "matinee",
           "kids"
         ],
         "file": "data/products/onkt.jpg"
@@ -3479,34 +3273,19 @@
         "price": "£13.50",
         "image": "https://booking.imc.ie/Booking/Images/products/SCON.jpg",
         "days": [
-          "Wed",
-          "Thu",
-          "Fri",
           "Sat",
-          "Sun",
-          "Mon",
-          "Tue"
+          "Sun"
         ],
         "seenOn": [
-          "evening",
-          "matinee",
           "kids"
         ],
         "file": "data/products/scon.jpg"
       }
     ],
-    "checked": "2026-12-30T14:23:26.171Z",
-    "sampledDays": [
-      "Wed",
-      "Thu",
-      "Fri",
-      "Sat",
-      "Sun",
-      "Mon",
-      "Tue"
-    ]
+    "checked": "2026-12-30T22:56:01.566Z",
+    "sampledDays": []
   },
-  "checked": "2026-12-30T14:23:38.571Z",
+  "checked": "2026-12-30T22:56:04.990Z",
   "blocked": false,
   "ratings": {
     "bbfc": {

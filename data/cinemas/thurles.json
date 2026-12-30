@@ -2,7 +2,7 @@
   "id": "thurles",
   "cinema": "IMC Thurles",
   "source": "https://imc.ie/thurles",
-  "updated": "2026-12-30T14:45:22.753Z",
+  "updated": "2026-12-30T23:19:20.300Z",
   "today": [
     {
       "certSystem": "ifco",
@@ -386,6 +386,12 @@
     }
   ],
   "days": [
+    {
+      "label": "Wed 30 Dec",
+      "url": "https://imc.ie/film-times/thurles/30-12-2026#dateD",
+      "date": "2026-12-30",
+      "films": []
+    },
     {
       "label": "Thu 31 Dec",
       "url": "https://imc.ie/film-times/thurles/31-12-2026#dateD",
@@ -3403,9 +3409,10 @@
     }
   ],
   "log": [
+    "thurles: no films on the film-times page",
     "home: 1 films parsed",
-    "today: 6 films parsed",
-    "day failed: https://imc.ie/film-times/thurles/30-12-2026#dateD 520 https://imc.ie/film-times/thurles/30-12-2026#dateD",
+    "today: 0 films parsed",
+    "day-30-12-2026-dated: 0 films parsed",
     "day-31-12-2026-dated: 5 films parsed",
     "day-01-01-2027-dated: 6 films parsed",
     "day-02-01-2027-dated: 7 films parsed",
@@ -3414,133 +3421,17 @@
     "day-05-01-2027-dated: 6 films parsed",
     "day-06-01-2027-dated: 6 films parsed",
     "advance: 0 films parsed",
-    "page failed: kids 520 https://imc.ie/kids-club/thurles/",
+    "kids: 0 films parsed",
     "luxx: 0 films parsed",
-    "booking pages read: 8 (Wed, Thu, Fri, Sat, Sun, Mon, Tue)",
+    "booking pages read: 7 (Thu, Fri, Sat, Sun, Mon, Tue, Wed)",
     "prices: 12 ticket types, 2 bundles, 9 products",
+    "kept previous today",
     "kept previous comingSoon",
     "kept previous kidsClub",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
   "prices": {
     "tickets": [
-      {
-        "name": "Wednesday Meal Deal",
-        "price": "€12.50",
-        "days": [
-          "Wed"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ]
-      },
-      {
-        "name": "Adult Matinee",
-        "price": "€10.50",
-        "days": [
-          "Wed",
-          "Fri",
-          "Mon",
-          "Tue"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ]
-      },
-      {
-        "name": "Teen",
-        "price": "€10.50",
-        "days": [
-          "Wed",
-          "Fri",
-          "Sat",
-          "Sun",
-          "Mon",
-          "Tue"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ]
-      },
-      {
-        "name": "Child Matinee",
-        "price": "€9.50",
-        "days": [
-          "Wed",
-          "Fri",
-          "Mon",
-          "Tue"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ]
-      },
-      {
-        "name": "Student",
-        "price": "€10.50",
-        "days": [
-          "Wed",
-          "Fri",
-          "Sat",
-          "Sun",
-          "Mon",
-          "Tue"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ]
-      },
-      {
-        "name": "Family",
-        "price": "€36.50",
-        "days": [
-          "Wed",
-          "Fri",
-          "Sat",
-          "Sun",
-          "Mon",
-          "Tue"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ]
-      },
-      {
-        "name": "OAP",
-        "price": "€10.50",
-        "days": [
-          "Wed",
-          "Fri",
-          "Sat",
-          "Sun",
-          "Mon",
-          "Tue"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ]
-      },
-      {
-        "name": "3 Plus 2 For 1Requires Voucher",
-        "price": "€10.00",
-        "days": [
-          "Wed",
-          "Thu",
-          "Mon",
-          "Tue"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ]
-      },
       {
         "name": "Crazy Thursday",
         "price": "€7.50",
@@ -3549,6 +3440,106 @@
         ],
         "seenOn": [
           "matinee"
+        ]
+      },
+      {
+        "name": "3 Plus 2 For 1Requires Voucher",
+        "price": "€10.00",
+        "days": [
+          "Thu",
+          "Mon",
+          "Tue",
+          "Wed"
+        ],
+        "seenOn": [
+          "matinee",
+          "evening"
+        ]
+      },
+      {
+        "name": "Adult Matinee",
+        "price": "€10.50",
+        "days": [
+          "Fri",
+          "Mon",
+          "Tue",
+          "Wed"
+        ],
+        "seenOn": [
+          "evening"
+        ]
+      },
+      {
+        "name": "Teen",
+        "price": "€10.50",
+        "days": [
+          "Fri",
+          "Sat",
+          "Sun",
+          "Mon",
+          "Tue",
+          "Wed"
+        ],
+        "seenOn": [
+          "evening"
+        ]
+      },
+      {
+        "name": "Child Matinee",
+        "price": "€9.50",
+        "days": [
+          "Fri",
+          "Mon",
+          "Tue",
+          "Wed"
+        ],
+        "seenOn": [
+          "evening"
+        ]
+      },
+      {
+        "name": "Student",
+        "price": "€10.50",
+        "days": [
+          "Fri",
+          "Sat",
+          "Sun",
+          "Mon",
+          "Tue",
+          "Wed"
+        ],
+        "seenOn": [
+          "evening"
+        ]
+      },
+      {
+        "name": "Family",
+        "price": "€36.50",
+        "days": [
+          "Fri",
+          "Sat",
+          "Sun",
+          "Mon",
+          "Tue",
+          "Wed"
+        ],
+        "seenOn": [
+          "evening"
+        ]
+      },
+      {
+        "name": "OAP",
+        "price": "€10.50",
+        "days": [
+          "Fri",
+          "Sat",
+          "Sun",
+          "Mon",
+          "Tue",
+          "Wed"
+        ],
+        "seenOn": [
+          "evening"
         ]
       },
       {
@@ -3582,29 +3573,19 @@
         "seenOn": [
           "evening"
         ]
+      },
+      {
+        "name": "Wednesday Meal Deal",
+        "price": "€12.50",
+        "days": [
+          "Wed"
+        ],
+        "seenOn": [
+          "evening"
+        ]
       }
     ],
     "bundles": [
-      {
-        "name": "Share Combo",
-        "price": "€29.00",
-        "details": "2 Adult Tickets + a Share Combo",
-        "image": "https://booking.imc.ie/Booking/Images/tickets/T1SCB.jpg",
-        "days": [
-          "Wed",
-          "Thu",
-          "Fri",
-          "Sat",
-          "Sun",
-          "Mon",
-          "Tue"
-        ],
-        "seenOn": [
-          "evening",
-          "matinee"
-        ],
-        "file": "data/products/t1scb.jpg"
-      },
       {
         "name": "Medium Combo",
         "price": "€18.00",
@@ -3623,6 +3604,26 @@
           "evening"
         ],
         "file": "data/products/t1mcb.jpg"
+      },
+      {
+        "name": "Share Combo",
+        "price": "€29.00",
+        "details": "2 Adult Tickets + a Share Combo",
+        "image": "https://booking.imc.ie/Booking/Images/tickets/T1SCB.jpg",
+        "days": [
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun",
+          "Mon",
+          "Tue",
+          "Wed"
+        ],
+        "seenOn": [
+          "matinee",
+          "evening"
+        ],
+        "file": "data/products/t1scb.jpg"
       }
     ],
     "products": [
@@ -3631,17 +3632,17 @@
         "price": "€1.00",
         "image": "https://booking.imc.ie/Booking/Images/products/FLEXI.jpg",
         "days": [
-          "Wed",
           "Thu",
           "Fri",
           "Sat",
           "Sun",
           "Mon",
-          "Tue"
+          "Tue",
+          "Wed"
         ],
         "seenOn": [
-          "evening",
-          "matinee"
+          "matinee",
+          "evening"
         ],
         "file": "data/products/flexi.jpg"
       },
@@ -3650,17 +3651,17 @@
         "price": "€4.50",
         "image": "https://booking.imc.ie/Booking/Images/products/MALTESERS.jpg",
         "days": [
-          "Wed",
           "Thu",
           "Fri",
           "Sat",
           "Sun",
           "Mon",
-          "Tue"
+          "Tue",
+          "Wed"
         ],
         "seenOn": [
-          "evening",
-          "matinee"
+          "matinee",
+          "evening"
         ],
         "file": "data/products/maltesers.jpg"
       },
@@ -3669,17 +3670,17 @@
         "price": "€4.50",
         "image": "https://booking.imc.ie/Booking/Images/products/MINSTRELS.jpg",
         "days": [
-          "Wed",
           "Thu",
           "Fri",
           "Sat",
           "Sun",
           "Mon",
-          "Tue"
+          "Tue",
+          "Wed"
         ],
         "seenOn": [
-          "evening",
-          "matinee"
+          "matinee",
+          "evening"
         ],
         "file": "data/products/minstrels.jpg"
       },
@@ -3688,17 +3689,17 @@
         "price": "€3.00",
         "image": "https://booking.imc.ie/Booking/Images/products/TTC.jpg",
         "days": [
-          "Wed",
           "Thu",
           "Fri",
           "Sat",
           "Sun",
           "Mon",
-          "Tue"
+          "Tue",
+          "Wed"
         ],
         "seenOn": [
-          "evening",
-          "matinee"
+          "matinee",
+          "evening"
         ],
         "file": "data/products/ttc.jpg"
       },
@@ -3707,17 +3708,17 @@
         "price": "€9.50",
         "image": "https://booking.imc.ie/Booking/Images/products/COMBOTEST.jpg",
         "days": [
-          "Wed",
           "Thu",
           "Fri",
           "Sat",
           "Sun",
           "Mon",
-          "Tue"
+          "Tue",
+          "Wed"
         ],
         "seenOn": [
-          "evening",
-          "matinee"
+          "matinee",
+          "evening"
         ],
         "file": "data/products/combotest.jpg"
       },
@@ -3726,17 +3727,17 @@
         "price": "€11.50",
         "image": "https://booking.imc.ie/Booking/Images/products/LCCC.jpg",
         "days": [
-          "Wed",
           "Thu",
           "Fri",
           "Sat",
           "Sun",
           "Mon",
-          "Tue"
+          "Tue",
+          "Wed"
         ],
         "seenOn": [
-          "evening",
-          "matinee"
+          "matinee",
+          "evening"
         ],
         "file": "data/products/lccc.jpg"
       },
@@ -3745,17 +3746,17 @@
         "price": "€6.00",
         "image": "https://booking.imc.ie/Booking/Images/products/ONKT.jpg",
         "days": [
-          "Wed",
           "Thu",
           "Fri",
           "Sat",
           "Sun",
           "Mon",
-          "Tue"
+          "Tue",
+          "Wed"
         ],
         "seenOn": [
-          "evening",
-          "matinee"
+          "matinee",
+          "evening"
         ],
         "file": "data/products/onkt.jpg"
       },
@@ -3764,17 +3765,17 @@
         "price": "€14.00",
         "image": "https://booking.imc.ie/Booking/Images/products/SCON.jpg",
         "days": [
-          "Wed",
           "Thu",
           "Fri",
           "Sat",
           "Sun",
           "Mon",
-          "Tue"
+          "Tue",
+          "Wed"
         ],
         "seenOn": [
-          "evening",
-          "matinee"
+          "matinee",
+          "evening"
         ],
         "file": "data/products/scon.jpg"
       },
@@ -3783,33 +3784,33 @@
         "price": "€8.50",
         "image": "https://booking.imc.ie/Booking/Images/products/NACHOLARGCHESE.jpg",
         "days": [
-          "Wed",
           "Thu",
           "Fri",
           "Sat",
           "Sun",
           "Mon",
-          "Tue"
+          "Tue",
+          "Wed"
         ],
         "seenOn": [
-          "evening",
-          "matinee"
+          "matinee",
+          "evening"
         ],
         "file": "data/products/nacholargchese.jpg"
       }
     ],
-    "checked": "2026-12-30T14:46:58.395Z",
+    "checked": "2026-12-30T23:19:45.343Z",
     "sampledDays": [
-      "Wed",
       "Thu",
       "Fri",
       "Sat",
       "Sun",
       "Mon",
-      "Tue"
+      "Tue",
+      "Wed"
     ]
   },
-  "checked": "2026-12-30T14:47:09.629Z",
+  "checked": "2026-12-30T23:19:55.599Z",
   "blocked": false,
   "ratings": {
     "bbfc": {
