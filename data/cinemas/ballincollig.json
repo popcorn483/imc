@@ -1,7 +1,7 @@
 {
   "id": "ballincollig",
   "cinema": "IMC Ballincollig",
-  "source": "https://imc.ie/ballincollig",
+  "source": null,
   "updated": "2026-12-31T14:37:30.186Z",
   "today": [],
   "days": [
@@ -108,29 +108,13 @@
     }
   ],
   "log": [
-    "ballincollig: no films on the film-times page",
-    "page failed: home 520 https://imc.ie/ballincollig",
-    "today: 0 films parsed",
-    "day failed: https://imc.ie/film-times/ballincollig/31-12-2026#dateD 520 https://imc.ie/film-times/ballincollig/31-12-2026#dateD",
-    "day-01-01-2027-dated: 0 films parsed",
-    "day-02-01-2027-dated: 0 films parsed",
-    "day failed: https://imc.ie/film-times/ballincollig/03-01-2027#dateD 520 https://imc.ie/film-times/ballincollig/03-01-2027#dateD",
-    "day-04-01-2027-dated: 0 films parsed",
-    "day-05-01-2027-dated: 0 films parsed",
-    "day-06-01-2027-dated: 0 films parsed",
-    "day-07-01-2027-dated: 0 films parsed",
-    "page failed: advance 520 https://imc.ie/advance-bookings/ballincollig/",
-    "page failed: kids 520 https://imc.ie/kids-club/ballincollig/",
-    "luxx: 0 films parsed",
-    "schedules failed: 520 schedules ballincollig",
-    "schedules advance failed: 520 schedules ballincollig",
-    "booking pages read: 0 ()",
-    "prices: 0 ticket types, 0 bundles, 0 products",
+    "ballincollig: 520 https://imc.ie/film-times/ballincollig/today/",
+    "no working imc.ie address for ballincollig",
     "kept previous days",
     "kept previous banners",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
-  "checked": "2026-12-31T14:39:55.510Z",
+  "checked": "2026-12-31T22:47:52.835Z",
   "blocked": false,
   "ratings": {
     "bbfc": {
