@@ -2,7 +2,7 @@
   "id": "dundalk",
   "cinema": "IMC Dundalk",
   "source": "https://imc.ie/dundalk",
-  "updated": "2026-12-31T22:51:30.412Z",
+  "updated": "2027-01-01T15:15:18.866Z",
   "today": [
     {
       "certSystem": "ifco",
@@ -19,23 +19,38 @@
       "director": "Joe Russo, Anthony Russo",
       "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
       "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "times": [
-        "16:00"
+        "16:10",
+        "19:15"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118907",
+      "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119108",
       "sessions": [
         {
-          "day": "Thu 31 December",
-          "date": "2026-12-31",
-          "time": "16:00",
-          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118907",
+          "day": "Fri 1 January",
+          "date": "2027-01-01",
+          "time": "16:10",
+          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119108",
           "luxx": false,
           "screen": "6",
           "threeD": false,
           "tags": [
             "released",
             "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 1 January",
+          "date": "2027-01-01",
+          "time": "19:15",
+          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119109",
+          "luxx": false,
+          "screen": "6",
+          "threeD": false,
+          "tags": [
+            "released",
+            "evening",
             "seating-standard"
           ]
         }
@@ -60,20 +75,20 @@
       "director": "Joe Russo, Anthony Russo",
       "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
       "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "times": [
-        "15:15",
-        "16:30"
+        "16:45",
+        "20:00"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119101",
+      "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119282",
       "sessions": [
         {
-          "day": "Thu 31 December",
-          "date": "2026-12-31",
-          "time": "15:15",
-          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119101",
+          "day": "Fri 1 January",
+          "date": "2027-01-01",
+          "time": "16:45",
+          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119282",
           "luxx": true,
-          "screen": "2",
+          "screen": "1",
           "threeD": false,
           "tags": [
             "released",
@@ -82,16 +97,16 @@
           ]
         },
         {
-          "day": "Thu 31 December",
-          "date": "2026-12-31",
-          "time": "16:30",
-          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118900",
+          "day": "Fri 1 January",
+          "date": "2027-01-01",
+          "time": "20:00",
+          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119104",
           "luxx": true,
           "screen": "1",
           "threeD": false,
           "tags": [
             "released",
-            "matinee",
+            "evening",
             "seating-lux"
           ]
         }
@@ -116,39 +131,80 @@
       "director": "Denis Villeneuve",
       "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
       "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "times": [
-        "13:30",
-        "16:40"
+        "18:45"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119232",
+      "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119284",
       "sessions": [
         {
-          "day": "Thu 31 December",
-          "date": "2026-12-31",
-          "time": "13:30",
-          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119232",
+          "day": "Fri 1 January",
+          "date": "2027-01-01",
+          "time": "18:45",
+          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119284",
           "luxx": false,
-          "screen": "8",
+          "screen": "3",
+          "threeD": false,
+          "tags": [
+            "released",
+            "evening",
+            "seating-standard"
+          ]
+        }
+      ],
+      "slug": "dune-part-three",
+      "posterFile": "data/posters/dune-part-three.jpg",
+      "certIcon": "data/ratings/ifco-12A.svg",
+      "certLogo": "data/ratings/ifco-IFCO.svg"
+    },
+    {
+      "certSystem": "ifco",
+      "certFile": "12A",
+      "title": "Dune: Part Three",
+      "luxx": true,
+      "sensory": false,
+      "status": null,
+      "poster": "https://media.imc.ie/wp-content/uploads/posters/115415.jpg",
+      "cert": "12A",
+      "runtime": 150,
+      "release": "December 15, 2026",
+      "releaseDate": "2026-12-15",
+      "director": "Denis Villeneuve",
+      "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+      "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+      "date": "2027-01-01",
+      "times": [
+        "16:55",
+        "20:10"
+      ],
+      "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119427",
+      "sessions": [
+        {
+          "day": "Fri 1 January",
+          "date": "2027-01-01",
+          "time": "16:55",
+          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119427",
+          "luxx": true,
+          "screen": "2",
           "threeD": false,
           "tags": [
             "released",
             "matinee",
-            "seating-standard"
+            "seating-lux"
           ]
         },
         {
-          "day": "Thu 31 December",
-          "date": "2026-12-31",
-          "time": "16:40",
-          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119233",
-          "luxx": false,
-          "screen": "8",
+          "day": "Fri 1 January",
+          "date": "2027-01-01",
+          "time": "20:10",
+          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119383",
+          "luxx": true,
+          "screen": "2",
           "threeD": false,
           "tags": [
             "released",
-            "matinee",
-            "seating-standard"
+            "evening",
+            "seating-lux"
           ]
         }
       ],
@@ -172,20 +228,20 @@
       "director": "Jake Kasdan",
       "synopsis": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
       "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "times": [
-        "13:55",
-        "14:50",
-        "16:35",
-        "17:25"
+        "16:45",
+        "17:35",
+        "19:25",
+        "20:15"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119021",
+      "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119117",
       "sessions": [
         {
-          "day": "Thu 31 December",
-          "date": "2026-12-31",
-          "time": "13:55",
-          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119021",
+          "day": "Fri 1 January",
+          "date": "2027-01-01",
+          "time": "16:45",
+          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119117",
           "luxx": false,
           "screen": "5",
           "threeD": false,
@@ -196,10 +252,10 @@
           ]
         },
         {
-          "day": "Thu 31 December",
-          "date": "2026-12-31",
-          "time": "14:50",
-          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118497",
+          "day": "Fri 1 January",
+          "date": "2027-01-01",
+          "time": "17:35",
+          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119110",
           "luxx": false,
           "screen": "7",
           "threeD": false,
@@ -210,30 +266,30 @@
           ]
         },
         {
-          "day": "Thu 31 December",
-          "date": "2026-12-31",
-          "time": "16:35",
-          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119022",
+          "day": "Fri 1 January",
+          "date": "2027-01-01",
+          "time": "19:25",
+          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119118",
           "luxx": false,
           "screen": "5",
           "threeD": false,
           "tags": [
             "released",
-            "matinee",
+            "evening",
             "seating-standard"
           ]
         },
         {
-          "day": "Thu 31 December",
-          "date": "2026-12-31",
-          "time": "17:25",
-          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118499",
+          "day": "Fri 1 January",
+          "date": "2027-01-01",
+          "time": "20:15",
+          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119111",
           "luxx": false,
           "screen": "7",
           "threeD": false,
           "tags": [
             "released",
-            "matinee",
+            "evening",
             "seating-standard"
           ]
         }
@@ -258,32 +314,17 @@
       "director": "John Rice",
       "synopsis": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series.",
       "trailer": "https://www.youtube.com/watch?v=a9DB_aUMzME",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "times": [
-        "14:20",
-        "17:00"
+        "16:10"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118909",
+      "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119429",
       "sessions": [
         {
-          "day": "Thu 31 December",
-          "date": "2026-12-31",
-          "time": "14:20",
-          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118909",
-          "luxx": false,
-          "screen": "3",
-          "threeD": false,
-          "tags": [
-            "released",
-            "matinee",
-            "seating-standard"
-          ]
-        },
-        {
-          "day": "Thu 31 December",
-          "date": "2026-12-31",
-          "time": "17:00",
-          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118910",
+          "day": "Fri 1 January",
+          "date": "2027-01-01",
+          "time": "16:10",
+          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119429",
           "luxx": false,
           "screen": "3",
           "threeD": false,
@@ -301,6 +342,60 @@
     },
     {
       "certSystem": "ifco",
+      "certFile": "18",
+      "title": "Werwulf",
+      "luxx": false,
+      "sensory": false,
+      "status": "%posterHeader%",
+      "poster": "https://media.imc.ie/wp-content/uploads/posters/129580.jpg",
+      "cert": "18",
+      "runtime": 120,
+      "release": "January 1, 2027",
+      "releaseDate": "2027-01-01",
+      "director": "Robert Eggers",
+      "synopsis": "Set in 13th century England, the story focuses on local villagers who are stalked by a mysterious creature. As the attacks continue, ancient folklore and superstition bleed into a terrifying reality.",
+      "trailer": "https://www.youtube.com/watch?v=cmjpadVj-Vk",
+      "date": "2027-01-01",
+      "times": [
+        "17:30",
+        "20:15"
+      ],
+      "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119428",
+      "sessions": [
+        {
+          "day": "Fri 1 January",
+          "date": "2027-01-01",
+          "time": "17:30",
+          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119428",
+          "luxx": false,
+          "screen": "8",
+          "threeD": false,
+          "tags": [
+            "matinee",
+            "seating-standard"
+          ]
+        },
+        {
+          "day": "Fri 1 January",
+          "date": "2027-01-01",
+          "time": "20:15",
+          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119384",
+          "luxx": false,
+          "screen": "8",
+          "threeD": false,
+          "tags": [
+            "evening",
+            "seating-standard"
+          ]
+        }
+      ],
+      "slug": "werwulf",
+      "posterFile": "data/posters/werwulf.jpg",
+      "certIcon": "data/ratings/ifco-18.svg",
+      "certLogo": "data/ratings/ifco-IFCO.svg"
+    },
+    {
+      "certSystem": "ifco",
       "certFile": "TBC",
       "title": "Zero AD: The Birth of Christ",
       "luxx": true,
@@ -314,18 +409,18 @@
       "director": "Alejandro Monteverde",
       "synopsis": "An empire in decline. A king consumed by fear. A star rises over Bethlehem as Jesus Christ is born. When King Herod orders the slaughter of innocent children, Mary and Joseph must protect their newborn son. As danger closes in, a mother's courage stands against a ruthless ruler in a struggle that will shape the future of mankind.",
       "trailer": "https://www.youtube.com/watch?v=4_zRbhQRFmI",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "times": [
-        "14:20",
-        "16:45"
+        "17:15",
+        "19:45"
       ],
-      "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119043",
+      "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119116",
       "sessions": [
         {
-          "day": "Thu 31 December",
-          "date": "2026-12-31",
-          "time": "14:20",
-          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119043",
+          "day": "Fri 1 January",
+          "date": "2027-01-01",
+          "time": "17:15",
+          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119116",
           "luxx": true,
           "screen": "4",
           "threeD": false,
@@ -336,16 +431,16 @@
           ]
         },
         {
-          "day": "Thu 31 December",
-          "date": "2026-12-31",
-          "time": "16:45",
-          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119042",
+          "day": "Fri 1 January",
+          "date": "2027-01-01",
+          "time": "19:45",
+          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119107",
           "luxx": true,
           "screen": "4",
           "threeD": false,
           "tags": [
             "new",
-            "matinee",
+            "evening",
             "seating-lux"
           ]
         }
@@ -357,12 +452,6 @@
     }
   ],
   "days": [
-    {
-      "label": "Thu 31 Dec",
-      "url": "https://imc.ie/film-times/dundalk/31-12-2026#dateD",
-      "date": "2026-12-31",
-      "films": []
-    },
     {
       "label": "Fri 01 Jan",
       "url": "https://imc.ie/film-times/dundalk/01-01-2027#dateD",
@@ -3462,431 +3551,10 @@
       ]
     },
     {
-      "label": "Thu 07 Jan",
-      "url": "https://imc.ie/film-times/dundalk/07-01-2027#dateD",
-      "date": "2027-01-07",
-      "films": [
-        {
-          "certSystem": "ifco",
-          "certFile": "12A",
-          "title": "Avengers: Doomsday",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/105952.jpg",
-          "cert": "12A",
-          "runtime": 165,
-          "release": "December 16, 2026",
-          "releaseDate": "2026-12-16",
-          "director": "Joe Russo, Anthony Russo",
-          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
-          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
-          "date": "2027-01-07",
-          "times": [
-            "16:10",
-            "19:15"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119410",
-          "sessions": [
-            {
-              "day": "Thu 7 January",
-              "date": "2027-01-07",
-              "time": "16:10",
-              "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119410",
-              "luxx": false,
-              "screen": "6",
-              "threeD": false,
-              "tags": [
-                "released",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Thu 7 January",
-              "date": "2027-01-07",
-              "time": "19:15",
-              "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119404",
-              "luxx": false,
-              "screen": "6",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "avengers-doomsday",
-          "posterFile": "data/posters/avengers-doomsday.jpg",
-          "certIcon": "data/ratings/ifco-12A.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "12A",
-          "title": "Avengers: Doomsday",
-          "luxx": true,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/115392.jpg",
-          "cert": "12A",
-          "runtime": 165,
-          "release": "December 16, 2026",
-          "releaseDate": "2026-12-16",
-          "director": "Joe Russo, Anthony Russo",
-          "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
-          "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
-          "date": "2027-01-07",
-          "times": [
-            "16:45",
-            "20:00"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119399",
-          "sessions": [
-            {
-              "day": "Thu 7 January",
-              "date": "2027-01-07",
-              "time": "16:45",
-              "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119399",
-              "luxx": true,
-              "screen": "1",
-              "threeD": false,
-              "tags": [
-                "released",
-                "matinee",
-                "seating-lux"
-              ]
-            },
-            {
-              "day": "Thu 7 January",
-              "date": "2027-01-07",
-              "time": "20:00",
-              "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119395",
-              "luxx": true,
-              "screen": "1",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-lux"
-              ]
-            }
-          ],
-          "slug": "avengers-doomsday",
-          "posterFile": "data/posters/avengers-doomsday.jpg",
-          "certIcon": "data/ratings/ifco-12A.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "12A",
-          "title": "Dune: Part Three",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/105951.jpg",
-          "cert": "12A",
-          "runtime": 150,
-          "release": "December 22, 2026",
-          "releaseDate": "2026-12-22",
-          "director": "Denis Villeneuve",
-          "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
-          "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
-          "date": "2027-01-07",
-          "times": [
-            "16:05",
-            "18:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119533",
-          "sessions": [
-            {
-              "day": "Thu 7 January",
-              "date": "2027-01-07",
-              "time": "16:05",
-              "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119533",
-              "luxx": false,
-              "screen": "3",
-              "threeD": false,
-              "tags": [
-                "released",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Thu 7 January",
-              "date": "2027-01-07",
-              "time": "18:45",
-              "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119401",
-              "luxx": false,
-              "screen": "3",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "dune-part-three",
-          "posterFile": "data/posters/dune-part-three.jpg",
-          "certIcon": "data/ratings/ifco-12A.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "12A",
-          "title": "Dune: Part Three",
-          "luxx": true,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/115415.jpg",
-          "cert": "12A",
-          "runtime": 150,
-          "release": "December 15, 2026",
-          "releaseDate": "2026-12-15",
-          "director": "Denis Villeneuve",
-          "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
-          "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
-          "date": "2027-01-07",
-          "times": [
-            "16:55",
-            "20:10"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119397",
-          "sessions": [
-            {
-              "day": "Thu 7 January",
-              "date": "2027-01-07",
-              "time": "16:55",
-              "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119397",
-              "luxx": true,
-              "screen": "2",
-              "threeD": false,
-              "tags": [
-                "released",
-                "matinee",
-                "seating-lux"
-              ]
-            },
-            {
-              "day": "Thu 7 January",
-              "date": "2027-01-07",
-              "time": "20:10",
-              "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119398",
-              "luxx": true,
-              "screen": "2",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-lux"
-              ]
-            }
-          ],
-          "slug": "dune-part-three",
-          "posterFile": "data/posters/dune-part-three.jpg",
-          "certIcon": "data/ratings/ifco-12A.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "12A",
-          "title": "Jumanji: Open World",
-          "luxx": false,
-          "sensory": false,
-          "status": null,
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/112571.jpg",
-          "cert": "12A",
-          "runtime": 130,
-          "release": "December 23, 2026",
-          "releaseDate": "2026-12-23",
-          "director": "Jake Kasdan",
-          "synopsis": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
-          "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
-          "date": "2027-01-07",
-          "times": [
-            "16:45",
-            "17:35",
-            "19:25",
-            "20:15"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119409",
-          "sessions": [
-            {
-              "day": "Thu 7 January",
-              "date": "2027-01-07",
-              "time": "16:45",
-              "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119409",
-              "luxx": false,
-              "screen": "5",
-              "threeD": false,
-              "tags": [
-                "released",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Thu 7 January",
-              "date": "2027-01-07",
-              "time": "17:35",
-              "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119405",
-              "luxx": false,
-              "screen": "7",
-              "threeD": false,
-              "tags": [
-                "released",
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Thu 7 January",
-              "date": "2027-01-07",
-              "time": "19:25",
-              "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119403",
-              "luxx": false,
-              "screen": "5",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Thu 7 January",
-              "date": "2027-01-07",
-              "time": "20:15",
-              "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119406",
-              "luxx": false,
-              "screen": "7",
-              "threeD": false,
-              "tags": [
-                "released",
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "jumanji-open-world",
-          "posterFile": "data/posters/jumanji-open-world.jpg",
-          "certIcon": "data/ratings/ifco-12A.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "18",
-          "title": "Werwulf",
-          "luxx": false,
-          "sensory": false,
-          "status": "%posterHeader%",
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/129580.jpg",
-          "cert": "18",
-          "runtime": 120,
-          "release": "January 1, 2027",
-          "releaseDate": "2027-01-01",
-          "director": "Robert Eggers",
-          "synopsis": "Set in 13th century England, the story focuses on local villagers who are stalked by a mysterious creature. As the attacks continue, ancient folklore and superstition bleed into a terrifying reality.",
-          "trailer": "https://www.youtube.com/watch?v=cmjpadVj-Vk",
-          "date": "2027-01-07",
-          "times": [
-            "17:30",
-            "20:15"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119534",
-          "sessions": [
-            {
-              "day": "Thu 7 January",
-              "date": "2027-01-07",
-              "time": "17:30",
-              "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119534",
-              "luxx": false,
-              "screen": "8",
-              "threeD": false,
-              "tags": [
-                "matinee",
-                "seating-standard"
-              ]
-            },
-            {
-              "day": "Thu 7 January",
-              "date": "2027-01-07",
-              "time": "20:15",
-              "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119411",
-              "luxx": false,
-              "screen": "8",
-              "threeD": false,
-              "tags": [
-                "evening",
-                "seating-standard"
-              ]
-            }
-          ],
-          "slug": "werwulf",
-          "posterFile": "data/posters/werwulf.jpg",
-          "certIcon": "data/ratings/ifco-18.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        },
-        {
-          "certSystem": "ifco",
-          "certFile": "TBC",
-          "title": "Zero AD: The Birth of Christ",
-          "luxx": true,
-          "sensory": false,
-          "status": "New Release",
-          "poster": "https://media.imc.ie/wp-content/uploads/posters/129998.jpg",
-          "cert": "TBC",
-          "runtime": 115,
-          "release": "December 30, 2026",
-          "releaseDate": "2026-12-30",
-          "director": "Alejandro Monteverde",
-          "synopsis": "An empire in decline. A king consumed by fear. A star rises over Bethlehem as Jesus Christ is born. When King Herod orders the slaughter of innocent children, Mary and Joseph must protect their newborn son. As danger closes in, a mother's courage stands against a ruthless ruler in a struggle that will shape the future of mankind.",
-          "trailer": "https://www.youtube.com/watch?v=4_zRbhQRFmI",
-          "date": "2027-01-07",
-          "times": [
-            "17:15",
-            "19:45"
-          ],
-          "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119408",
-          "sessions": [
-            {
-              "day": "Thu 7 January",
-              "date": "2027-01-07",
-              "time": "17:15",
-              "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119408",
-              "luxx": true,
-              "screen": "4",
-              "threeD": false,
-              "tags": [
-                "new",
-                "matinee",
-                "seating-lux"
-              ]
-            },
-            {
-              "day": "Thu 7 January",
-              "date": "2027-01-07",
-              "time": "19:45",
-              "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=119402",
-              "luxx": true,
-              "screen": "4",
-              "threeD": false,
-              "tags": [
-                "new",
-                "evening",
-                "seating-lux"
-              ]
-            }
-          ],
-          "slug": "zero-ad-the-birth-of-christ",
-          "posterFile": "data/posters/zero-ad-the-birth-of-christ.jpg",
-          "certIcon": "data/ratings/ifco-TBC.svg",
-          "certLogo": "data/ratings/ifco-IFCO.svg"
-        }
-      ]
+      "label": "Fri 08 Jan",
+      "url": "https://imc.ie/film-times/dundalk/08-01-2027#dateD",
+      "date": "2027-01-08",
+      "films": []
     }
   ],
   "comingSoon": [
@@ -4279,7 +3947,7 @@
       "director": "Joe Russo, Anthony Russo",
       "synopsis": "The Avengers, Wakandans, Fantastic Four, Thunderbolts, and X-Men all fight against Doctor Doom. Plot TBA.",
       "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
-      "date": "2026-12-16",
+      "date": "2027-12-16",
       "times": [
         "15:45",
         "16:30",
@@ -4290,7 +3958,7 @@
       "sessions": [
         {
           "day": "Wed 16 December",
-          "date": "2026-12-16",
+          "date": "2027-12-16",
           "time": "15:45",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118278",
           "luxx": true,
@@ -4303,7 +3971,7 @@
         },
         {
           "day": "Wed 16 December",
-          "date": "2026-12-16",
+          "date": "2027-12-16",
           "time": "16:30",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=117109",
           "luxx": true,
@@ -4316,7 +3984,7 @@
         },
         {
           "day": "Wed 16 December",
-          "date": "2026-12-16",
+          "date": "2027-12-16",
           "time": "19:15",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118279",
           "luxx": true,
@@ -4329,7 +3997,7 @@
         },
         {
           "day": "Wed 16 December",
-          "date": "2026-12-16",
+          "date": "2027-12-16",
           "time": "20:00",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=117110",
           "luxx": true,
@@ -4342,7 +4010,7 @@
         },
         {
           "day": "Thu 17 December",
-          "date": "2026-12-17",
+          "date": "2027-12-17",
           "time": "15:45",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118280",
           "luxx": true,
@@ -4355,7 +4023,7 @@
         },
         {
           "day": "Thu 17 December",
-          "date": "2026-12-17",
+          "date": "2027-12-17",
           "time": "16:30",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=117111",
           "luxx": true,
@@ -4368,7 +4036,7 @@
         },
         {
           "day": "Thu 17 December",
-          "date": "2026-12-17",
+          "date": "2027-12-17",
           "time": "19:15",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118281",
           "luxx": true,
@@ -4381,7 +4049,7 @@
         },
         {
           "day": "Thu 17 December",
-          "date": "2026-12-17",
+          "date": "2027-12-17",
           "time": "20:00",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=117112",
           "luxx": true,
@@ -4394,7 +4062,7 @@
         },
         {
           "day": "Fri 18 December",
-          "date": "2026-12-18",
+          "date": "2027-12-18",
           "time": "13:10",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118735",
           "luxx": true,
@@ -4407,7 +4075,7 @@
         },
         {
           "day": "Fri 18 December",
-          "date": "2026-12-18",
+          "date": "2027-12-18",
           "time": "16:30",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=117113",
           "luxx": true,
@@ -4420,7 +4088,7 @@
         },
         {
           "day": "Fri 18 December",
-          "date": "2026-12-18",
+          "date": "2027-12-18",
           "time": "20:00",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=117114",
           "luxx": true,
@@ -4433,7 +4101,7 @@
         },
         {
           "day": "Sat 19 December",
-          "date": "2026-12-19",
+          "date": "2027-12-19",
           "time": "13:10",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=117115",
           "luxx": true,
@@ -4446,7 +4114,7 @@
         },
         {
           "day": "Sat 19 December",
-          "date": "2026-12-19",
+          "date": "2027-12-19",
           "time": "16:30",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=117116",
           "luxx": true,
@@ -4459,7 +4127,7 @@
         },
         {
           "day": "Sat 19 December",
-          "date": "2026-12-19",
+          "date": "2027-12-19",
           "time": "20:00",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=117117",
           "luxx": true,
@@ -4472,7 +4140,7 @@
         },
         {
           "day": "Sun 20 December",
-          "date": "2026-12-20",
+          "date": "2027-12-20",
           "time": "13:10",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=117118",
           "luxx": true,
@@ -4485,7 +4153,7 @@
         },
         {
           "day": "Sun 20 December",
-          "date": "2026-12-20",
+          "date": "2027-12-20",
           "time": "16:30",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=117119",
           "luxx": true,
@@ -4498,7 +4166,7 @@
         },
         {
           "day": "Sun 20 December",
-          "date": "2026-12-20",
+          "date": "2027-12-20",
           "time": "20:00",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=117120",
           "luxx": true,
@@ -4511,7 +4179,7 @@
         },
         {
           "day": "Mon 21 December",
-          "date": "2026-12-21",
+          "date": "2027-12-21",
           "time": "13:10",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118736",
           "luxx": true,
@@ -4524,7 +4192,7 @@
         },
         {
           "day": "Mon 21 December",
-          "date": "2026-12-21",
+          "date": "2027-12-21",
           "time": "16:30",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=117121",
           "luxx": true,
@@ -4537,7 +4205,7 @@
         },
         {
           "day": "Mon 21 December",
-          "date": "2026-12-21",
+          "date": "2027-12-21",
           "time": "20:00",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=117122",
           "luxx": true,
@@ -4550,7 +4218,7 @@
         },
         {
           "day": "Tue 22 December",
-          "date": "2026-12-22",
+          "date": "2027-12-22",
           "time": "13:10",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118739",
           "luxx": true,
@@ -4563,7 +4231,7 @@
         },
         {
           "day": "Tue 22 December",
-          "date": "2026-12-22",
+          "date": "2027-12-22",
           "time": "16:30",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=117123",
           "luxx": true,
@@ -4576,7 +4244,7 @@
         },
         {
           "day": "Tue 22 December",
-          "date": "2026-12-22",
+          "date": "2027-12-22",
           "time": "20:00",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=117124",
           "luxx": true,
@@ -4589,7 +4257,7 @@
         },
         {
           "day": "Wed 23 December",
-          "date": "2026-12-23",
+          "date": "2027-12-23",
           "time": "13:10",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118830",
           "luxx": true,
@@ -4602,7 +4270,7 @@
         },
         {
           "day": "Wed 23 December",
-          "date": "2026-12-23",
+          "date": "2027-12-23",
           "time": "16:30",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=117125",
           "luxx": true,
@@ -4615,7 +4283,7 @@
         },
         {
           "day": "Wed 23 December",
-          "date": "2026-12-23",
+          "date": "2027-12-23",
           "time": "20:00",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=117126",
           "luxx": true,
@@ -4628,7 +4296,7 @@
         },
         {
           "day": "Sun 27 December",
-          "date": "2026-12-27",
+          "date": "2027-12-27",
           "time": "13:10",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118834",
           "luxx": true,
@@ -4641,7 +4309,7 @@
         },
         {
           "day": "Sun 27 December",
-          "date": "2026-12-27",
+          "date": "2027-12-27",
           "time": "16:30",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118832",
           "luxx": true,
@@ -4654,7 +4322,7 @@
         },
         {
           "day": "Sun 27 December",
-          "date": "2026-12-27",
+          "date": "2027-12-27",
           "time": "20:00",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118833",
           "luxx": true,
@@ -4667,7 +4335,7 @@
         },
         {
           "day": "Mon 28 December",
-          "date": "2026-12-28",
+          "date": "2027-12-28",
           "time": "13:10",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118857",
           "luxx": true,
@@ -4680,7 +4348,7 @@
         },
         {
           "day": "Mon 28 December",
-          "date": "2026-12-28",
+          "date": "2027-12-28",
           "time": "16:30",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118855",
           "luxx": true,
@@ -4693,7 +4361,7 @@
         },
         {
           "day": "Mon 28 December",
-          "date": "2026-12-28",
+          "date": "2027-12-28",
           "time": "20:00",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118856",
           "luxx": true,
@@ -4706,7 +4374,7 @@
         },
         {
           "day": "Tue 29 December",
-          "date": "2026-12-29",
+          "date": "2027-12-29",
           "time": "13:10",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118872",
           "luxx": true,
@@ -4719,7 +4387,7 @@
         },
         {
           "day": "Tue 29 December",
-          "date": "2026-12-29",
+          "date": "2027-12-29",
           "time": "16:30",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118870",
           "luxx": true,
@@ -4732,7 +4400,7 @@
         },
         {
           "day": "Tue 29 December",
-          "date": "2026-12-29",
+          "date": "2027-12-29",
           "time": "20:00",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118871",
           "luxx": true,
@@ -4745,7 +4413,7 @@
         },
         {
           "day": "Wed 30 December",
-          "date": "2026-12-30",
+          "date": "2027-12-30",
           "time": "13:10",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118887",
           "luxx": true,
@@ -4758,7 +4426,7 @@
         },
         {
           "day": "Wed 30 December",
-          "date": "2026-12-30",
+          "date": "2027-12-30",
           "time": "16:30",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118885",
           "luxx": true,
@@ -4771,7 +4439,7 @@
         },
         {
           "day": "Wed 30 December",
-          "date": "2026-12-30",
+          "date": "2027-12-30",
           "time": "20:00",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118886",
           "luxx": true,
@@ -4784,7 +4452,7 @@
         },
         {
           "day": "Thu 31 December",
-          "date": "2026-12-31",
+          "date": "2027-12-31",
           "time": "13:10",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118901",
           "luxx": true,
@@ -4797,7 +4465,7 @@
         },
         {
           "day": "Thu 31 December",
-          "date": "2026-12-31",
+          "date": "2027-12-31",
           "time": "16:30",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118900",
           "luxx": true,
@@ -4829,7 +4497,7 @@
       "director": "Denis Villeneuve",
       "synopsis": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
       "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
-      "date": "2026-12-15",
+      "date": "2027-12-15",
       "times": [
         "19:15",
         "20:10"
@@ -4838,7 +4506,7 @@
       "sessions": [
         {
           "day": "Tue 15 December",
-          "date": "2026-12-15",
+          "date": "2027-12-15",
           "time": "19:15",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=117131",
           "luxx": true,
@@ -4851,7 +4519,7 @@
         },
         {
           "day": "Tue 15 December",
-          "date": "2026-12-15",
+          "date": "2027-12-15",
           "time": "20:10",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118703",
           "luxx": true,
@@ -4864,7 +4532,7 @@
         },
         {
           "day": "Fri 18 December",
-          "date": "2026-12-18",
+          "date": "2027-12-18",
           "time": "13:40",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118734",
           "luxx": true,
@@ -4877,7 +4545,7 @@
         },
         {
           "day": "Fri 18 December",
-          "date": "2026-12-18",
+          "date": "2027-12-18",
           "time": "17:15",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=117134",
           "luxx": true,
@@ -4890,7 +4558,7 @@
         },
         {
           "day": "Fri 18 December",
-          "date": "2026-12-18",
+          "date": "2027-12-18",
           "time": "20:15",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=117133",
           "luxx": true,
@@ -4903,7 +4571,7 @@
         },
         {
           "day": "Sat 19 December",
-          "date": "2026-12-19",
+          "date": "2027-12-19",
           "time": "13:40",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=117135",
           "luxx": true,
@@ -4916,7 +4584,7 @@
         },
         {
           "day": "Sat 19 December",
-          "date": "2026-12-19",
+          "date": "2027-12-19",
           "time": "17:15",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=117137",
           "luxx": true,
@@ -4929,7 +4597,7 @@
         },
         {
           "day": "Sat 19 December",
-          "date": "2026-12-19",
+          "date": "2027-12-19",
           "time": "20:15",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=117136",
           "luxx": true,
@@ -4942,7 +4610,7 @@
         },
         {
           "day": "Sun 20 December",
-          "date": "2026-12-20",
+          "date": "2027-12-20",
           "time": "14:15",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=117138",
           "luxx": true,
@@ -4955,7 +4623,7 @@
         },
         {
           "day": "Sun 20 December",
-          "date": "2026-12-20",
+          "date": "2027-12-20",
           "time": "17:15",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=117140",
           "luxx": true,
@@ -4968,7 +4636,7 @@
         },
         {
           "day": "Sun 20 December",
-          "date": "2026-12-20",
+          "date": "2027-12-20",
           "time": "20:15",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=117139",
           "luxx": true,
@@ -4981,7 +4649,7 @@
         },
         {
           "day": "Mon 21 December",
-          "date": "2026-12-21",
+          "date": "2027-12-21",
           "time": "13:40",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=117142",
           "luxx": true,
@@ -4994,7 +4662,7 @@
         },
         {
           "day": "Mon 21 December",
-          "date": "2026-12-21",
+          "date": "2027-12-21",
           "time": "16:55",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118737",
           "luxx": true,
@@ -5007,7 +4675,7 @@
         },
         {
           "day": "Mon 21 December",
-          "date": "2026-12-21",
+          "date": "2027-12-21",
           "time": "20:10",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=117141",
           "luxx": true,
@@ -5020,7 +4688,7 @@
         },
         {
           "day": "Tue 22 December",
-          "date": "2026-12-22",
+          "date": "2027-12-22",
           "time": "13:40",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118741",
           "luxx": true,
@@ -5033,7 +4701,7 @@
         },
         {
           "day": "Tue 22 December",
-          "date": "2026-12-22",
+          "date": "2027-12-22",
           "time": "16:55",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118740",
           "luxx": true,
@@ -5046,7 +4714,7 @@
         },
         {
           "day": "Tue 22 December",
-          "date": "2026-12-22",
+          "date": "2027-12-22",
           "time": "20:10",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118742",
           "luxx": true,
@@ -5059,7 +4727,7 @@
         },
         {
           "day": "Wed 23 December",
-          "date": "2026-12-23",
+          "date": "2027-12-23",
           "time": "13:40",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118745",
           "luxx": true,
@@ -5072,7 +4740,7 @@
         },
         {
           "day": "Wed 23 December",
-          "date": "2026-12-23",
+          "date": "2027-12-23",
           "time": "16:55",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=117146",
           "luxx": true,
@@ -5085,7 +4753,7 @@
         },
         {
           "day": "Wed 23 December",
-          "date": "2026-12-23",
+          "date": "2027-12-23",
           "time": "20:10",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=117145",
           "luxx": true,
@@ -5098,7 +4766,7 @@
         },
         {
           "day": "Sun 27 December",
-          "date": "2026-12-27",
+          "date": "2027-12-27",
           "time": "13:40",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118836",
           "luxx": true,
@@ -5111,7 +4779,7 @@
         },
         {
           "day": "Sun 27 December",
-          "date": "2026-12-27",
+          "date": "2027-12-27",
           "time": "16:55",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118835",
           "luxx": true,
@@ -5124,7 +4792,7 @@
         },
         {
           "day": "Sun 27 December",
-          "date": "2026-12-27",
+          "date": "2027-12-27",
           "time": "20:10",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118837",
           "luxx": true,
@@ -5137,7 +4805,7 @@
         },
         {
           "day": "Mon 28 December",
-          "date": "2026-12-28",
+          "date": "2027-12-28",
           "time": "13:40",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118859",
           "luxx": true,
@@ -5150,7 +4818,7 @@
         },
         {
           "day": "Mon 28 December",
-          "date": "2026-12-28",
+          "date": "2027-12-28",
           "time": "16:55",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118858",
           "luxx": true,
@@ -5163,7 +4831,7 @@
         },
         {
           "day": "Mon 28 December",
-          "date": "2026-12-28",
+          "date": "2027-12-28",
           "time": "20:10",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118860",
           "luxx": true,
@@ -5176,7 +4844,7 @@
         },
         {
           "day": "Tue 29 December",
-          "date": "2026-12-29",
+          "date": "2027-12-29",
           "time": "13:40",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118874",
           "luxx": true,
@@ -5189,7 +4857,7 @@
         },
         {
           "day": "Tue 29 December",
-          "date": "2026-12-29",
+          "date": "2027-12-29",
           "time": "16:55",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118873",
           "luxx": true,
@@ -5202,7 +4870,7 @@
         },
         {
           "day": "Tue 29 December",
-          "date": "2026-12-29",
+          "date": "2027-12-29",
           "time": "20:10",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118875",
           "luxx": true,
@@ -5215,7 +4883,7 @@
         },
         {
           "day": "Wed 30 December",
-          "date": "2026-12-30",
+          "date": "2027-12-30",
           "time": "13:40",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118888",
           "luxx": true,
@@ -5228,7 +4896,7 @@
         },
         {
           "day": "Wed 30 December",
-          "date": "2026-12-30",
+          "date": "2027-12-30",
           "time": "16:55",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118890",
           "luxx": true,
@@ -5241,7 +4909,7 @@
         },
         {
           "day": "Wed 30 December",
-          "date": "2026-12-30",
+          "date": "2027-12-30",
           "time": "20:10",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118889",
           "luxx": true,
@@ -5254,7 +4922,7 @@
         },
         {
           "day": "Thu 31 December",
-          "date": "2026-12-31",
+          "date": "2027-12-31",
           "time": "13:40",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118902",
           "luxx": true,
@@ -5267,7 +4935,7 @@
         },
         {
           "day": "Thu 31 December",
-          "date": "2026-12-31",
+          "date": "2027-12-31",
           "time": "16:55",
           "book": "https://booking.imc.ie/booking/?cinema=dundalk&stage=tickets&perf=118903",
           "luxx": true,
@@ -5344,23 +5012,21 @@
     }
   ],
   "log": [
-    "dundalk: no films on the film-times page",
     "page failed: home 520 https://imc.ie/dundalk",
-    "today: 0 films parsed",
-    "day-31-12-2026-dated: 0 films parsed",
+    "today: 8 films parsed",
     "day-01-01-2027-dated: 8 films parsed",
     "day-02-01-2027-dated: 11 films parsed",
     "day-03-01-2027-dated: 11 films parsed",
     "day-04-01-2027-dated: 7 films parsed",
     "day-05-01-2027-dated: 7 films parsed",
     "day-06-01-2027-dated: 7 films parsed",
-    "day-07-01-2027-dated: 7 films parsed",
-    "page failed: advance 520 https://imc.ie/advance-bookings/dundalk/",
+    "day failed: https://imc.ie/film-times/dundalk/07-01-2027#dateD 520 https://imc.ie/film-times/dundalk/07-01-2027#dateD",
+    "day-08-01-2027-dated: 0 films parsed",
+    "advance: 0 films parsed",
     "kids: 3 films parsed",
     "luxx: 3 films parsed",
-    "booking pages read: 10 (Fri, Sat, Sun, Mon, Tue, Wed, Thu)",
+    "booking pages read: 10 (Fri, Sat, Sun, Mon, Tue, Wed)",
     "prices: 12 ticket types, 4 bundles, 9 products",
-    "kept previous today",
     "kept previous comingSoon",
     "kept previous banners",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
@@ -5376,8 +5042,7 @@
           "Sun",
           "Mon",
           "Tue",
-          "Wed",
-          "Thu"
+          "Wed"
         ],
         "seenOn": [
           "evening"
@@ -5559,8 +5224,7 @@
           "Sun",
           "Mon",
           "Tue",
-          "Wed",
-          "Thu"
+          "Wed"
         ],
         "seenOn": [
           "evening",
@@ -5580,8 +5244,7 @@
           "Sun",
           "Mon",
           "Tue",
-          "Wed",
-          "Thu"
+          "Wed"
         ],
         "seenOn": [
           "evening",
@@ -5601,8 +5264,7 @@
           "Sun",
           "Mon",
           "Tue",
-          "Wed",
-          "Thu"
+          "Wed"
         ],
         "seenOn": [
           "evening",
@@ -5622,8 +5284,7 @@
           "Sun",
           "Mon",
           "Tue",
-          "Wed",
-          "Thu"
+          "Wed"
         ],
         "seenOn": [
           "evening",
@@ -5643,8 +5304,7 @@
           "Sun",
           "Mon",
           "Tue",
-          "Wed",
-          "Thu"
+          "Wed"
         ],
         "seenOn": [
           "evening",
@@ -5664,8 +5324,7 @@
           "Sun",
           "Mon",
           "Tue",
-          "Wed",
-          "Thu"
+          "Wed"
         ],
         "seenOn": [
           "evening",
@@ -5685,8 +5344,7 @@
           "Sun",
           "Mon",
           "Tue",
-          "Wed",
-          "Thu"
+          "Wed"
         ],
         "seenOn": [
           "evening",
@@ -5706,8 +5364,7 @@
           "Sun",
           "Mon",
           "Tue",
-          "Wed",
-          "Thu"
+          "Wed"
         ],
         "seenOn": [
           "evening",
@@ -5727,8 +5384,7 @@
           "Sun",
           "Mon",
           "Tue",
-          "Wed",
-          "Thu"
+          "Wed"
         ],
         "seenOn": [
           "evening",
@@ -5739,18 +5395,17 @@
         "file": "data/products/nacholargchese.jpg"
       }
     ],
-    "checked": "2026-12-31T22:52:40.430Z",
+    "checked": "2027-01-01T15:16:31.274Z",
     "sampledDays": [
       "Fri",
       "Sat",
       "Sun",
       "Mon",
       "Tue",
-      "Wed",
-      "Thu"
+      "Wed"
     ]
   },
-  "checked": "2026-12-31T22:52:54.283Z",
+  "checked": "2027-01-01T15:16:45.318Z",
   "blocked": false,
   "ratings": {
     "bbfc": {

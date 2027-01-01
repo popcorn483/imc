@@ -1,8 +1,8 @@
 {
   "id": "ballincollig",
   "cinema": "IMC Ballincollig",
-  "source": null,
-  "updated": "2026-12-31T14:37:30.186Z",
+  "source": "https://imc.ie/ballincollig",
+  "updated": "2027-01-01T15:07:23.026Z",
   "today": [],
   "days": [
     {
@@ -108,13 +108,29 @@
     }
   ],
   "log": [
-    "ballincollig: 520 https://imc.ie/film-times/ballincollig/today/",
-    "no working imc.ie address for ballincollig",
+    "ballincollig: no films on the film-times page",
+    "page failed: home 520 https://imc.ie/ballincollig",
+    "today: 0 films parsed",
+    "day-01-01-2027-dated: 0 films parsed",
+    "day failed: https://imc.ie/film-times/ballincollig/02-01-2027#dateD 520 https://imc.ie/film-times/ballincollig/02-01-2027#dateD",
+    "day failed: https://imc.ie/film-times/ballincollig/03-01-2027#dateD 520 https://imc.ie/film-times/ballincollig/03-01-2027#dateD",
+    "day failed: https://imc.ie/film-times/ballincollig/04-01-2027#dateD 520 https://imc.ie/film-times/ballincollig/04-01-2027#dateD",
+    "day failed: https://imc.ie/film-times/ballincollig/05-01-2027#dateD 520 https://imc.ie/film-times/ballincollig/05-01-2027#dateD",
+    "day failed: https://imc.ie/film-times/ballincollig/06-01-2027#dateD 520 https://imc.ie/film-times/ballincollig/06-01-2027#dateD",
+    "day-07-01-2027-dated: 0 films parsed",
+    "day failed: https://imc.ie/film-times/ballincollig/08-01-2027#dateD 520 https://imc.ie/film-times/ballincollig/08-01-2027#dateD",
+    "page failed: advance 520 https://imc.ie/advance-bookings/ballincollig/",
+    "kids: 0 films parsed",
+    "luxx: 0 films parsed",
+    "schedules failed: 520 schedules ballincollig",
+    "schedules advance failed: 520 schedules ballincollig",
+    "booking pages read: 0 ()",
+    "prices: 0 ticket types, 0 bundles, 0 products",
     "kept previous days",
     "kept previous banners",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
-  "checked": "2026-12-31T22:47:52.835Z",
+  "checked": "2027-01-01T15:11:09.122Z",
   "blocked": false,
   "ratings": {
     "bbfc": {
