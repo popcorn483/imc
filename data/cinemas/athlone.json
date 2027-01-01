@@ -2,7 +2,7 @@
   "id": "athlone",
   "cinema": "IMC Athlone",
   "source": "https://imc.ie/athlone",
-  "updated": "2027-01-01T15:04:55.269Z",
+  "updated": "2027-01-01T22:51:52.673Z",
   "today": [
     {
       "certSystem": "ifco",
@@ -340,6 +340,12 @@
     }
   ],
   "days": [
+    {
+      "label": "Fri 01 Jan",
+      "url": "https://imc.ie/film-times/athlone/01-01-2027#dateD",
+      "date": "2027-01-01",
+      "films": []
+    },
     {
       "label": "Sat 02 Jan",
       "url": "https://imc.ie/film-times/athlone/02-01-2027#dateD",
@@ -779,7 +785,7 @@
           "title": "Werwulf",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/129580.jpg",
           "cert": "18",
           "runtime": 120,
@@ -804,6 +810,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -817,6 +824,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1268,7 +1276,7 @@
           "title": "Werwulf",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/129580.jpg",
           "cert": "18",
           "runtime": 120,
@@ -1293,6 +1301,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1306,6 +1315,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1609,7 +1619,7 @@
           "title": "Werwulf",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/129580.jpg",
           "cert": "18",
           "runtime": 120,
@@ -1634,6 +1644,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1647,6 +1658,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -1950,7 +1962,7 @@
           "title": "Werwulf",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/129580.jpg",
           "cert": "18",
           "runtime": 120,
@@ -1975,6 +1987,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -1988,6 +2001,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -2291,7 +2305,7 @@
           "title": "Werwulf",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/129580.jpg",
           "cert": "18",
           "runtime": 120,
@@ -2316,6 +2330,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -2329,6 +2344,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -2632,7 +2648,7 @@
           "title": "Werwulf",
           "luxx": false,
           "sensory": false,
-          "status": "%posterHeader%",
+          "status": "New Release",
           "poster": "https://media.imc.ie/wp-content/uploads/posters/129580.jpg",
           "cert": "18",
           "runtime": 120,
@@ -2657,6 +2673,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
+                "new",
                 "matinee",
                 "seating-standard"
               ]
@@ -2670,6 +2687,7 @@
               "screen": "2",
               "threeD": false,
               "tags": [
+                "new",
                 "evening",
                 "seating-standard"
               ]
@@ -3638,9 +3656,10 @@
     }
   ],
   "log": [
+    "athlone: no films on the film-times page",
     "page failed: home 520 https://imc.ie/athlone",
-    "today: 6 films parsed",
-    "day failed: https://imc.ie/film-times/athlone/01-01-2027#dateD 520 https://imc.ie/film-times/athlone/01-01-2027#dateD",
+    "today: 0 films parsed",
+    "day-01-01-2027-dated: 0 films parsed",
     "day-02-01-2027-dated: 7 films parsed",
     "day-03-01-2027-dated: 7 films parsed",
     "day-04-01-2027-dated: 6 films parsed",
@@ -3649,24 +3668,24 @@
     "day-07-01-2027-dated: 6 films parsed",
     "day-08-01-2027-dated: 0 films parsed",
     "advance: 0 films parsed",
-    "kids: 2 films parsed",
+    "page failed: kids 520 https://imc.ie/kids-club/athlone/",
     "luxx: 3 films parsed",
-    "booking pages read: 10 (Fri, Sat, Sun, Mon, Tue, Wed, Thu)",
+    "booking pages read: 10 (Sat, Sun, Mon, Tue, Wed, Thu)",
     "prices: 17 ticket types, 4 bundles, 9 products",
+    "kept previous today",
     "kept previous comingSoon",
+    "kept previous kidsClub",
     "kept previous banners",
     "ratings: bbfc 12,15,18,U,PG,12A,R18,TBC,BBFC · ifco 16,18,G,PG,12A,15A,TBC,IFCO"
   ],
   "prices": {
     "tickets": [
       {
-        "name": "Adult Matinee",
-        "price": "€10.50",
+        "name": "Adult Peak",
+        "price": "€12.50",
         "days": [
-          "Fri",
-          "Mon",
-          "Tue",
-          "Wed"
+          "Sat",
+          "Sun"
         ],
         "seenOn": [
           "evening",
@@ -3677,7 +3696,6 @@
         "name": "Teen",
         "price": "€10.50",
         "days": [
-          "Fri",
           "Sat",
           "Sun",
           "Mon",
@@ -3690,13 +3708,11 @@
         ]
       },
       {
-        "name": "Child Matinee",
-        "price": "€9.50",
+        "name": "Child Peak",
+        "price": "€10.50",
         "days": [
-          "Fri",
-          "Mon",
-          "Tue",
-          "Wed"
+          "Sat",
+          "Sun"
         ],
         "seenOn": [
           "evening",
@@ -3707,7 +3723,6 @@
         "name": "Student",
         "price": "€10.50",
         "days": [
-          "Fri",
           "Sat",
           "Sun",
           "Mon",
@@ -3723,7 +3738,6 @@
         "name": "Family",
         "price": "€36.50",
         "days": [
-          "Fri",
           "Sat",
           "Sun",
           "Mon",
@@ -3739,7 +3753,6 @@
         "name": "OAP",
         "price": "€10.50",
         "days": [
-          "Fri",
           "Sat",
           "Sun",
           "Mon",
@@ -3752,22 +3765,24 @@
         ]
       },
       {
-        "name": "Adult Peak",
-        "price": "€12.50",
+        "name": "Adult Matinee",
+        "price": "€10.50",
         "days": [
-          "Sat",
-          "Sun"
+          "Mon",
+          "Tue",
+          "Wed"
         ],
         "seenOn": [
           "evening"
         ]
       },
       {
-        "name": "Child Peak",
-        "price": "€10.50",
+        "name": "Child Matinee",
+        "price": "€9.50",
         "days": [
-          "Sat",
-          "Sun"
+          "Mon",
+          "Tue",
+          "Wed"
         ],
         "seenOn": [
           "evening"
@@ -3850,7 +3865,7 @@
         "name": "LUXX Recliner",
         "price": "€15.50",
         "days": [
-          "Fri"
+          "Sat"
         ],
         "seenOn": [
           "luxx"
@@ -3860,7 +3875,7 @@
         "name": "LUXX Child/Student/OAP",
         "price": "€12.50",
         "days": [
-          "Fri"
+          "Sat"
         ],
         "seenOn": [
           "luxx"
@@ -3874,7 +3889,6 @@
         "details": "1 Adult Ticket + a Medium Combo",
         "image": "https://booking.imc.ie/Booking/Images/tickets/T1MCB.jpg",
         "days": [
-          "Fri",
           "Sat",
           "Sun",
           "Mon",
@@ -3893,7 +3907,6 @@
         "details": "2 Adult Tickets + a Share Combo",
         "image": "https://booking.imc.ie/Booking/Images/tickets/T1SCB.jpg",
         "days": [
-          "Fri",
           "Sat",
           "Sun",
           "Mon",
@@ -3913,7 +3926,7 @@
         "details": "1 Adult Ticket + a Medium Combo",
         "image": "https://booking.imc.ie/Booking/Images/tickets/T1MCBLUXX.jpg",
         "days": [
-          "Fri"
+          "Sat"
         ],
         "seenOn": [
           "luxx"
@@ -3926,7 +3939,7 @@
         "details": "2 Adult Tickets + a Share Combo",
         "image": "https://booking.imc.ie/Booking/Images/tickets/T1SCBLUXX.jpg",
         "days": [
-          "Fri"
+          "Sat"
         ],
         "seenOn": [
           "luxx"
@@ -3940,7 +3953,6 @@
         "price": "€1.00",
         "image": "https://booking.imc.ie/Booking/Images/products/FLEXI.jpg",
         "days": [
-          "Fri",
           "Sat",
           "Sun",
           "Mon",
@@ -3961,7 +3973,6 @@
         "price": "€4.50",
         "image": "https://booking.imc.ie/Booking/Images/products/MALTESERS.jpg",
         "days": [
-          "Fri",
           "Sat",
           "Sun",
           "Mon",
@@ -3982,7 +3993,6 @@
         "price": "€4.50",
         "image": "https://booking.imc.ie/Booking/Images/products/MINSTRELS.jpg",
         "days": [
-          "Fri",
           "Sat",
           "Sun",
           "Mon",
@@ -4003,7 +4013,6 @@
         "price": "€3.00",
         "image": "https://booking.imc.ie/Booking/Images/products/TTC.jpg",
         "days": [
-          "Fri",
           "Sat",
           "Sun",
           "Mon",
@@ -4024,7 +4033,6 @@
         "price": "€9.50",
         "image": "https://booking.imc.ie/Booking/Images/products/COMBOTEST.jpg",
         "days": [
-          "Fri",
           "Sat",
           "Sun",
           "Mon",
@@ -4045,7 +4053,6 @@
         "price": "€11.50",
         "image": "https://booking.imc.ie/Booking/Images/products/LCCC.jpg",
         "days": [
-          "Fri",
           "Sat",
           "Sun",
           "Mon",
@@ -4066,7 +4073,6 @@
         "price": "€6.00",
         "image": "https://booking.imc.ie/Booking/Images/products/ONKT.jpg",
         "days": [
-          "Fri",
           "Sat",
           "Sun",
           "Mon",
@@ -4087,7 +4093,6 @@
         "price": "€14.00",
         "image": "https://booking.imc.ie/Booking/Images/products/SCON.jpg",
         "days": [
-          "Fri",
           "Sat",
           "Sun",
           "Mon",
@@ -4108,7 +4113,6 @@
         "price": "€8.50",
         "image": "https://booking.imc.ie/Booking/Images/products/NACHOLARGCHESE.jpg",
         "days": [
-          "Fri",
           "Sat",
           "Sun",
           "Mon",
@@ -4125,9 +4129,8 @@
         "file": "data/products/nacholargchese.jpg"
       }
     ],
-    "checked": "2027-01-01T15:06:08.067Z",
+    "checked": "2027-01-01T22:53:01.845Z",
     "sampledDays": [
-      "Fri",
       "Sat",
       "Sun",
       "Mon",
@@ -4136,7 +4139,7 @@
       "Thu"
     ]
   },
-  "checked": "2027-01-01T15:06:22.674Z",
+  "checked": "2027-01-01T22:53:16.114Z",
   "blocked": false,
   "ratings": {
     "bbfc": {
